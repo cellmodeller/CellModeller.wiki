@@ -3,10 +3,11 @@
 * Example 2: simple gene expression dynamic 
 * Example 3: expression of a signalling genes  in a chamber
 * Example 4: cell-cell communication in a chamber
-... other possible examples
--nutrient depletion
--adhesion (wait for AK)
--segmentation (to discuss if there is a simple way to run discrete and continuous simulation separately)
+
+... other possible examples to be included
+* nutrient depletion
+* adhesion (wait for AK)
+* segmentation (to discuss if there is a simple way to run discrete and continuous simulation separately)
 
 ## Example 1: simple cell growth
 **1. Specify python path and open GUI**
