@@ -349,7 +349,7 @@
 
         cell.color = [0.1+cell.species[1]/20.0, 0.1+cell.species[2]/20.0, 0.1]
 
-       ...Here we display cell colors according to their levels of RFP and GFP instead of their x0 level. 
+...Here we display cell colors according to their levels of RFP and GFP instead of their x0 level. 
 
 **6. Save, open GUI, load and run**
 
