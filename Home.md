@@ -4,10 +4,10 @@
 
 ### 1b. [[Technical installation]]
 
-## 2. User guide
+## 2. [[User guide]]
 
-## 3. Examples
+## 3. [[Examples]]
 
-## 4. Technical documentation
+## 4. [[Technical documentation]]
 
 
