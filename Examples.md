@@ -1,14 +1,14 @@
-Content
-Example 1: simple cell growth 
-Example 2: simple gene expression dynamic 
-Example 3: expression of a signalling genes  in a chamber
-Example 4: cell-cell communication in a chamber
-**other possible examples
+# Content
+* Example 1: simple cell growth 
+* Example 2: simple gene expression dynamic 
+* Example 3: expression of a signalling genes  in a chamber
+* Example 4: cell-cell communication in a chamber
+... other possible examples
 -nutrient depletion
 -adhesion (wait for AK)
 -segmentation (to discuss if there is a simple way to run discrete and continuous simulation separately)
 
-Example 1: simple cell growth
+## Example 1: simple cell growth
 1. Specify python path and open GUI
 ...In CellModeller 'build/lib.linux-x86_64-2.7/' folder enter in command line: PYTHONPATH=. python CellModeller/GUI/prototypePyGL.py
 ...see: GUI open up with empty space
