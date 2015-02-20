@@ -10,7 +10,7 @@
 
 ## Example 1: simple cell growth
 1. Specify python path and open GUI
-* ...In CellModeller 'build/lib.linux-x86_64-2.7/' folder enter in command line: PYTHONPATH=. python CellModeller/GUI/prototypePyGL.py
+<br>...In CellModeller 'build/lib.linux-x86_64-2.7/' folder enter in command line: PYTHONPATH=. python CellModeller/GUI/prototypePyGL.py <br />
 * ...see: GUI open up with empty space
 2. Load and run example1 model from GUI
 ... click on GUI: 'Load', go to 'TestModels' folder inside CellModeller main folder.
