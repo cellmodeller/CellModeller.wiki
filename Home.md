@@ -1,8 +1,8 @@
-## 1. Installation
+## 1. [[Installation]]
 
-### 1a. Quick start
+### 1a. [[Quick start installation]]
 
-### 1b. Technical
+### 1b. [[Technical installation]]
 
 ## 2. User guide
 
