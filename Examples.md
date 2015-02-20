@@ -271,13 +271,14 @@
 
 ... Under 'sigRateCL()', add the following specification of differential equations
 
+    '''
     return 
     const float D1=0.1f;
     float x0 = species[0];
     float x0_sig = signals[0];
-    rates[0] = -D1*(x0_sig-x0)*area/gridVolume;
+    rates[0] = -D1*(x0_sig-x0)*area/gridVolume;'''
     
-  ... This text says that the level of extracellular signal x0_sig increases at the rate depends on the difference between x0 inside the cell (diffusion out) and x0_sig outside the cell (diffusing in).  
+... This text says that the level of extracellular signal x0_sig increases at the rate depends on the difference between x0 inside the cell (diffusion out) and x0_sig outside the cell (diffusing in).  
 
 **7. Save, open GUI (see example 1), load and run**
 
@@ -291,7 +292,7 @@
 
     biophys.addPlane((0,16,0), (0,-1,0), 1)
 
-   ...'addPlane' takes three input variable specifying 1) location, 2) direction, 3) stiffness.  Here we add two planes at location (0,-16,0) and (0, 16,0).  The normal vectors of these planes are (0, 1, 0) and (0, -1, 0). These location and direct will limit the colony to only grow inside the simulated diffusion area.The stiffness of both plane is 1 which mean cell cannot push/penetrate the planes.  
+...'addPlane' takes three input variable specifying 1) location, 2) direction, 3) stiffness.  Here we add two planes at location (0,-16,0) and (0, 16,0).  The normal vectors of these planes are (0, 1, 0) and (0, -1, 0). These location and direct will limit the colony to only grow inside the simulated diffusion area.The stiffness of both plane is 1 which mean cell cannot push/penetrate the planes.  
 
 **9. Save, open GUI (see example 1), load and run**
 
