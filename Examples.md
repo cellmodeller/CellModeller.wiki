@@ -213,42 +213,41 @@
 
              grid_orig = (-128, -14, -8) #where to place the diffusion space onto simulation space
 
-    ...These three variables will later be used for specifying the space we simulate the diffusion of extracellular signalling. 
+......These three variables will later be used for specifying the space we simulate the diffusion of extracellular signalling. 
 
 **3. Add integrator, diffusion grid and diffusion renderer to simulation setup**
 
 ... Under 'setup(sim)', add signal and integrator object:
 
-        sig = GridDiffusion(sim, 1, grid_dim, grid_size, grid_orig, [10.0])
-
-        integ = CLCrankNicIntegrator(sim, 1, 5, max_cells, sig, boundcond='reflect')
+    sig = GridDiffusion(sim, 1, grid_dim, grid_size, grid_orig, [10.0])
+    integ = CLCrankNicIntegrator(sim, 1, 5, max_cells, sig, boundcond='reflect')
 
     ... You should also remove the line: integ = CLEulerIntegrator(sim, 5, max_cells), as we now replace Euler integrator with CrankNic integrator
 
 .... Under 'setup(sim)' inside 'sim.init', change from 
 
-               sim.init(biophys, regul, None, None)
+    sim.init(biophys, regul, None, None)
 
-    ...to
+......to
 
-               sim.init(biophys, regul, sig, integ)
+    sim.init(biophys, regul, sig, integ)
 
-    ...This will include the integrator and sig into your simulation
+......This will include the integrator and sig into your simulation
 
 .... Under 'setup(sim)', add
 
-               sigrend = Renderers.GLGridRenderer(sig, integ)
-               sim.addRenderer(sigrend)
+    sigrend = Renderers.GLGridRenderer(sig, integ)
+    sim.addRenderer(sigrend)
 
-     ...This will enable the GUI to display diffusing signal
+......This will enable the GUI to display diffusing signal
 
 **4. Specify initial concentration of extracellular signalling molecule**
 
 ... Under 'initial(cell)', add:
 
-              cell.signals[:] = [0]
+    cell.signals[:] = [0]
 
-     ...This specifies that the model simulates one extracellular signalling molecule with initial concentration = 0.
+......This specifies that the model simulates one extracellular signalling molecule with initial concentration = 0.
 
 **5.  Specify differential equations for the dynamics of intracellular chemical species.**
 
