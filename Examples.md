@@ -59,11 +59,11 @@
 
 ...... g) 'update(cells)': This part iterates through each cell and flag cells that reach target size for division. It also handles color representation of each cell types displayed in the GUI. 
 
-...... h) 'divide(parent, d1, d2)': This part specifies the target cell size that would trigger cell division. --why there are two separated specification for d1 and d2?? --  You should see:
+...... h) 'divide(parent, d1, d2)': This part specifies the target cell size that would trigger cell division. --why there are two separated specification for d1 and d2?? --  You should see
 
-      ::    d1.targetVol = 2.5 + random.uniform(0.0,0.5) 
+      ::d1.targetVol = 2.5 + random.uniform(0.0,0.5) 
 
-      ::   d2.targetVol = 2.5 + random.uniform(0.0,0.5) 
+      ::d2.targetVol = 2.5 + random.uniform(0.0,0.5) 
 
       :  ... says that the averaged target size = 2.5 with variability uniformly distributed from 0 to 0.5 
 
