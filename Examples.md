@@ -12,7 +12,7 @@
 **1. Specify python path and open GUI**
 <br>...In CellModeller 'build/lib.linux-x86_64-2.7/' folder enter in command line: PYTHONPATH=. python CellModeller/GUI/prototypePyGL.py <br />
 <br> ...see: GUI open up with empty space <br />
-** 2. Load and run example1 model from GUI **
+**2. Load and run example1 model from GUI**
 <br> ... click on GUI: 'Load', go to 'TestModels' folder inside CellModeller main folder. <br />
 <br> ... click on GUI: select and open 'ex1_simpleGrowth.py' <br />
 <br> ... see: a rod shape in the middle of the GUI empty space. This rod represents your initial cell. <br />
