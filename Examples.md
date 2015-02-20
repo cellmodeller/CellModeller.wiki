@@ -254,12 +254,12 @@
 
 ... Under 'specRateCL()', change specification of differential equations to
 
-    return 
+    '''return 
     const float D1 = 0.1f;
     const float k1 = 0.1f;
     float x0 = species[0];
     float x0_sig = signals[0];
-    rates[0] = k1 + D1*(x0_sig-x0)*area/gridVolume;
+    rates[0] = k1 + D1*(x0_sig-x0)*area/gridVolume;'''
     
   ... this text is similar to that of ex2 with addition of D1 (diffusion constant) and x0_sig (x0 concentration outside the cell).  In this example, x0 is produced inside the cell at rate k1 = 1; x0 can diffuse out of the cell and become x0_sig while x0_sig can diffuse into the cell and become x0. 
 
@@ -267,7 +267,7 @@
 
 ... Add an new function: 
 
-               def specRateCL():
+    def specRateCL():
 
 ... Under 'sigRateCL()', add the following specification of differential equations
 
@@ -306,9 +306,9 @@
 
 ... Under 'setup(sim)' , change the part we add cells to:
 
-     sim.addCell(cellType=0, pos=(-10.0,0,0))  
+    sim.addCell(cellType=0, pos=(-10.0,0,0))  
 
-     sim.addCell(cellType=1, pos=(10.0,0,0)) 
+    sim.addCell(cellType=1, pos=(10.0,0,0)) 
 
 **2. Specify initial concentration of chemical species**
 
@@ -348,7 +348,7 @@
 
 ... Under 'update(cells)', change 'cell.color' to 
 
-        cell.color = [0.1+cell.species[1]/20.0, 0.1+cell.species[2]/20.0, 0.1]
+    cell.color = [0.1+cell.species[1]/20.0, 0.1+cell.species[2]/20.0, 0.1]
 
 ...Here we display cell colors according to their levels of RFP and GFP instead of their x0 level. 
 
