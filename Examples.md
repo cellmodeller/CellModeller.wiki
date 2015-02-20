@@ -17,17 +17,17 @@
 
 **2. Load and run example1 model from GUI**
 
- ... click on GUI: 'Load', go to 'TestModels' folder inside CellModeller main folder. 
+... click on GUI: 'Load', go to 'TestModels' folder inside CellModeller main folder. 
 
- ... click on GUI: select and open 'ex1_simpleGrowth.py' 
+... click on GUI: select and open 'ex1_simpleGrowth.py' 
 
- ... see: a rod shape in the middle of the GUI empty space. This rod represents your initial cell. 
+... see: a rod shape in the middle of the GUI empty space. This rod represents your initial cell. 
 
- ... click on GUI: 'Run'
+... click on GUI: 'Run'
 
- ... see in command line: line-by-line printed out simulation result. For each line, the three columns are time point in the simulation, the total number of cells, and the total number of contacts between cells.
+... see in command line: line-by-line printed out simulation result. For each line, the three columns are time point in the simulation, the total number of cells, and the total number of contacts between cells.
 
- ... see in GUI: your cell(s) grows and divide into a colony. Note that you have to to hover your mouse  cursor above the GUI to see the updated simulation result. 
+... see in GUI: your cell(s) grows and divide into a colony. Note that you have to to hover your mouse  cursor above the GUI to see the updated simulation result. 
 
 **3. Learn about the structure of a simple model.**
 
@@ -45,45 +45,43 @@
 
 ...... d) 'init(cell)': this part specifies the size of initial cell(s) and cell growth rates. You should see two lines of codes here 
 
-::          cell.targetVol = 2.5 + random.uniform(0.0,0.5) 
+    cell.targetVol = 2.5 + random.uniform(0.0,0.5) 
 
-:       ...says that initial cells should have average size = 2.5 with variability uniformly distributed from 0 to 0.5 
+......says that initial cells should have average size = 2.5 with variability uniformly distributed from 0 to 0.5 
 
-::   cell.growthRate = 2.0  
+    cell.growthRate = 2.0  
 
-  ...says that cells should grow at the rate 2.0 
+......says that cells should grow at the rate 2.0 
 
- ...... e) 'numSignals()': this part specifies cell-cell signalling. We don't have this implemented in our simple cell growth simulation so this part is left empty.  --what to this actually do? 
+...... e) 'numSignals()': this part specifies cell-cell signalling. We don't have this implemented in our simple cell growth simulation so this part is left empty.  --what to this actually do? 
 
- ...... f) 'numSpecies()': this part specifies intracellular gene network. We don't have this implemented in our simple cell growth simulation so this part is left empty. --what to this actually do?
+...... f) 'numSpecies()': this part specifies intracellular gene network. We don't have this implemented in our simple cell growth simulation so this part is left empty. --what to this actually do?
 
 ...... g) 'update(cells)': This part iterates through each cell and flag cells that reach target size for division. It also handles color representation of each cell types displayed in the GUI. 
 
 ...... h) 'divide(parent, d1, d2)': This part specifies the target cell size that would trigger cell division. --why there are two separated specification for d1 and d2? --  You should see
 
-        d1.targetVol = 2.5 + random.uniform(0.0,0.5) 
+    d1.targetVol = 2.5 + random.uniform(0.0,0.5) 
+    d2.targetVol = 2.5 + random.uniform(0.0,0.5) 
 
-        d2.targetVol = 2.5 + random.uniform(0.0,0.5) 
-
-      :  ... says that the averaged target size = 2.5 with variability uniformly distributed from 0 to 0.5 
+...... says that the averaged target size = 2.5 with variability uniformly distributed from 0 to 0.5 
 
 **4. Experiment on different variants of the simple model through the following exercises:**
 
- ... a) Simulate 2D growth pattern starting from two cells of different types 
+... a) Simulate 2D growth pattern starting from two cells of different types 
 
- ...... To do this, go to 'sim.addCell' part of 'setup(sim)' section. Change 'sim.addCell(cellType=0, pos = (0,0,0))' to 
+...... To do this, go to 'sim.addCell' part of 'setup(sim)' section. Change 'sim.addCell(cellType=0, pos = (0,0,0))' to 
 
-   ::         sim.addCell(cellType=0, pos = (-10,0,0)) 
+    sim.addCell(cellType=0, pos = (-10,0,0)) 
+    sim.addCell(cellType=1, pos = (10,0,0)) 
 
-   ::          sim.addCell(cellType=1, pos = (10,0,0)) 
+......this will initiate the model with two different cell types located at (-10,0,0) and (10,0,0).
 
-   :       ...this will initiate the model with two different cell types located at (-10,0,0) and (10,0,0).
+......save as 'ex1a_simpleGrowth2Types.py', start GUI, load and run 
 
-   :       ...save as 'ex1a_simpleGrowth2Types.py', start GUI, load and run 
+... b) Simulate 2D growth pattern with spherical cell 
 
- .... b) Simulate 2D growth pattern with spherical cell 
-
- ....... To do this, go to 'divide(parent, d1, d2)' part and change the target average cell size (i.e length) from 2.5 to a smaller number, say, 1. Save as 'ex1b_simpleGrowthRoundCell.py', start GUI, load and run 
+....... To do this, go to 'divide(parent, d1, d2)' part and change the target average cell size (i.e length) from 2.5 to a smaller number, say, 1. Save as 'ex1b_simpleGrowthRoundCell.py', start GUI, load and run 
 
 
 ## Example 2: simple gene expression dynamic 
@@ -95,62 +93,62 @@
 
 ... In python import package section, add:
 
-::               from CellModeller.Integration.CLEulerIntegrator import CLEulerIntegrator
+    from CellModeller.Integration.CLEulerIntegrator import CLEulerIntegrator
 
-:    ...This integrator package will enable us to solve differential equations of chemical species inside the cell. 
+......This integrator package will enable us to solve differential equations of chemical species inside the cell. 
 
 **2. Add the integrator to simulation setup** 
 
 ... Under 'setup(sim)' beneath 'biophys', add:    
 
-               integ = CLEulerIntegrator(sim, 1, max_cells)
+     integ = CLEulerIntegrator(sim, 1, max_cells)
 
-    ...This will set up the parameter used by the integrator. "1" indicates that there is one species to simulate. 
+......This will set up the parameter used by the integrator. "1" indicates that there is one species to simulate. 
 
 .... Under 'setup(sim)' inside 'sim.init', change from 
 
-               sim.init(biophys, regul, None, None)
+    sim.init(biophys, regul, None, None)
 
-    ...to
+......to
 
-               sim.init(biophys, regul, None, integ)
+    sim.init(biophys, regul, None, integ)
 
-    ...This will include the integrator into your simulation 
+......This will include the integrator into your simulation 
 
 **3. Specify initial concentration of chemical species**
 
 ... Under 'init(cell)', add:
 
-               cell.species[:] = [0]
+    cell.species[:] = [0]
 
-     ...This specifies that the model simulates one chemical species inside the cell with initial concentration = 0.
+......This specifies that the model simulates one chemical species inside the cell with initial concentration = 0.
 
 **4.  Specify differential equations for the dynamic of chemical species.**
 
 ... Add an new function: 
 
-               def specRateCL():
+    def specRateCL():
 
 ... Under 'specRateCL()', add the following specification of differential equation
 
-     return 
+    '''return 
     const float k1 = 1.f;
     float x0 = species[0];
-    rates[0] = k1;
+    rates[0] = k1;'''
     
-    ... This text specifies that there will be one chemical species in the cell called x0 being constitutively produced at rate k1 = 1
+...... This text specifies that there will be one chemical species in the cell called x0 being constitutively produced at rate k1 = 1
 
 **5. Specify the display of cell color**
 
 ... Under 'update(cells)', change from 
 
-        cell.color = [cell.cellType*0.6+0.1, 1.0-cell.cellType*0.6, 0.3]
+    cell.color = [cell.cellType*0.6+0.1, 1.0-cell.cellType*0.6, 0.3]
 
-    ...to
+......to
 
-         cell.color = [0.1+cell.species[0]/20.0, 0.1, 0.1]
+    cell.color = [0.1+cell.species[0]/20.0, 0.1, 0.1]
 
-   ... The variable 'cell.color' has three tuple specifying the color of an individual display cell as the mix of red, green and blue, respectively. In ex1, we display cell color by the index of cell type. That color specification simply makes sure that different cell types have different colors. Here, we instead specify cell color according to the level of chemical species inside the cell. Higher level of x0 (cell.species[0]) maps to higher red tone of the cells. 
+...... The variable 'cell.color' has three tuple specifying the color of an individual display cell as the mix of red, green and blue, respectively. In ex1, we display cell color by the index of cell type. That color specification simply makes sure that different cell types have different colors. Here, we instead specify cell color according to the level of chemical species inside the cell. Higher level of x0 (cell.species[0]) maps to higher red tone of the cells. 
 
 **6. Save, open GUI (see example 1), load and run**
 
@@ -174,17 +172,17 @@
 
 ......... In specRateCL() have
 
-        return 
+        '''return 
         const float k1 = 0.f;
         const float k2 = 1.f; 
         const float k3 = 2.f;
         float x0 = species[0];
         float x1 = species[1];
         rates[0] = k1;
-        rates[1] = k2*k3*k3/(k3*k3 + x0*x0);
+        rates[1] = k2*k3*k3/(k3*k3 + x0*x0);'''
    
         
-     ... Run this model to see red color gets diluted out and green color increases as the colony grows.
+...... Run this model to see red color gets diluted out and green color increases as the colony grows.
 
 
 ##Example 3: expression of a signalling genes in a chamber
@@ -197,20 +195,18 @@
 
 ... In python import package section, add:
 
-             from CellModeller.Integration.CLCrankNicIntegrator import CLCrankNicIntegrator 
+    from CellModeller.Integration.CLCrankNicIntegrator import CLCrankNicIntegrator 
 
-             from CellModeller.Signalling.GridDiffusion import GridDiffusion 
+    from CellModeller.Signalling.GridDiffusion import GridDiffusion 
 
-    ...You may remove the line importing 'CLEulerIntegrator' as 'CLCrankNicIntegrator' can handle the dynamic of both intracellular species and extracellular diffusion.
+......You may remove the line importing 'CLEulerIntegrator' as 'CLCrankNicIntegrator' can handle the dynamic of both intracellular species and extracellular diffusion.
 
 **2. Define diffusion grid**
 
 ... In global variable section, add:
 
              grid_size = (4, 4, 4) #grid size
-
              grid_dim = (64, 8, 12) #dimension of diffusion space, unit = number of grid
-
              grid_orig = (-128, -14, -8) #where to place the diffusion space onto simulation space
 
 ......These three variables will later be used for specifying the space we simulate the diffusion of extracellular signalling. 
@@ -222,7 +218,7 @@
     sig = GridDiffusion(sim, 1, grid_dim, grid_size, grid_orig, [10.0])
     integ = CLCrankNicIntegrator(sim, 1, 5, max_cells, sig, boundcond='reflect')
 
-    ... You should also remove the line: integ = CLEulerIntegrator(sim, 5, max_cells), as we now replace Euler integrator with CrankNic integrator
+...... You should also remove the line: integ = CLEulerIntegrator(sim, 5, max_cells), as we now replace Euler integrator with CrankNic integrator
 
 .... Under 'setup(sim)' inside 'sim.init', change from 
 
@@ -260,7 +256,7 @@
     float x0_sig = signals[0];
     rates[0] = k1 + D1*(x0_sig-x0)*area/gridVolume;'''
     
-  ... this text is similar to that of ex2 with addition of D1 (diffusion constant) and x0_sig (x0 concentration outside the cell).  In this example, x0 is produced inside the cell at rate k1 = 1; x0 can diffuse out of the cell and become x0_sig while x0_sig can diffuse into the cell and become x0. 
+...... this text is similar to that of ex2 with addition of D1 (diffusion constant) and x0_sig (x0 concentration outside the cell).  In this example, x0 is produced inside the cell at rate k1 = 1; x0 can diffuse out of the cell and become x0_sig while x0_sig can diffuse into the cell and become x0. 
 
 **6.  Specify differential equations for the dynamics of extracellular signalling molecules.**
 
@@ -306,7 +302,6 @@
 ... Under 'setup(sim)' , change the part we add cells to:
 
     sim.addCell(cellType=0, pos=(-10.0,0,0))  
-
     sim.addCell(cellType=1, pos=(10.0,0,0)) 
 
 **2. Specify initial concentration of chemical species**
@@ -341,7 +336,7 @@
     rates[2] = k3*x0*x0/(k4 + x0*x0);
     }
     
-   ... Note that here we use if/else as we need to specify differential equations for the two cell type differently.  There are three intracellular chemical species we simulate here: x0, RFP and GFP.  x0 diffuse in/out of both cell types but is only produced in cell type-0. RFP is constitutively produced for cell type alone; GFP can be induced by x0 to expressed from cell type-1. 
+...... Note that here we use if/else as we need to specify differential equations for the two cell type differently.  There are three intracellular chemical species we simulate here: x0, RFP and GFP.  x0 diffuse in/out of both cell types but is only produced in cell type-0. RFP is constitutively produced for cell type alone; GFP can be induced by x0 to expressed from cell type-1. 
 
 **5. Specify the displayed of cell color**
 
