@@ -9,17 +9,17 @@
 -segmentation (to discuss if there is a simple way to run discrete and continuous simulation separately)
 
 ## Example 1: simple cell growth
-1. Specify python path and open GUI
+**1. Specify python path and open GUI**
 <br>...In CellModeller 'build/lib.linux-x86_64-2.7/' folder enter in command line: PYTHONPATH=. python CellModeller/GUI/prototypePyGL.py <br />
 <br> ...see: GUI open up with empty space <br />
-2. Load and run example1 model from GUI
+** 2. Load and run example1 model from GUI **
 <br> ... click on GUI: 'Load', go to 'TestModels' folder inside CellModeller main folder. <br />
 <br> ... click on GUI: select and open 'ex1_simpleGrowth.py' <br />
 <br> ... see: a rod shape in the middle of the GUI empty space. This rod represents your initial cell. <br />
 <br> ... click on GUI: 'Run' <br />
 <br> ... see in command line: line-by-line printed out simulation result. For each line, the three columns are time point in the simulation, the total number of cells, and the total number of contacts between cells.<br />
 <br> ... see in GUI: your cell(s) grows and divide into a colony. Note that you have to to hover your mouse  cursor above the GUI to see the updated simulation result. <br />
-3. Learn about the structure of a simple model.
+** 3. Learn about the structure of a simple model. **
 <br> ... close the GUI to stop the simulation <br />
 <br> ... open 'ex1_simpleGrowth.py' in a text editor. Here we use gedit <br />
 <br> ... see: you should see the python code inside 'ex1_simpleGrowth.py'. The code can be divided into the following components: <br />
@@ -38,18 +38,18 @@
       <br>    d1.targetVol = 2.5 + random.uniform(0.0,0.5) <br />
       <br>   d2.targetVol = 2.5 + random.uniform(0.0,0.5) <br />
       <br>  ... says that the averaged target size = 2.5 with variability uniformly distributed from 0 to 0.5 <br />
-4. Experiment on different variants of the simple model through the following exercises:
-... a) Simulate 2D growth pattern starting from two cells of different types
-...... To do this, go to 'sim.addCell' part of 'setup(sim)' section. Change 'sim.addCell(cellType=0, pos = (0,0,0))' to
-           sim.addCell(cellType=0, pos = (-10,0,0))
-           sim.addCell(cellType=1, pos = (10,0,0))
-         ...this will initiate the model with two different cell types located at (-10,0,0) and (10,0,0).
-         ...save as 'ex1a_simpleGrowth2Types.py', start GUI, load and run
-.... b) Simulate 2D growth pattern with spherical cell
-....... To do this, go to 'divide(parent, d1, d2)' part and change the target average cell size (i.e length) from 2.5 to a smaller number, say, 1. Save as 'ex1b_simpleGrowthRoundCell.py', start GUI, load and run
+** 4. Experiment on different variants of the simple model through the following exercises: **
+<br> ... a) Simulate 2D growth pattern starting from two cells of different types <br />
+<br> ...... To do this, go to 'sim.addCell' part of 'setup(sim)' section. Change 'sim.addCell(cellType=0, pos = (0,0,0))' to <br />
+   <br>         sim.addCell(cellType=0, pos = (-10,0,0)) <br />
+  <br>          sim.addCell(cellType=1, pos = (10,0,0)) <br />
+   <br>       ...this will initiate the model with two different cell types located at (-10,0,0) and (10,0,0). <br />
+   <br>       ...save as 'ex1a_simpleGrowth2Types.py', start GUI, load and run <br />
+<br> .... b) Simulate 2D growth pattern with spherical cell <br />
+<br> ....... To do this, go to 'divide(parent, d1, d2)' part and change the target average cell size (i.e length) from 2.5 to a smaller number, say, 1. Save as 'ex1b_simpleGrowthRoundCell.py', start GUI, load and run <br />
 
 
-Example 2: simple gene expression dynamic 
+## Example 2: simple gene expression dynamic 
 0. Instruction note. The model we will use in this example is 'ex2_constGene.py' which is available in TestModels folder. However, we will show you how to create this file by modifying from the first example (ex1_simpleGrowth.py) and introduce you along the way to additional CellModeller functionalities from what you learn in the first example. 
 1. Import an integrator for solving differential equations of chemical species inside the cell. 
 ... Open 'ex1_simpleGrowth.py' in text editor, save as 'ex2_constGene.py'
