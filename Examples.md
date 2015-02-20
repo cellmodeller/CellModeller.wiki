@@ -51,6 +51,7 @@
 
 ## Example 2: simple gene expression dynamic 
 **0. Instruction note.** The model we will use in this example is 'ex2_constGene.py' which is available in TestModels folder. However, we will show you how to create this file by modifying from the first example (ex1_simpleGrowth.py) and introduce you along the way to additional CellModeller functionalities from what you learn in the first example. 
+
 **1. Import an integrator for solving differential equations of chemical species inside the cell.** 
 ... Open 'ex1_simpleGrowth.py' in text editor, save as 'ex2_constGene.py'
 ... In python import package section, add:
