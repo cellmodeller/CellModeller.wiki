@@ -1,5 +1,5 @@
 # Content
-* Example 1: simple cell growth 
+* 
 * Example 2: simple gene expression dynamic 
 * Example 3: expression of a signalling genes  in a chamber
 * Example 4: cell-cell communication in a chamber
