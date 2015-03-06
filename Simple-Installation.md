@@ -6,4 +6,4 @@ If you already have Miniconda/Anaconda skip to step 2.
 
 2. Re-open Terminal and run 
 
-     conda install -c https://conda.binstar.org/timrudge cellmodeller
+     `conda install -c https://conda.binstar.org/timrudge cellmodeller`
