@@ -2,9 +2,9 @@ If you want to control the installation of CellModeller and its dependencies in 
 
 1. Download (or clone) the [source](www.github.org/haselofflab/cellmodeller4) then,
 
-    cd CellModeller4
+    `cd CellModeller4`
 
-    python setup.py install
+    `python setup.py install`
 
 2. Use [pip](https://pypi.python.org/pypi/pip) - TO DO: we will upload the CellModeller package to PyPI or Binstar very soon!
 
