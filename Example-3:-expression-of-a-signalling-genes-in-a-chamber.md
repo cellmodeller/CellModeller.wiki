@@ -40,7 +40,8 @@ Include integrator and signaling objects to the simulator. Specifically, under '
 
 **2. Specify initial concentration of extracellular signalling molecule**
 
-... Under 'initial(cell)', add:
+In 
+Under 'initial(cell)', add:
 
     cell.signals[:] = [0]
 
