@@ -1,8 +1,11 @@
-**0. Instruction note/Model overview.** 
+**0. Instruction note.** 
 
 The model in this example is 'ex4_simpleCellCellSignaling.py' which is already available in Examples folder. However, we will show you how to create this file yourself by modifying from the third example (ex3_simpleSignal.py). There won't be any new functionality introduced here but we will show how to build upon ex3 a slightly more complicated multicellular behaviour. This model has two cells of different types in the same chamber. Cell type-0 expresses RFP and a signalling molecule x0 constitutively. Cell type-1 has a GFP gene inducible by x0.
+
+**1. Set up the integrator**
+
   
-**1. Add the initial two cells**
+**2. Add the initial two cells**
 
 ... Under 'setup(sim)' , change the part we add cells to:
 
