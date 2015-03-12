@@ -6,22 +6,22 @@
 
     $ python ~/cellmodeller/Scripts/CellModellerGUI.py
 
-... Now you should see cellmodeller GUI like this:
+Now you should see cellmodeller GUI like this:
 
 
 **2. Load and run example1 model from GUI**
 
 2.1) On the GUI, click 'Load' button, go to 'Examples' folder inside cellmodeller main folder and open 'ex1_simpleGrowth.py'
 
-... Now you should see a rod shape representing a cell in the middle of your GUI space:
+Now you should see a rod shape representing a cell in the middle of your GUI space:
 
 2.2) On the GUI, click 'Run' button to start the simulation. To stop the simulation, you can simply close the GUI window. 
 
-... On the GUI when the simulation is running, you should see green cell(s) grows and divides into a colony. Note that you have to to hover your mouse cursor above the GUI to see the updated simulation result. Here is an example of a screen shot:
+- On the GUI when the simulation is running, you should see green cell(s) grows and divides into a colony. Note that you have to to hover your mouse cursor above the GUI to see the updated simulation result. Here is an example of a screen shot:
 
-... In the terminal when the simulation is running, you should see line-by-line printed out simulation result. For each line, the three columns are time point in the simulation, the total number of cells, and the total number of contacts between cells.
+- In the terminal when the simulation is running, you should see line-by-line printed out simulation result. For each line, the three columns are time point in the simulation, the total number of cells, and the total number of contacts between cells.
 
-... In the 'data' folder inside cellmodeller main folder, you should see a new folder name ex1_simpleGrowth-<date and time>. Inside this folder you should see a series of *.pickle file which contain simulation output data from each different time pout. 
+- In the 'data' folder inside cellmodeller main folder, you should see a new folder name ex1_simpleGrowth-<date and time>. Inside this folder you should see a series of *.pickle file which contain simulation output data from each different time pout. 
 
 **3. Learn about the structure of a simple model.**
 
