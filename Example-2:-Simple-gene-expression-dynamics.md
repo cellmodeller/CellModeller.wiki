@@ -16,13 +16,13 @@ The model we will use in this example is 'ex2_constGene.py' which is already ava
 
     sim.init(biophys, regul, None, integ)
 
-**3. Setup intracellular chemical reaction dynamics**
+**2. Setup intracellular chemical reaction dynamics**
 
-3.1) Specify initial conditions. The model in this example only simulates one chemical species inside the cell with initial concentration = 0. To do this, add under 'init(cell)':
+2.1) Specify initial conditions. The model in this example only simulates one chemical species inside the cell with initial concentration = 0. To do this, add under 'init(cell)':
 
     cell.species[:] = [0]
 
-3.2) Specify differential equations. The model in this example has one chemical species called 'x0' being produced at a constant rate 'k1' = 1. To do this, add the following function to your model file:
+2.2) Specify differential equations. The model in this example has one chemical species called 'x0' being produced at a constant rate 'k1' = 1. To do this, add the following function to your model file:
 
     def specRateCL():
       '''return 
@@ -30,23 +30,17 @@ The model we will use in this example is 'ex2_constGene.py' which is already ava
       float x0 = species[0];
       rates[0] = k1;'''
 
-**5. Specify the display of cell color**
+**3. Specify the display of cell color**
 
-... Under 'update(cells)', change from 
-
-    cell.color = [cell.cellType*0.6+0.1, 1.0-cell.cellType*0.6, 0.3]
-
-......to
+Recall in that in the first example (ex1_simpleGrowth.py) we specify the color of an individual cell by cell type. In this example,  we will specify the color of an individual cell by its internal chemical concentration instead. The higher the concentration of 'x0', the more red the cell is. To do this, change 'cell.color' setup to the following:
 
     cell.color = [0.1+cell.species[0]/20.0, 0.1, 0.1]
 
-...... The variable 'cell.color' has three tuple specifying the color of an individual display cell as the mix of red, green and blue, respectively. In ex1, we display cell color by the index of cell type. That color specification simply makes sure that different cell types have different colors. Here, we instead specify cell color according to the level of chemical species inside the cell. Higher level of x0 (cell.species[0]) maps to higher red tone of the cells. 
+**4. Save, open GUI, load and run**
 
-**6. Save, open GUI (see example 1), load and run**
-
-... you should see a growing colony starting from a black cell which gradually turns red over time.
+You should see a growing colony starting from a black cell which gradually turns red over time:
  
-**7. Experiment on different variants of the model through the following exercises.**
+**5. Experiment on different variants of the model through the following exercises.**
 
 ... a) dilution through cell division
 
