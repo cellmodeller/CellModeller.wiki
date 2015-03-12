@@ -15,13 +15,15 @@ Here, we will have cell type 0 and type 1 locating 20 unit away from each other.
     sim.addCell(cellType=0, pos=(-10.0,0,0))  
     sim.addCell(cellType=1, pos=(10.0,0,0)) 
 
-**2. Specify initial concentration of chemical species**
+**3. Specify initial concentration of chemical species**
 
 Under 'init(cell)', change the initial value of cell.species[:] to [0, 0, 0] . This three tuples are for three intracellular chemical species x0, RFP and GFP all starting at 0 concentration.
     
     cell.species[:] = [0, 0, 0]
 
-**3. Specify differential equations for the dynamics of intracellular chemical species.**
+**4. Specify differential equations for the dynamics of intracellular chemical species.**
+
+Note that here we use if/else as we need to specify differential equations for the two cell type differently.  There are three intracellular chemical species we simulate here: x0, RFP and GFP.  x0 diffuse in/out of both cell types but is only produced in cell type-0. RFP is constitutively produced for cell type alone; GFP can be induced by x0 to expressed from cell type-1. 
 
 ... Under 'specRateCL()', change to
 
@@ -49,7 +51,7 @@ Under 'init(cell)', change the initial value of cell.species[:] to [0, 0, 0] . T
     rates[2] = k3*x0*x0/(k4 + x0*x0);
     }
     
-...... Note that here we use if/else as we need to specify differential equations for the two cell type differently.  There are three intracellular chemical species we simulate here: x0, RFP and GFP.  x0 diffuse in/out of both cell types but is only produced in cell type-0. RFP is constitutively produced for cell type alone; GFP can be induced by x0 to expressed from cell type-1. 
+
 
 **5. Specify the displayed of cell color**
 
