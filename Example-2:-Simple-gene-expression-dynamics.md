@@ -13,15 +13,9 @@ First, you have to specify integration parameters. Under 'setup(sim)' beneath 'b
 
      integ = CLEulerIntegrator(sim, 1, max_cells)
 
-Under 'setup(sim)' inside 'sim.init', change from 
-
-    sim.init(biophys, regul, None, None)
-
-to
+Then, include the integrator to the simulator. Specificlly, under 'setup(sim)' you should change 'sim.init' setup to:
 
     sim.init(biophys, regul, None, integ)
-
-This will include the integrator into your simulation 
 
 **3. Specify initial concentration of chemical species**
 
