@@ -38,16 +38,16 @@ Include integrator and signaling objects to the simulator. Specifically, under '
     sigrend = Renderers.GLGridRenderer(sig, integ)
     sim.addRenderer(sigrend)
 
-**2. Specify initial concentration of extracellular signalling molecule**
+**2. Setup the dynamics of intracellular reaction and extracellular reaction-diffusion. 
 
-In 
-Under 'initial(cell)', add:
+2.1) Specify initial condition:
 
+For this example, we have one extracellular signalling molecule with initial concentration = 0. To setup, add the following under 'initial(cell)':
+ 
     cell.signals[:] = [0]
 
-......This specifies that the model simulates one extracellular signalling molecule with initial concentration = 0.
 
-**5.  Specify differential equations for the dynamics of intracellular chemical species.**
+2.2) Specify differential equations for the dynamics of intracellular chemical species.
 
 ... Under 'specRateCL()', change specification of differential equations to
 
