@@ -42,9 +42,11 @@ You should see a growing colony starting from a black cell which gradually turns
  
 **5. Experiment on different variants of the model through the following exercises.**
 
-... a) dilution through cell division
+a) dilution through cell division
 
-...... To do this, try changing initial concentration of x0 to 10 and production rate to 0. Save as 'ex2a_dilution.py'. Run this model to see red color gets diluted out as the colony grows. 
+For this example, the cell starts with x0 concentration = 10, instead of 0, and does produce x0. Thus, the level of x0 should be diluted out over time.  The model file should look like 'ex2a_dilution.py'. You should see cells turn from bright red to dark over time in the simulation. 
+
+
 
 ... b) de-repression through dilution
 
