@@ -3,18 +3,23 @@
 The model in this example is 'ex4_simpleCellCellSignaling.py' which is already available in Examples folder. However, we will show you how to create this file yourself by modifying from the third example (ex3_simpleSignal.py). There won't be any new functionality introduced here but we will show how to build upon ex3 a slightly more complicated multicellular behaviour. This model has two cells of different types in the same chamber. Cell type-0 expresses RFP and a signalling molecule x0 constitutively. Cell type-1 has a GFP gene inducible by x0.
 
 **1. Set up the integrator**
+   
+   Since we have three chemical species (x0, RFP and GFP), you have to change the input for chemical species number of CLCrankNicIntegrator to 3.
 
-  
+     integ = CLCrankNicIntegrator(sim, 1, 3, max_cells, sig, boundcond='reflect'
+
 **2. Add the initial two cells**
 
-... Under 'setup(sim)' , change the part we add cells to:
+Here, we will have cell type 0 and type 1 locating 20 unit away from each other. To do this, under 'setup(sim)' , change the part we add cells to:
 
     sim.addCell(cellType=0, pos=(-10.0,0,0))  
     sim.addCell(cellType=1, pos=(10.0,0,0)) 
 
 **2. Specify initial concentration of chemical species**
 
-... Under 'init(cell)', change the initial value of cell.species[:] to [0, 0, 0] . This is because we will have three intracellular chemical species x0, RFP and GFP
+Under 'init(cell)', change the initial value of cell.species[:] to [0, 0, 0] . This three tuples are for three intracellular chemical species x0, RFP and GFP all starting at 0 concentration.
+    
+    cell.species[:] = [0, 0, 0]
 
 **3. Specify differential equations for the dynamics of intracellular chemical species.**
 
