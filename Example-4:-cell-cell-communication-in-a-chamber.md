@@ -54,12 +54,10 @@ To implement this, change the content of 'specRateCL()' to
 
 **5. Specify the displayed of cell color**
 
-... Under 'update(cells)', change 'cell.color' to 
+Here we would like to display cell colors according to their levels of RFP and GFP instead of their x0 level. Under 'update(cells)', change 'cell.color' to 
 
     cell.color = [0.1+cell.species[1]/20.0, 0.1+cell.species[2]/20.0, 0.1]
 
-...Here we display cell colors according to their levels of RFP and GFP instead of their x0 level. 
-
 **6. Save, open GUI, load and run**
 
-... Now you should see in the chamber a growling red colony on the left and black colony on the right. The red colony secretes red signal which gradually turn cells on the left side of the black colony into gree.  
+... Now you should see in the chamber a growling red colony on the left and black colony on the right. The red colony secretes red signal which gradually turn cells on the left side of the black colony into green.  
