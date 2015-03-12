@@ -31,11 +31,9 @@
 
 ...... b) Global variables. Here you will only see 'max_cells' which specifies the maximal number of simulated cells. 
 
-...... c) 'setup(sim)'. This part is to setup basic model parameters. For now,  we will just look at the part that says 'sim.addCell' which would allow you specify the initial numbers of cell types and their locations. For this particular example, you should only see a single line
+...... c) 'setup(sim)'. This part is to setup basic model parameters. For now,  we will just look at the part that says 'sim.addCell' which would allow you specify the initial numbers of cell types and their locations. For this particular example, you should only see a single line below saying that the model will start with only one cell of type 0 at the position (0,0,0). 
 
     sim.addCell(cellType=0, pos = (0,0,0))
-
-This means the model will start with only one cell of type 0 at the position (0,0,0). 
 
 ...... d) 'init(cell)': this part specifies the size of initial cell(s) and cell growth rates. You should see two lines of codes here 
 
