@@ -24,12 +24,12 @@ These three variables will later be used for specifying the space we simulate th
 
 1.3) Add integrator, diffusion grid and diffusion renderer to simulation setup.
 
-- Under 'setup(sim)', add signal object and change integrator object to the following:
+Under 'setup(sim)', add signal object and change integrator object to the following:
 
     sig = GridDiffusion(sim, 1, grid_dim, grid_size, grid_orig, [10.0])
     integ = CLCrankNicIntegrator(sim, 1, 5, max_cells, sig, boundcond='reflect')
 
-- Include integrator and signaling objects to the simulator. Specifically, under 'setup(sim)', change 'sim.init' to the following: 
+Include integrator and signaling objects to the simulator. Specifically, under 'setup(sim)', change 'sim.init' to the following: 
 
     sim.init(biophys, regul, sig, integ)
 
