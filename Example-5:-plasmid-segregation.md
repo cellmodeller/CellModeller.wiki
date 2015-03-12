@@ -35,3 +35,5 @@ Before a cell divides, each plasmid inside is duplicated. The total plasmid numb
 4. Save, load and run. 
 
 You should see fractal pattern and sectoring pattern emerge as the colony grows:
+
+[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_fractal.png| width 600]]
