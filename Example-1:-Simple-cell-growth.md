@@ -1,7 +1,11 @@
 **1. open GUI**
+
 ... Start a Unix terminal. In Mac, you can find this at Applications>Utilities>Terminal
+
 ... Run cellmodeller python GUI by entering the following in your terminal:
+
     $ python ~/cellmodeller/Scripts/CellModellerGUI.py
+
 ... Now you see cellmodeller GUI like this:
 
 
