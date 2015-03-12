@@ -16,9 +16,9 @@ You may remove the line importing 'CLEulerIntegrator' as 'CLCrankNicIntegrator' 
 
 In global variable section, add:
 
-             grid_size = (4, 4, 4) #grid size
-             grid_dim = (64, 8, 12) #dimension of diffusion space, unit = number of grid
-             grid_orig = (-128, -14, -8) #where to place the diffusion space onto simulation space
+     grid_size = (4, 4, 4) #grid size
+     grid_dim = (64, 8, 12) #dimension of diffusion space, unit = number of grid
+     grid_orig = (-128, -14, -8) #where to place the diffusion space onto simulation space
 
 These three variables will later be used for specifying the space we simulate the diffusion of extracellular signalling. 
 
