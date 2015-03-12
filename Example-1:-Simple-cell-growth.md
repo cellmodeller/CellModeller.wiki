@@ -1,4 +1,4 @@
-**1. open GUI**
+**1. Open GUI**
 
 1.1) Start a Unix terminal. In Mac, you can find this at Applications>Utilities>Terminal
 
