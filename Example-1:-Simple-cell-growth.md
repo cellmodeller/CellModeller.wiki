@@ -16,9 +16,13 @@ Now you should see cellmodeller GUI like this:
 
 Now you should see a rod shape representing a cell in the middle of your GUI space:
 
+[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodellerGUI_load.png | width = 600px]]
+
 2.2) On the GUI, click 'Run' button to start the simulation. To stop the simulation, you can simply close the GUI window. 
 
 - On the GUI when the simulation is running, you should see green cell(s) grows and divides into a colony. Note that you have to to hover your mouse cursor above the GUI to see the updated simulation result. Here is an example of a screen shot:
+
+[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodellerGUI_run.png | width = 600px]]
 
 - In the terminal when the simulation is running, you should see line-by-line printed out simulation result. For each line, the three columns are time point in the simulation, the total number of cells, and the total number of contacts between cells.
 
