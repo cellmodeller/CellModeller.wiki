@@ -49,7 +49,7 @@ For this example, we have one extracellular signalling molecule with initial con
 
 2.2) Specify differential equations for the dynamics of intracellular chemical species.
 
-... Under 'specRateCL()', change specification of differential equations to
+The differential equations for this example are similar to that of 'ex2_constGene.py' but also has with an additional term for x0 diffusing in or out of the cell. The variable 'x0_sig' represents outside the cell.  Diffusion coefficient is D1 = 0.1.  To implement this, change specification of differential equations under 'specRateCL()' to
 
     '''return 
     const float D1 = 0.1f;
@@ -58,7 +58,7 @@ For this example, we have one extracellular signalling molecule with initial con
     float x0_sig = signals[0];
     rates[0] = k1 + D1*(x0_sig-x0)*area/gridVolume;'''
     
-...... this text is similar to that of ex2 with addition of D1 (diffusion constant) and x0_sig (x0 concentration outside the cell).  In this example, x0 is produced inside the cell at rate k1 = 1; x0 can diffuse out of the cell and become x0_sig while x0_sig can diffuse into the cell and become x0. 
+
 
 **6.  Specify differential equations for the dynamics of extracellular signalling molecules.**
 
