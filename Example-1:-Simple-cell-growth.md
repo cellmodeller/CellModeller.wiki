@@ -1,4 +1,4 @@
-**1. Open GUI**
+**1. Open cellmodeller GUI**
 
 1.1) Start a Unix terminal. In Mac, you can find this at Applications>Utilities>Terminal
 
@@ -75,8 +75,10 @@ To do this, go to 'sim.addCell' part of 'setup(sim)' section. Change 'sim.addCel
 
 The new model file should look like 'ex1a_simpleGrowth2Types.py' we provide in ~/cellmodeller/Examples folder. If you restart GUI, load and run this file, you should see result like the following:
  
+[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodellerGUI_ex1a.png | width = 600px]]
 
 b) Simulate 2D growth pattern with spherical cell 
 
 To do this, go to 'divide(parent, d1, d2)' part and change the target average cell size (i.e length) from 2.5 to a smaller number, say, 1. The new model should look like 'ex1b_simpleGrowthRoundCell.py' we provide in ~/cellmodeller/Examples folder. If you restart GUI, load and run this file, you should see result like the following:
 
+[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodellerGUI_ex1b.png | width = 600px]]
