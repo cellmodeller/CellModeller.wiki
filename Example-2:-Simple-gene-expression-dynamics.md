@@ -2,29 +2,26 @@
 
 The model we will use in this example is 'ex2_constGene.py' which is already available in /cellmodeller/Examples folder. However, we will show you how to create this file by modifying from our first example (ex1_simpleGrowth.py) and introduce you along the way to additional CellModeller functionalities. 
 
-**1. Add an integrator to the simulator. **
+**1. Add an integrator to the simulator.**
 
 -Import an integrator package by adding the following to the package import section of your model file.  This integrator will enable the simulator to solve differential equations of chemical species inside the cells. 
 
     from CellModeller.Integration.CLEulerIntegrator import CLEulerIntegrator
 
-**2. Add the integrator to simulation setup** 
-
-... Under 'setup(sim)' beneath 'biophys', add:    
+-Add the integrator to simulation setup. 
+First, you have to specify integration parameters. Under 'setup(sim)' beneath 'biophys', add:    
 
      integ = CLEulerIntegrator(sim, 1, max_cells)
 
-......This will set up the parameter used by the integrator. "1" indicates that there is one species to simulate. 
-
-.... Under 'setup(sim)' inside 'sim.init', change from 
+Under 'setup(sim)' inside 'sim.init', change from 
 
     sim.init(biophys, regul, None, None)
 
-......to
+to
 
     sim.init(biophys, regul, None, integ)
 
-......This will include the integrator into your simulation 
+This will include the integrator into your simulation 
 
 **3. Specify initial concentration of chemical species**
 
