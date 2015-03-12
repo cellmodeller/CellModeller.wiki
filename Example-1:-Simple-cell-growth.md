@@ -25,31 +25,36 @@ Now you should see a rod shape representing a cell in the middle of your GUI spa
 
 **3. Learn about the structure of a simple model.**
 
-... Open 'ex1_simpleGrowth.py' in a text editor (We use emacs here). You should see the python code inside 'ex1_simpleGrowth.py'. The code can be divided into the following components
+Open 'ex1_simpleGrowth.py' in a text editor (We use emacs here). You should see the python code inside 'ex1_simpleGrowth.py'. The code can be divided into the following components
 
-...... a) Package import. The first several lines on the top are for importing relevant python packages for the simulation. We will explain how these packages work later. 
+a) Package import. The first several lines on the top are for importing relevant python packages for the simulation. We will explain how these packages work later. 
 
-...... b) Global variables. Here you will only see 'max_cells' which specifies the maximal number of simulated cells. 
+b) Global variables. Here you will only see 'max_cells' which specifies the maximal number of simulated cells. 
 
-...... c) 'setup(sim)'. This part is to setup basic model parameters. For now,  we will just look at the part that says 'sim.addCell' which would allow you specify the initial numbers of cell types and their locations. For this particular example, you should only see a single line below saying that the model will start with only one cell of type 0 at the position (0,0,0). 
+c) 'setup(sim)'. This part is to setup basic model parameters. For now,  we will just look at the part that says 'sim.addCell' which would allow you specify the initial numbers of cell types and their locations. For this particular example, you should only see a single line below saying that the model will start with only one cell of type 0 at the position (0,0,0). 
 
     sim.addCell(cellType=0, pos = (0,0,0))
 
-...... d) 'init(cell)': this part specifies the size of initial cell(s) and cell growth rates. You should see two lines of codes here 
+d) 'init(cell)'. This part specifies the size of initial cell(s) and cell growth rates. You should see two lines of codes below saying that initial cells should have average size = 2.5 with variability uniformly distributed from 0 to 0.5 and that cells should grow at the rate 2.0   
 
     cell.targetVol = 2.5 + random.uniform(0.0,0.5) 
-
-This means that initial cells should have average size = 2.5 with variability uniformly distributed from 0 to 0.5 
-
     cell.growthRate = 2.0  
 
-......says that cells should grow at the rate 2.0 
+e) 'numSignals()'. This part specifies cell-cell signalling. We don't have this implemented in our simple cell growth simulation so this part is left empty.  --what does this actually do? 
 
-...... e) 'numSignals()': this part specifies cell-cell signalling. We don't have this implemented in our simple cell growth simulation so this part is left empty.  --what to this actually do? 
+f) 'numSpecies()'. This part specifies intracellular gene network. We don't have this implemented in our simple cell growth simulation so this part is left empty. --what does this actually do?
 
-...... f) 'numSpecies()': this part specifies intracellular gene network. We don't have this implemented in our simple cell growth simulation so this part is left empty. --what to this actually do?
+g) 'update(cells)' This part iterates through each cell and update cell states. For this example, the model only updates cell color and cell division status. Here, cell color depends only on cell type and thus remains the same throughout the simulation.  Recall that we only have cell type 0 so cell color would be [0.1, 1, 0.3] ([red, green, blue]). This is why you see all cells on GUI in bright green color.
 
-...... g) 'update(cells)': This part iterates through each cell and flag cells that reach target size for division. It also handles color representation of each cell types displayed in the GUI. 
+    for (id, cell) in cells.iteritems():
+        cell.color = [cell.cellType*0.6+0.1, 1.0-cell.cellType*0.6, 0.3]
+        if cell.volume > cell.targetVol:
+            a = 1
+            cell.asymm = [a,1]
+            cell.divideFlag = True
+
+
+and flag cells that reach target size for division. It also handles color representation of each cell types displayed in the GUI. 
 
 ...... h) 'divide(parent, d1, d2)': This part specifies the target cell size that would trigger cell division. --why there are two separated specification for d1 and d2? --  You should see
 
