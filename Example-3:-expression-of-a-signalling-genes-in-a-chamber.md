@@ -81,4 +81,5 @@ You can define a plane using three parameters specifying 1) location, 2) directi
 
 You should see a growing colony starting from a black cell which gradually turns red over time while the region around the cells also gradually turns red. The dark grey band in the middle of the window represent both the grid area we simulate diffusion and the locations of our physical boundary. Thus, neither diffusing signals nor cells can go outside this dark grey band.
 
+[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_signalling.png| width 600]]
 
