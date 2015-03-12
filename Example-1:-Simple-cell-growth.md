@@ -1,6 +1,6 @@
 **1. open GUI**
 
-... Start a Unix terminal. In Mac, you can find this at Applications>Utilities>Terminal
+1.1 Start a Unix terminal. In Mac, you can find this at Applications>Utilities>Terminal
 
 ... Run cellmodeller python GUI by entering the following in your terminal:
 
