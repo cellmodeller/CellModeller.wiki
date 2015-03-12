@@ -41,6 +41,8 @@ Recall in that in the first example (ex1_simpleGrowth.py) we specify the color o
 **4. Save, open GUI, load and run**
 
 You should see a growing colony starting from a black cell which gradually turns red over time:
+
+[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_constExpr.png| width 600]]
  
 **5. Experiment on different variants of the model through the following exercises.**
 
