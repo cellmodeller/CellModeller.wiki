@@ -12,6 +12,8 @@ The model we will use in this example is 'ex2_constGene.py' which is already ava
 
      integ = CLEulerIntegrator(sim, 1, max_cells)
 
+Note that '1' input parameter is for the number of chemical species we simulate which is only one species in this example. 
+
 1.3) Include the integrator to the simulator. Specificlly, under 'setup(sim)' you should change 'sim.init' setup to:
 
     sim.init(biophys, regul, None, integ)
@@ -44,21 +46,19 @@ You should see a growing colony starting from a black cell which gradually turns
 
 a) dilution through cell division
 
-For this example, the cell starts with x0 concentration = 10, instead of 0, and does produce x0. Thus, the level of x0 should be diluted out over time.  The model file should look like 'ex2a_dilution.py'. You should see cells turn from bright red to dark over time in the simulation. 
+For this example, the cell starts with x0 concentration = 10, instead of 0, and does produce x0. Thus, the level of x0 should be diluted out over time.  The model file should look like 'ex2a_dilution.py'. You should see cells turn from bright red to dark over time in the simulation: 
 
 
 
-... b) de-repression through dilution
+b) de-repression through dilution
 
-...... Here we will have two species, x0 and x1. x0 represses the expression of x1. x0 starts with concentration 10 and is diluted out over time without addition production. x1 starts with concentration 0
+For this example, we will have two species, x0 and x1. x0 represses the expression of x1. x0 starts with concentration 10 and is diluted out over time without addition production. x1 starts with concentration 0. To do this,
 
-......To do this,
+-In setup(sim),  change input of CLEulerIntegrator to 2 as we will have two species now. 
 
-......... In setup(sim),  change in put of CLEulerIntegrator to 2 as we will have two species now. 
+-In init(cell), set cell.species[:] = [10, 0] , i.e., x0 = 10 and x1 = 0
 
-......... In init(cell), set cell.species[:] = [10, 0] , i.e., x0 = 10 and x1 = 0
-
-......... In specRateCL() have
+-In specRateCL(), change differential equations to the code below. Notice that x0 is not produced (rate[0] = k1 = 0) while x1 production is modelled as a Hill repression function with maximal production rate k2 = 1, x0 binding dissociation constant k3 = 2 and Hill coefficient = 2. 
 
         '''return 
         const float k1 = 0.f;
@@ -70,4 +70,4 @@ For this example, the cell starts with x0 concentration = 10, instead of 0, and 
         rates[1] = k2*k3*k3/(k3*k3 + x0*x0);'''
    
         
-...... Run this model to see red color gets diluted out and green color increases as the colony grows.
+-Run this model to see red color gets diluted out and green color increases as the colony grows.
