@@ -32,8 +32,8 @@ Before a cell divides, each plasmid inside is duplicated. The total plasmid numb
         if p == 0: d2.n_a +=1
         else: d2.n_b +=1
 
-4. Save, load and run. 
+**4. Save, load and run.** 
 
-You should see fractal pattern and sectoring pattern emerge as the colony grows:
+You should see fractal/sectoring patterns emerge as the colony grows:
 
 [[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_fractal.png| width 600]]
