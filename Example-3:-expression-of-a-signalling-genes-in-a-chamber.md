@@ -58,39 +58,27 @@ The differential equations for this example are similar to that of 'ex2_constGen
     float x0_sig = signals[0];
     rates[0] = k1 + D1*(x0_sig-x0)*area/gridVolume;'''
     
+2.3)  Specify differential equations for the dynamics of extracellular signalling molecules.
 
+For this model, the only source of 'x0_sig' is diffusion of 'x0' produced from cells. We can implement this by adding this new function:
 
-**6.  Specify differential equations for the dynamics of extracellular signalling molecules.**
+    def sigRateCL():
+        return '''
+          const float D1=0.1f;
+          float x0 = species[0];
+          float x0_sig = signals[0];
+          rates[0] = -D1*(x0_sig-x0)*area/gridVolume;'''
 
-... Add an new function: 
+**3. Define the boundary of the growth chamber**
 
-    def specRateCL():
-
-... Under 'sigRateCL()', add the following specification of differential equations
-
-    '''
-    return 
-    const float D1=0.1f;
-    float x0 = species[0];
-    float x0_sig = signals[0];
-    rates[0] = -D1*(x0_sig-x0)*area/gridVolume;'''
-    
-... This text says that the level of extracellular signal x0_sig increases at the rate depends on the difference between x0 inside the cell (diffusion out) and x0_sig outside the cell (diffusing in).  
-
-**7. Save, open GUI (see example 1), load and run**
-
-... you should see a growing colony starting from a black cell which gradually turns red over time while the region around the cells also gradually turns red. The dark grey band in the middle of the window represent the grid area we simulate diffusion. Thus, you won't see red region diffuse out of this dark grey band.  You should also notice that the colony can extend outside the dark grey region. This is because we have not set the boundary of the growth chamber yet. 
-
-**8. Define the boundary of the growth chamber**
-
-... Under 'setup(sim)', add the boundary of colony growth:
+You can define a plane using three parameters specifying 1) location, 2) direction, 3) stiffness.  Here we will add two planes at location (0,-16,0) and (0, 16,0).  The normal vectors of these planes are (0, 1, 0) and (0, -1, 0). These location and direct will limit the colony to only grow inside the simulated diffusion area.The stiffness of both plane is 1 which mean cell cannot push/penetrate the planes. To implement this, we use a method 'addPlane' of 'biophys' object under 'setup(sim) as the following:
 
     biophys.addPlane((0,-16,0), (0,1,0), 1)
 
     biophys.addPlane((0,16,0), (0,-1,0), 1)
 
-...'addPlane' takes three input variable specifying 1) location, 2) direction, 3) stiffness.  Here we add two planes at location (0,-16,0) and (0, 16,0).  The normal vectors of these planes are (0, 1, 0) and (0, -1, 0). These location and direct will limit the colony to only grow inside the simulated diffusion area.The stiffness of both plane is 1 which mean cell cannot push/penetrate the planes.  
+**4. Save, open GUI, load and run**
 
-**9. Save, open GUI (see example 1), load and run**
+You should see a growing colony starting from a black cell which gradually turns red over time while the region around the cells also gradually turns red. The dark grey band in the middle of the window represent both the grid area we simulate diffusion and the locations of our physical boundary. Thus, neither diffusing signals nor cells can go outside this dark grey band.
 
-... Now you should see cells growing only side the boundary of the simulated diffusion area (dark grey area). 
+
