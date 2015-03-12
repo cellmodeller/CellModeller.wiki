@@ -11,7 +11,7 @@
 
 **2. Load and run example1 model from GUI**
 
-2.1) On the GUI, click 'Load' button, go to 'Examples' folder inside cellmodeller mainfolder and open 'ex1_simpleGrowth.py'
+2.1) On the GUI, click 'Load' button, go to 'Examples' folder inside cellmodeller main folder and open 'ex1_simpleGrowth.py'
 
 ... Now you should see a rod shape representing a cell in the middle of your GUI space:
 
@@ -25,23 +25,23 @@
 
 **3. Learn about the structure of a simple model.**
 
-... close the GUI to stop the simulation 
+... Open 'ex1_simpleGrowth.py' in a text editor (We use emacs here). You should see the python code inside 'ex1_simpleGrowth.py'. The code can be divided into the following components
 
-... open 'ex1_simpleGrowth.py' in a text editor. Here we use gedit 
+...... a) Package import. The first several lines on the top are for importing relevant python packages for the simulation. We will explain how these packages work later. 
 
-... see: you should see the python code inside 'ex1_simpleGrowth.py'. The code can be divided into the following components
+...... b) Global variables. Here you will only see 'max_cells' which specifies the maximal number of simulated cells. 
 
-...... a) Package import: the first several lines on the top are for importing relevant python packages for the simulation. We will explain how these packages work later. 
+...... c) 'setup(sim)'. This part is to setup basic model parameters. For now,  we will just look at the part that says 'sim.addCell' which would allow you specify the initial numbers of cell types and their locations. For this particular example, you should only see a single line
 
-...... b) Global variables: you will only see - 'max_cells' which specifies the maximal number of simulated cells. 
+    sim.addCell(cellType=0, pos = (0,0,0))
 
-...... c) 'setup(sim)': this part is to setup basic model parameters. For now,  we will just look at the part that says 'sim.addCell' which would allow you specify the initial numbers of cell types and their locations. Right now, should see a single line says 'sim.addCell(cellType=0, pos = (0,0,0))'. This means the model will start with only one cell of type 0 at the position (0,0,0). 
+This means the model will start with only one cell of type 0 at the position (0,0,0). 
 
 ...... d) 'init(cell)': this part specifies the size of initial cell(s) and cell growth rates. You should see two lines of codes here 
 
     cell.targetVol = 2.5 + random.uniform(0.0,0.5) 
 
-......says that initial cells should have average size = 2.5 with variability uniformly distributed from 0 to 0.5 
+This means that initial cells should have average size = 2.5 with variability uniformly distributed from 0 to 0.5 
 
     cell.growthRate = 2.0  
 
