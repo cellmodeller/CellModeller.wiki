@@ -1,8 +1,8 @@
 **1. open GUI**
 
-1.1 Start a Unix terminal. In Mac, you can find this at Applications>Utilities>Terminal
+1.1) Start a Unix terminal. In Mac, you can find this at Applications>Utilities>Terminal
 
-... Run cellmodeller python GUI by entering the following in your terminal:
+1.2) Run cellmodeller python GUI by entering the following in your terminal:
 
     $ python ~/cellmodeller/Scripts/CellModellerGUI.py
 
@@ -11,15 +11,15 @@
 
 **2. Load and run example1 model from GUI**
 
-... On the GUI, click 'Load' button, go to 'Examples' folder inside cellmodeller mainfolder and open 'ex1_simpleGrowth.py'
+2.1) On the GUI, click 'Load' button, go to 'Examples' folder inside cellmodeller mainfolder and open 'ex1_simpleGrowth.py'
 
 ... Now you should see a rod shape representing a cell in the middle of your GUI space:
 
-... On the GUI, click 'Run' button
+2.2) On the GUI, click 'Run' button
 
 ... In the terminal, you should see line-by-line printed out simulation result. For each line, the three columns are time point in the simulation, the total number of cells, and the total number of contacts between cells.
 
-... see in GUI: your cell(s) grows and divide into a colony. Note that you have to to hover your mouse  cursor above the GUI to see the updated simulation result. 
+... On the GUI: you should see green cell(s) grows and divides into a colony. Note that you have to to hover your mouse cursor above the GUI to see the updated simulation result. 
 
 **3. Learn about the structure of a simple model.**
 
