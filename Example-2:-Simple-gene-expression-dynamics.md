@@ -4,41 +4,31 @@ The model we will use in this example is 'ex2_constGene.py' which is already ava
 
 **1. Add an integrator to the simulator.**
 
--Import an integrator package by adding the following to the package import section of your model file.  This integrator will enable the simulator to solve differential equations of chemical species inside the cells. 
+1.1) Import an integrator package by adding the following to the package import section of your model file.  This integrator will enable the simulator to solve differential equations of chemical species inside the cells. 
 
     from CellModeller.Integration.CLEulerIntegrator import CLEulerIntegrator
 
--Add the integrator to simulation setup. 
-First, you have to specify integration parameters. Under 'setup(sim)' beneath 'biophys', add:    
+1.2) Create an integrator object. Specifically, under 'setup(sim)' beneath 'biophys', add:    
 
      integ = CLEulerIntegrator(sim, 1, max_cells)
 
-Then, include the integrator to the simulator. Specificlly, under 'setup(sim)' you should change 'sim.init' setup to:
+1.3) Include the integrator to the simulator. Specificlly, under 'setup(sim)' you should change 'sim.init' setup to:
 
     sim.init(biophys, regul, None, integ)
 
-**3. Specify initial concentration of chemical species**
+**3. Setup intracellular chemical reaction dynamics**
 
-... Under 'init(cell)', add:
+3.1) Specify initial conditions. The model in this example only simulates one chemical species inside the cell with initial concentration = 0. To do this, add under 'init(cell)':
 
     cell.species[:] = [0]
 
-......This specifies that the model simulates one chemical species inside the cell with initial concentration = 0.
-
-**4.  Specify differential equations for the dynamic of chemical species.**
-
-... Add an new function: 
+3.2) Specify differential equations. The model in this example has one chemical species called 'x0' being produced at a constant rate 'k1' = 1. To do this, add the following function to your model file:
 
     def specRateCL():
-
-... Under 'specRateCL()', add the following specification of differential equation
-
-    '''return 
-    const float k1 = 1.f;
-    float x0 = species[0];
-    rates[0] = k1;'''
-    
-...... This text specifies that there will be one chemical species in the cell called x0 being constitutively produced at rate k1 = 1
+      '''return 
+      const float k1 = 1.f;
+      float x0 = species[0];
+      rates[0] = k1;'''
 
 **5. Specify the display of cell color**
 
