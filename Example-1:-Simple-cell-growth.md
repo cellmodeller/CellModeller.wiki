@@ -6,20 +6,18 @@
 
     $ python ~/cellmodeller/Scripts/CellModellerGUI.py
 
-... Now you see cellmodeller GUI like this:
+... Now you should see cellmodeller GUI like this:
 
 
 **2. Load and run example1 model from GUI**
 
-... click on GUI: 'Load', go to 'TestModels' folder inside CellModeller main folder. 
+... On the GUI, click 'Load' button, go to 'Examples' folder inside cellmodeller mainfolder and open 'ex1_simpleGrowth.py'
 
-... click on GUI: select and open 'ex1_simpleGrowth.py' 
+... Now you should see a rod shape representing a cell in the middle of your GUI space:
 
-... see: a rod shape in the middle of the GUI empty space. This rod represents your initial cell. 
+... On the GUI, click 'Run' button
 
-... click on GUI: 'Run'
-
-... see in command line: line-by-line printed out simulation result. For each line, the three columns are time point in the simulation, the total number of cells, and the total number of contacts between cells.
+... In the terminal, you should see line-by-line printed out simulation result. For each line, the three columns are time point in the simulation, the total number of cells, and the total number of contacts between cells.
 
 ... see in GUI: your cell(s) grows and divide into a colony. Note that you have to to hover your mouse  cursor above the GUI to see the updated simulation result. 
 
