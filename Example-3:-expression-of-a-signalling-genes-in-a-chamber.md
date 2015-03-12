@@ -1,54 +1,44 @@
-**0. Instruction note.** The model we will use in this example is 'ex3_simpleSignal.py' which is available in TestModels folder. However, we will show you how to create this file yourself by modifying from the second example (ex2_constGene.py) and introduce you along the way to additional CellModeller functionalities from what you learn in the second example.
+**0. Instruction note.** 
 
-**1. Import a (new) integrator and diffusion grid for solving PDE of chemical species inside the cell and extracellular signalling.** 
+The model in this example is 'ex3_simpleSignal.py' which is already available in Examples folder. However, we will show you how to create this file yourself by modifying from the second example (ex2_constGene.py) and introduce you along the way to additional CellModeller functionalities.
 
-... Open 'ex2_constGene.py' in text editor, save as 'ex3_simpleSignal.py'
+**1. Setup an integrator and diffusion grid for solving PDE of chemical species inside the cell and extracellular signalling.** 
 
-... In python import package section, add:
+1.1) Import integrator and diffusion grid packages. Specifically, in python import package section, add:
 
     from CellModeller.Integration.CLCrankNicIntegrator import CLCrankNicIntegrator 
 
     from CellModeller.Signalling.GridDiffusion import GridDiffusion 
 
-......You may remove the line importing 'CLEulerIntegrator' as 'CLCrankNicIntegrator' can handle the dynamic of both intracellular species and extracellular diffusion.
+You may remove the line importing 'CLEulerIntegrator' as 'CLCrankNicIntegrator' can handle the dynamic of both intracellular species and extracellular diffusion.
 
-**2. Define diffusion grid**
+1.2) Define diffusion grid
 
-... In global variable section, add:
+In global variable section, add:
 
              grid_size = (4, 4, 4) #grid size
              grid_dim = (64, 8, 12) #dimension of diffusion space, unit = number of grid
              grid_orig = (-128, -14, -8) #where to place the diffusion space onto simulation space
 
-......These three variables will later be used for specifying the space we simulate the diffusion of extracellular signalling. 
+These three variables will later be used for specifying the space we simulate the diffusion of extracellular signalling. 
 
-**3. Add integrator, diffusion grid and diffusion renderer to simulation setup**
+1.3) Add integrator, diffusion grid and diffusion renderer to simulation setup.
 
-... Under 'setup(sim)', add signal and integrator object:
+- Under 'setup(sim)', add signal object and change integrator object to the following:
 
     sig = GridDiffusion(sim, 1, grid_dim, grid_size, grid_orig, [10.0])
     integ = CLCrankNicIntegrator(sim, 1, 5, max_cells, sig, boundcond='reflect')
 
-...... You should also remove the line: integ = CLEulerIntegrator(sim, 5, max_cells), as we now replace Euler integrator with CrankNic integrator
-
-.... Under 'setup(sim)' inside 'sim.init', change from 
-
-    sim.init(biophys, regul, None, None)
-
-......to
+- Include integrator and signaling objects to the simulator. Specifically, under 'setup(sim)', change 'sim.init' to the following: 
 
     sim.init(biophys, regul, sig, integ)
 
-......This will include the integrator and sig into your simulation
-
-.... Under 'setup(sim)', add
+1.4) Add grid renderer so that we can visualise a diffusing signal. Specifically, under 'setup(sim)' add the following:
 
     sigrend = Renderers.GLGridRenderer(sig, integ)
     sim.addRenderer(sigrend)
 
-......This will enable the GUI to display diffusing signal
-
-**4. Specify initial concentration of extracellular signalling molecule**
+**2. Specify initial concentration of extracellular signalling molecule**
 
 ... Under 'initial(cell)', add:
 
