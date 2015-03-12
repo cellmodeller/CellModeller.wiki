@@ -1,8 +1,9 @@
-**1. Specify python path and open GUI**
+**1. open GUI**
+... Start a Unix terminal. In Mac, you can find this at Applications>Utilities>Terminal
+... Run cellmodeller python GUI by entering the following in your terminal:
+    $ python ~/cellmodeller/Scripts/CellModellerGUI.py
+... Now you see cellmodeller GUI like this:
 
-...In CellModeller 'build/lib.linux-x86_64-2.7/' folder enter in command line: PYTHONPATH=. python CellModeller/GUI/prototypePyGL.py 
-
-...see: GUI open up with empty space
 
 **2. Load and run example1 model from GUI**
 
