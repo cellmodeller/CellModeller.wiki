@@ -8,7 +8,7 @@
 
 Now you should see cellmodeller GUI like this:
 
-[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodellerGUI.png | width = 400px]]
+[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodellerGUI.png | width = 600px]]
 
 **2. Load and run example1 model from GUI**
 
