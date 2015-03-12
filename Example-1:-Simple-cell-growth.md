@@ -44,7 +44,7 @@ e) 'numSignals()'. This part specifies cell-cell signalling. We don't have this 
 
 f) 'numSpecies()'. This part specifies intracellular gene network. We don't have this implemented in our simple cell growth simulation so this part is left empty. --what does this actually do?
 
-g) 'update(cells)' This part iterates through each cell and update cell states. For this example, the model only updates cell color and cell division status. Here, cell color depends only on cell type and thus remains the same throughout the simulation.  Recall that we only have cell type 0 so cell color would be [0.1, 1, 0.3] ([red, green, blue]). This is why you see all cells on GUI in bright green color.
+g) 'update(cells)' This part iterates through each cell and update cell states. For this example, the model only updates cell color and cell division status. Here, cell color depends only on cell type and thus remains the same throughout the simulation.  Recall that we only have cell type 0 so cell color would be \[0.1, 1, 0.3\] ([red, green, blue]). This is why you see all cells on GUI in bright green color.
 
     for (id, cell) in cells.iteritems():
         cell.color = [cell.cellType*0.6+0.1, 1.0-cell.cellType*0.6, 0.3]
