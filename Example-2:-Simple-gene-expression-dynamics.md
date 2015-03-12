@@ -1,14 +1,12 @@
-**0. Instruction note.** The model we will use in this example is 'ex2_constGene.py' which is available in TestModels folder. However, we will show you how to create this file by modifying from the first example (ex1_simpleGrowth.py) and introduce you along the way to additional CellModeller functionalities from what you learn in the first example. 
+**0. Instruction note.** 
 
-**1. Import an integrator for solving differential equations of chemical species inside the cell.** 
+The model we will use in this example is 'ex2_constGene.py' which is already available in /cellmodeller/Examples folder. However, we will show you how to create this file by modifying from our first example (ex1_simpleGrowth.py) and introduce you along the way to additional CellModeller functionalities. 
 
-... Open 'ex1_simpleGrowth.py' in text editor, save as 'ex2_constGene.py'
+**1. Add an integrator to the simulator. **
 
-... In python import package section, add:
+-Import an integrator package by adding the following to the package import section of your model file.  This integrator will enable the simulator to solve differential equations of chemical species inside the cells. 
 
     from CellModeller.Integration.CLEulerIntegrator import CLEulerIntegrator
-
-......This integrator package will enable us to solve differential equations of chemical species inside the cell. 
 
 **2. Add the integrator to simulation setup** 
 
