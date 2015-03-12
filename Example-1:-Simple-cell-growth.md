@@ -53,26 +53,25 @@ g) 'update(cells)' This part iterates through each cell and update cell states. 
             cell.asymm = [a,1]
             cell.divideFlag = True
 
-...... h) 'divide(parent, d1, d2)': This part specifies the target cell size that would trigger cell division. --why there are two separated specification for d1 and d2? --  You should see
+h) 'divide(parent, d1, d2)'. This part specifies the target cell size that would trigger cell division. In this example, the target size has average = 2.5 with variability uniformly distributed from 0 to 0.5
+--  You should see--why there are two separated specification for d1 and d2? 
 
     d1.targetVol = 2.5 + random.uniform(0.0,0.5) 
     d2.targetVol = 2.5 + random.uniform(0.0,0.5) 
 
-...... says that the averaged target size = 2.5 with variability uniformly distributed from 0 to 0.5 
-
 **4. Experiment on different variants of the simple model through the following exercises:**
 
-... a) Simulate 2D growth pattern starting from two cells of different types 
+a) Simulate 2D growth pattern starting from two cells of different types 
 
-...... To do this, go to 'sim.addCell' part of 'setup(sim)' section. Change 'sim.addCell(cellType=0, pos = (0,0,0))' to 
+To do this, go to 'sim.addCell' part of 'setup(sim)' section. Change 'sim.addCell(cellType=0, pos = (0,0,0))' to the code below. This will initiate the model with two different cell types located at (-10,0,0) and (10,0,0).
 
     sim.addCell(cellType=0, pos = (-10,0,0)) 
     sim.addCell(cellType=1, pos = (10,0,0)) 
 
-......this will initiate the model with two different cell types located at (-10,0,0) and (10,0,0).
+The new model file should look like 'ex1a_simpleGrowth2Types.py' we provide in ~/cellmodeller/Examples folder. If you restart GUI, load and run this file, you should see result like the following:
+ 
 
-......save as 'ex1a_simpleGrowth2Types.py', start GUI, load and run 
+b) Simulate 2D growth pattern with spherical cell 
 
-... b) Simulate 2D growth pattern with spherical cell 
+To do this, go to 'divide(parent, d1, d2)' part and change the target average cell size (i.e length) from 2.5 to a smaller number, say, 1. The new model should look like 'ex1b_simpleGrowthRoundCell.py' we provide in ~/cellmodeller/Examples folder. If you restart GUI, load and run this file, you should see result like the following:
 
-....... To do this, go to 'divide(parent, d1, d2)' part and change the target average cell size (i.e length) from 2.5 to a smaller number, say, 1. Save as 'ex1b_simpleGrowthRoundCell.py', start GUI, load and run 
