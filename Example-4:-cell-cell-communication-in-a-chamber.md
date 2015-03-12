@@ -61,3 +61,5 @@ Here we would like to display cell colors according to their levels of RFP and G
 **6. Save, open GUI, load and run**
 
 ... Now you should see in the chamber a growling red colony on the left and black colony on the right. The red colony secretes red signal which gradually turn cells on the left side of the black colony into green.  
+
+[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_cccExample.png| width 600]]
