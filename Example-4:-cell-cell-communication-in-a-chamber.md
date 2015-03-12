@@ -25,9 +25,9 @@ Under 'init(cell)', change the initial value of cell.species[:] to [0, 0, 0] . T
 
 Note that here we use if/else as we need to specify differential equations for the two cell type differently.  There are three intracellular chemical species we simulate here: x0, RFP and GFP.  x0 diffuse in/out of both cell types but is only produced in cell type-0. RFP is constitutively produced for cell type alone; GFP can be induced by x0 to expressed from cell type-1. 
 
-... Under 'specRateCL()', change to
-
-    return 
+To implement this, change the content of 'specRateCL()' to
+     
+    return '''
     const float D1 = 0.1f;
     const float k1 = 1.f;
     const float k2 = 1.f;
@@ -50,8 +50,7 @@ Note that here we use if/else as we need to specify differential equations for t
     rates[1] = 0;
     rates[2] = k3*x0*x0/(k4 + x0*x0);
     }
-    
-
+    '''
 
 **5. Specify the displayed of cell color**
 
