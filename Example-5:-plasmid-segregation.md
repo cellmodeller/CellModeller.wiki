@@ -1,6 +1,13 @@
-**0. Instruction note.** 
+### Overview
 
-The model we will use in this example is 'ex5_colonySector.py' which is already available in /cellmodeller/Examples folder. However, we will show you how to create this file by modifying from our first example (ex1_simpleGrowth.py) and introduce you along the way to additional CellModeller functionalities. This model simulates the system in which an initial cell has two types of incompatible plasmids. As the colony grows, each cell ends up with only one type of plasmid or the other, creating sectoring pattern as presented in [Rudge et al 2013](http://blogs.scientificamerican.com/WSS/post.php?blog=23&post=1085) paper. Note that we do not need differential equation solver and diffusion grid here.
+The model we will use in this example is 'ex5_colonySector.py'. This model simulates the system in which an initial cell has two types of incompatible plasmids. As the colony grows, each cell ends up with only one type of plasmid or the other, creating sectoring pattern as presented in [Rudge et al 2013](http://blogs.scientificamerican.com/WSS/post.php?blog=23&post=1085) paper. 
+
+[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_fractal.png| width 600]]
+
+***
+### Explanation
+
+Below, we will show you how to create this file by modifying from our first example (ex1_simpleGrowth.py) and introduce you along the way to additional CellModeller functionalities. Note that we do not need differential equation solver and diffusion grid from example 2-4 here.
 
 **1. Specify initial plasmid population**
 
@@ -34,6 +41,5 @@ Before a cell divides, each plasmid inside is duplicated. The total plasmid numb
 
 **4. Save, load and run.** 
 
-You should see fractal/sectoring patterns emerge as the colony grows:
+You should see fractal/sectoring patterns emerge as the colony grows.
 
-[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_fractal.png| width 600]]
