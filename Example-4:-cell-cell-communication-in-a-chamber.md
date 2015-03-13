@@ -1,11 +1,11 @@
-## Overview
+### Overview
 
 The model in this example is 'ex4_simpleCellCellSignaling.py'. This model simulates a communication between two cell types in the same chamber. Cell type-0 expresses RFP and a signalling molecule x0 constitutively. Cell type-1 has a GFP gene inducible by x0. The simulation output should look like the following:
 
 [[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_cccExample.png| width 600]]
 
 ***
-## Explanation
+### Explanation
 
  Below, we will show you how to create this file yourself by modifying from the third example (ex3_simpleSignal.py). There won't be any new functionality introduced here but we will show how to build upon ex3 a slightly more complicated multicellular behaviour. 
 
