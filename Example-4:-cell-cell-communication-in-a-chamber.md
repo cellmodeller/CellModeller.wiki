@@ -1,6 +1,13 @@
-**0. Instruction note.** 
+## Overview
 
-The model in this example is 'ex4_simpleCellCellSignaling.py' which is already available in Examples folder. However, we will show you how to create this file yourself by modifying from the third example (ex3_simpleSignal.py). There won't be any new functionality introduced here but we will show how to build upon ex3 a slightly more complicated multicellular behaviour. This model has two cells of different types in the same chamber. Cell type-0 expresses RFP and a signalling molecule x0 constitutively. Cell type-1 has a GFP gene inducible by x0.
+The model in this example is 'ex4_simpleCellCellSignaling.py'. This model simulates a communication between two cell types in the same chamber. Cell type-0 expresses RFP and a signalling molecule x0 constitutively. Cell type-1 has a GFP gene inducible by x0. The simulation output should look like the following:
+
+[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_cccExample.png| width 600]]
+
+***
+## Explanation
+
+ Below, we will show you how to create this file yourself by modifying from the third example (ex3_simpleSignal.py). There won't be any new functionality introduced here but we will show how to build upon ex3 a slightly more complicated multicellular behaviour. 
 
 **1. Set up the integrator**
    
@@ -62,4 +69,3 @@ Here we would like to display cell colors according to their levels of RFP and G
 
 ... Now you should see in the chamber a growling red colony on the left and black colony on the right. The red colony secretes red signal which gradually turn cells on the left side of the black colony into green.  
 
-[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_cccExample.png| width 600]]
