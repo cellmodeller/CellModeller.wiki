@@ -1,4 +1,4 @@
-**0. Instruction note.** 
+### Overview
 
 The model in this example is 'ex3_simpleSignal.py' which is already available in Examples folder. However, we will show you how to create this file yourself by modifying from the second example (ex2_constGene.py) and introduce you along the way to additional CellModeller functionalities.
 
