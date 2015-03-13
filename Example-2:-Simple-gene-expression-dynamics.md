@@ -16,6 +16,9 @@ The models we will use in this example are:
 
 [[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_derepression.png| width 600]]
 
+### Explanation
+***
+
 
 Below, we will show you how to create these files by modifying from our first example (ex1_simpleGrowth.py) and introduce you along the way to additional CellModeller functionalities. 
 
