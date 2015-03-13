@@ -1,6 +1,21 @@
-**0. Instruction note.** 
+**0. Overview.** 
 
-The model we will use in this example is 'ex2_constGene.py' which is already available in /cellmodeller/Examples folder. However, we will show you how to create this file by modifying from our first example (ex1_simpleGrowth.py) and introduce you along the way to additional CellModeller functionalities. 
+The models we will use in this example are:
+
+- 'ex2_constGene.py' for simulating a single gene, x0, constitutively expressing as the colony grows. We display the concentration of x0 in red. Therefore, in the GUI , you should see a growing colony starting from a black cell which gradually turns red over time:
+
+[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_constExpr.png| width 600]]
+
+- 'ex2a_dilution.py' for simulating the dilution of a protein x0, displayed again in red. In the GUI, you should see cells turn from bright red to dark over time:
+
+[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_dilution.png| width 600]]
+
+- 'ex2b_diluteRepression.py' for simulating de-repression through dilution. For this example, we will have two species, x0 and x1. x0 represses the expression of x1. x0 starts with concentration 10 and is diluted out over time without additional production. x1 starts with concentration 0. 
+
+[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_derepression.png| width 600]]
+
+
+Below, we will show you how to create these files by modifying from our first example (ex1_simpleGrowth.py) and introduce you along the way to additional CellModeller functionalities. 
 
 **1. Add an integrator to the simulator.**
 
@@ -40,17 +55,17 @@ Recall in that in the first example (ex1_simpleGrowth.py) we specify the color o
 
 **4. Save, open GUI, load and run**
 
-You should see a growing colony starting from a black cell which gradually turns red over time:
 
-[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_constExpr.png| width 600]]
+
+
  
 **5. Experiment on different variants of the model through the following exercises.**
 
 a) dilution through cell division
 
-For this example, the cell starts with x0 concentration = 10, instead of 0, and does produce x0. Thus, the level of x0 should be diluted out over time.  The model file should look like 'ex2a_dilution.py'. You should see cells turn from bright red to dark over time in the simulation: 
+For this example, the cell starts with x0 concentration = 10, instead of 0, and does produce x0. Thus, the level of x0 should be diluted out over time.  The model file should look like 'ex2a_dilution.py'.  in the simulation: 
 
-[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_dilution.png| width 600]]
+
 
 b) de-repression through dilution
 
@@ -74,4 +89,4 @@ For this example, we will have two species, x0 and x1. x0 represses the expressi
         
 -Save, load and run this model to see red color gets diluted out and green color increases as the colony grows:
 
-[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_derepression.png| width 600]]
+
