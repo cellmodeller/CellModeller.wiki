@@ -55,17 +55,14 @@ Recall in that in the first example (ex1_simpleGrowth.py) we specify the color o
 
 **4. Save, open GUI, load and run**
 
+Now you should see a growing colony gradually turns red. 
 
 
-
- 
 **5. Experiment on different variants of the model through the following exercises.**
 
 a) dilution through cell division
 
-For this example, the cell starts with x0 concentration = 10, instead of 0, and does produce x0. Thus, the level of x0 should be diluted out over time.  The model file should look like 'ex2a_dilution.py'.  in the simulation: 
-
-
+For this example, the cell starts with x0 concentration = 10, instead of 0, and does produce x0. Thus, the level of x0 should be diluted out over time.  Running this model to see a growing colony turns from red to black. 
 
 b) de-repression through dilution
 
@@ -86,7 +83,5 @@ For this example, we will have two species, x0 and x1. x0 represses the expressi
         rates[0] = k1;
         rates[1] = k2*k3*k3/(k3*k3 + x0*x0);'''
    
-        
 -Save, load and run this model to see red color gets diluted out and green color increases as the colony grows:
-
 
