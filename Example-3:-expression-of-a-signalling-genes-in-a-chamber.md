@@ -1,6 +1,11 @@
 ### Overview
 
-The model in this example is 'ex3_simpleSignal.py' which is already available in Examples folder. However, we will show you how to create this file yourself by modifying from the second example (ex2_constGene.py) and introduce you along the way to additional CellModeller functionalities.
+The model we will use in this example is 'ex3_simpleSignal.py'.  This model simulates constitutive production of a molecule x0 (displayed in red) which can also diffuse from the cell. In addition, the model also includes two physical boundaries that confine colony growth in a narrow chamber. The output of the simulation should look like the following:
+
+[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_signalling.png| width 600]]
+
+
+The model in this example is  which is already available in Examples folder. However, we will show you how to create this file yourself by modifying from the second example (ex2_constGene.py) and introduce you along the way to additional CellModeller functionalities.
 
 **1. Setup an integrator and diffusion grid for solving PDE of chemical species inside the cell and extracellular signalling.** 
 
@@ -81,5 +86,5 @@ You can define a plane using three parameters specifying 1) location, 2) directi
 
 You should see a growing colony starting from a black cell which gradually turns red over time while the region around the cells also gradually turns red. The dark grey band in the middle of the window represent both the grid area we simulate diffusion and the locations of our physical boundary. Thus, neither diffusing signals nor cells can go outside this dark grey band.
 
-[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_signalling.png| width 600]]
+
 
