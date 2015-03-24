@@ -1,0 +1,1 @@
+The first time you run CellModeller, you have to set up the OpenCL hardware settings, which are saved into the configuration file.
