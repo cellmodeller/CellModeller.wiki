@@ -1,5 +1,7 @@
 This is a simple guide to CellModeller:
 
+[[An simple overview of the simulation|Simulation Overview]]
+
 [[Running CellModeller for the first time]]
 
 [[GUI interface]]
@@ -10,6 +12,5 @@ Models
 
 Output pickles
 
-[[An simple overview of the simulation|Simulation Overview]]
 
 A technical overview of the simulation
