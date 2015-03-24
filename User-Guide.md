@@ -1,10 +1,15 @@
-**GUI Interface**
+This is a simple guide to CellModeller:
 
-There are 4 buttons in the CellModeller GUI:
+Running CellModeller for the first time
 
-Load Model
-Load Pickle
-Reset Simulation
-Run
+GUI interface
 
+Running CellModeller without the GUI
 
+Models
+
+Output pickles
+
+An simple overview of the simulation
+
+A technical overview of the simulation
