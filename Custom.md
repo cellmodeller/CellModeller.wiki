@@ -21,4 +21,17 @@ Then install:
 Unfortunately some of the python packages required don't play well with setuptools/distutils, so you will have to install them manually. We highly recommend using [Conda](http://conda.pydata.org/miniconda.html) if possible because all dependencies are nicely handled.  
 
 ## User setup  
-The CellModeller installer creates a folder ~/cellmodeller, which contains 
+The CellModeller installer sets and environment variable CMPATH (=~/cellmodeller by default), which contains folders: 
+ 
+    $CMPATH:
+        - Scripts  
+        - Examples  
+        - Doc  
+        ...
+
+These folders are simply copied from the source distribution. The install script also creates empty folders for user models and output data:  
+
+    $CMPATH:  
+        - Models  
+        - data
+        ...
