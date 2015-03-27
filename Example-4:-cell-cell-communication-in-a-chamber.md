@@ -2,7 +2,7 @@
 
 The model in this example is 'ex4_simpleCellCellSignaling.py'. This model simulates a communication between two cell types in the same chamber. Cell type-0 expresses RFP and a signalling molecule x0 constitutively. Cell type-1 has a GFP gene inducible by x0. The simulation output should look like the following:
 
-[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_cccExample.png| width 600]]
+[[https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/ExampleImages/cellmodeller_cccExample.png| width 600]]
 
 ***
 ### Explanation
@@ -68,4 +68,3 @@ Here we would like to display cell colors according to their levels of RFP and G
 **6. Save, open GUI, load and run**
 
 ... Now you should see in the chamber a growling red colony on the left and black colony on the right. The red colony secretes red signal which gradually turn cells on the left side of the black colony into green.  
-
