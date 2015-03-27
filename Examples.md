@@ -1,4 +1,3 @@
-# Content
 * [Example 1: simple cell growth](https://github.com/HaseloffLab/CellModeller/wiki/Example-1:-Simple-cell-growth)
 [[https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/ExampleImages/cellmodeller_simpleGrowth.png| width 600]]
 
