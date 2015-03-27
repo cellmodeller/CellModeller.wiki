@@ -1,4 +1,4 @@
-### Standard
+### Easy
 The easiest way to install CellModeller is to download the
 [latest installer](https://github.com/HaseloffLab/CellModeller/releases), and then:
 
@@ -29,3 +29,5 @@ Then install:
 
     cd CellModeller
     python setup.py install  
+
+Unfortunately some of the python packages required don't play well with setuptools/distutils, so you will have to install them manually. We highly recommend using [Conda](http://conda.pydata.org/miniconda.html) if possible because all dependencies are nicely handled.
