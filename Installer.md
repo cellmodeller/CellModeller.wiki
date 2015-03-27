@@ -7,4 +7,4 @@ The easiest way to install CellModeller is to download the
 
 
 This is the best option if you are new to Python programming or just want to try out CellModeller.
-If you want to integrate CellModeller into your existing Python environment, then you probably want to install manually:
+If you want to integrate CellModeller into your existing Python environment, then you probably want to install [manually](Custom).
