@@ -8,7 +8,7 @@
 
 Now you should see cellmodeller GUI like this:
 
-[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodellerGUI.png | width = 600px]]
+[[https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/ExampleImages/cellmodellerGUI.png | width = 600px]]
 
 **2. Load and run example1 model from GUI**
 
@@ -16,13 +16,13 @@ Now you should see cellmodeller GUI like this:
 
 Now you should see a rod shape representing a cell in the middle of your GUI space:
 
-[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodellerGUI_load.png | width = 600px]]
+[[https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/ExampleImages/cellmodellerGUI_load.png | width = 600px]]
 
 2.2) On the GUI, click 'Run' button to start the simulation. To stop the simulation, you can simply close the GUI window. 
 
 - On the GUI when the simulation is running, you should see green cell(s) grows and divides into a colony. Note that you have to to hover your mouse cursor above the GUI to see the updated simulation result. Here is an example of a screen shot:
 
-[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodellerGUI_run.png | width = 600px]]
+[[https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/ExampleImages/cellmodellerGUI_run.png | width = 600px]]
 
 - In the terminal when the simulation is running, you should see line-by-line printed out simulation result. For each line, the three columns are time point in the simulation, the total number of cells, and the total number of contacts between cells.
 
@@ -45,9 +45,9 @@ d) 'init(cell)'. This part specifies the size of initial cell(s) and cell growth
     cell.targetVol = 2.5 + random.uniform(0.0,0.5) 
     cell.growthRate = 2.0  
 
-e) 'numSignals()'. This part specifies cell-cell signalling. We don't have this implemented in our simple cell growth simulation so this part is left empty.  --what does this actually do? 
+e) 'numSignals()'. This part specifies cell-cell signalling. We don't have this implemented in our simple cell growth simulation so this part is left empty.  --what does this actually do? **TJR:** This is not actually used any longer so can be taken out of the examples.
 
-f) 'numSpecies()'. This part specifies intracellular gene network. We don't have this implemented in our simple cell growth simulation so this part is left empty. --what does this actually do?
+f) 'numSpecies()'. This part specifies intracellular gene network. We don't have this implemented in our simple cell growth simulation so this part is left empty. --what does this actually do? **TJR:** This is not actually used any longer so can be taken out of the examples.
 
 g) 'update(cells)' This part iterates through each cell and update cell states. For this example, the model only updates cell color and cell division status. Here, cell color depends only on cell type and thus remains the same throughout the simulation.  Recall that we only have cell type 0 so cell color would be \[0.1, 1, 0.3\] ([red, green, blue]). This is why you see all cells on GUI in bright green color. The code below also checks whether a cell volume reaches the target volume. If so, the cell is flagged for division. 'cell.asym' specifies that cell division should be symmetric. 
 
@@ -75,10 +75,10 @@ To do this, go to 'sim.addCell' part of 'setup(sim)' section. Change 'sim.addCel
 
 The new model file should look like 'ex1a_simpleGrowth2Types.py' we provide in ~/cellmodeller/Examples folder. If you restart GUI, load and run this file, you should see result like the following:
  
-[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodellerGUI_ex1a.png | width = 600px]]
+[[https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/ExampleImages/cellmodellerGUI_ex1a.png | width = 600px]]
 
 b) Simulate 2D growth pattern with spherical cell 
 
 To do this, go to 'divide(parent, d1, d2)' part and change the target average cell size (i.e length) from 2.5 to a smaller number, say, 1. The new model should look like 'ex1b_simpleGrowthRoundCell.py' we provide in ~/cellmodeller/Examples folder. If you restart GUI, load and run this file, you should see result like the following:
 
-[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodellerGUI_ex1b.png | width = 600px]]
+[[https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/ExampleImages/cellmodellerGUI_ex1b.png | width = 600px]]
