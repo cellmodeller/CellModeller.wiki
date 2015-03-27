@@ -2,7 +2,7 @@
 
 The model we will use in this example is 'ex3_simpleSignal.py'.  This model simulates constitutive production of a molecule x0 (displayed in red) which can also diffuse from the cell. In addition, the model also includes two physical boundaries that confine colony growth in a narrow chamber. The output of the simulation should look like the following:
 
-[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_signalling.png| width 600]]
+[[https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/ExampleImages/cellmodeller_signalling.png| width 600]]
 
 ***
 ### Explanation
@@ -88,6 +88,5 @@ You can define a plane using three parameters specifying 1) location, 2) directi
 **4. Save, open GUI, load and run**
 
 You should see a growing colony starting from a black cell which gradually turns red over time while the region around the cells also gradually turns red. The dark grey band in the middle of the window represent both the grid area we simulate diffusion and the locations of our physical boundary. Thus, neither diffusing signals nor cells can go outside this dark grey band.
-
 
 
