@@ -2,7 +2,7 @@
 
 The model we will use in this example is 'ex5_colonySector.py'. This model simulates the system in which an initial cell has two types of incompatible plasmids. As the colony grows, each cell ends up with only one type of plasmid or the other, creating sectoring pattern as presented in [Rudge et al 2013](http://blogs.scientificamerican.com/WSS/post.php?blog=23&post=1085) paper. 
 
-[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_fractal.png| width 600]]
+[[https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/ExampleImages/cellmodeller_fractal.png| width 600]]
 
 ***
 ### Explanation
@@ -42,4 +42,3 @@ Before a cell divides, each plasmid inside is duplicated. The total plasmid numb
 **4. Save, load and run.** 
 
 You should see fractal/sectoring patterns emerge as the colony grows.
-
