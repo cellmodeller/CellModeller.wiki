@@ -1,5 +1,5 @@
 # Content
-* [Example 1: simple cell growth](https://github.com/HaseloffLab/CellModeller4/wiki/Example-1:-Simple-cell-growth)
+* [Example 1: simple cell growth](https://github.com/HaseloffLab/CellModeller/wiki/Example-1:-Simple-cell-growth)
 [[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_simpleGrowth.png| width 600]]
 
 * [Example 2: simple gene expression dynamics](https://github.com/HaseloffLab/CellModeller4/wiki/Example-2:-Simple-gene-expression-dynamics)
