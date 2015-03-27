@@ -4,15 +4,15 @@ The models we will use in this example are:
 
 - 'ex2_constGene.py' for simulating a single gene, x0, constitutively expressing as the colony grows. We display the concentration of x0 in red. Therefore, in the GUI , you should see a growing colony starting from a black cell which gradually turns red over time:
 
-[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_constExpr.png| width 600]]
+[[https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/ExampleImages/cellmodeller_constExpr.png| width 600]]
 
 - 'ex2a_dilution.py' for simulating the dilution of a protein x0, displayed again in red. In the GUI, you should see cells turn from bright red to dark over time:
 
-[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_dilution.png| width 600]]
+[[https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/ExampleImages/cellmodeller_dilution.png| width 600]]
 
 - 'ex2b_diluteRepression.py' for simulating de-repression through dilution. For this example, we will have two species, x0 and x1. x0 represses the expression of x1. x0 starts with concentration 10 and is diluted out over time without additional production. x1 starts with concentration 0. 
 
-[[https://github.com/HaseloffLab/CellModeller4/blob/master/Doc/cellmodeller_derepression.png| width 600]]
+[[https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/ExampleImages/cellmodeller_derepression.png| width 600]]
 
 ***
 ### Explanation
@@ -86,4 +86,3 @@ For this example, we will have two species, x0 and x1. x0 represses the expressi
         rates[1] = k2*k3*k3/(k3*k3 + x0*x0);'''
    
 -Save, load and run this model to see red color gets diluted out and green color increases as the colony grows:
-
