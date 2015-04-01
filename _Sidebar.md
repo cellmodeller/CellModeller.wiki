@@ -1,8 +1,8 @@
 ## [[Home]]
 
-## [[Installation]]
-
 ## [[Gallery]]
+
+## [[Installation]]
 
 ## [[User guide]]
 
