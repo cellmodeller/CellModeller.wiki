@@ -1,9 +1,2 @@
-## 1. [[Installation]]
-
-## 2. [[User guide]]
-
-## 3. [[Examples]]
-
-## 4. [[Technical documentation]]
-
+<img src="https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/OtherImages/boundary.png" alt="Cells" width="800px"/>
 
