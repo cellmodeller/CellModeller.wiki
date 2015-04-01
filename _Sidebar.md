@@ -1,7 +1,7 @@
-## 1. [[Installation]]
+## [[Installation]]
 
-## 2. [[User guide]]
+## [[User guide]]
 
-## 3. [[Examples]]
+## [[Examples]]
 
-## 4. [[Technical documentation]]
+## [[Technical documentation]]
