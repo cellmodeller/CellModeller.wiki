@@ -1,5 +1,7 @@
 ## [[Installation]]
 
+## [[Gallery]]
+
 ## [[User guide]]
 
 ## [[Examples]]
