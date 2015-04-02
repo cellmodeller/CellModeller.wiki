@@ -1,3 +1,7 @@
+Click images for videos...
+
+### Random walk in colour space:
+
 [![alt text][2]][1]
 
   [1]: https://www.youtube.com/embed/6fgO-Qz_vZw
