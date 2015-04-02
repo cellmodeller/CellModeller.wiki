@@ -1,2 +1,7 @@
 # **CellModeller**
 
+CellModeller is a <a href="www.python.org">Python</a>-based framework for modelling large-scale multi-cellular systems, 
+such as biofilms, plant and animal tissue. We have developed models of cellular biophysics, gene regulation and other
+intracellular processes, and intercellular signalling. 
+The idea of CellModeller is to create a system to simulate these models in populations of
+growing and dividing cells.
