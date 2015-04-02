@@ -5,3 +5,5 @@ such as biofilms, plant and animal tissue. We have developed models of cellular 
 intracellular processes, and intercellular signalling. 
 The idea of CellModeller is to create a system to simulate these models in populations of
 growing and dividing cells.
+
+[[ https://github.com/HaseloffLab/CellModeller4_private/blob/master/Doc/modules.png | height = 400px ]]  
