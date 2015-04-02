@@ -8,7 +8,7 @@ growing and dividing cells.
 
 [![alt text][2]][1]
 
-  [1]: https://github.com/HaseloffLab/CellModeller4/wiki/SimulationOverview
+  [1]: https://github.com/HaseloffLab/CellModeller4/wiki/Simulation_Overview
   [2]: https://github.com/HaseloffLab/CellModeller4_private/blob/master/Doc/modules.png 
 
 [[ https://github.com/HaseloffLab/CellModeller4_private/blob/master/Doc/modules.png | height = 400px ]]  
