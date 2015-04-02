@@ -6,4 +6,9 @@ intracellular processes, and intercellular signalling.
 The idea of CellModeller is to create a system to simulate these models in populations of
 growing and dividing cells.
 
+[![alt text][2]][1]
+
+  [1]: https://github.com/HaseloffLab/CellModeller4/wiki/SimulationOverview
+  [2]: https://github.com/HaseloffLab/CellModeller4_private/blob/master/Doc/modules.png 
+
 [[ https://github.com/HaseloffLab/CellModeller4_private/blob/master/Doc/modules.png | height = 400px ]]  
