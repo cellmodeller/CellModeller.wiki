@@ -1,29 +1,17 @@
-### Running the GUI
-
-Download the installer 
-(<a href="https://github.com/HaseloffLab/CellModeller/releases/download/4.1.0/InstallCellModeller-4.1.0-OSX.tgz">OSX</a>, 
-<a href="https://github.com/HaseloffLab/CellModeller/releases/download/4.1.0/InstallCellModeller-4.1.0-Linux64.tgz">Linux</a>),
-double click to extract, and then double click InstallCellModeller (on Linux, run the
-InstallCellModeller.sh script). Then open Terminal and:  
-
-<pre><code>$ cmgui
-</code></pre>
-
-<p>You can now load and run models, take a look at the 
-<a href="https://github.com/HaseloffLab/CellModeller/wiki/User-Guide">user guide</a> 
-and 
-<a href="https://github.com/HaseloffLab/CellModeller/wiki/Examples">examples</a> 
-(also in ~/cellmodeller/Examples).
-</p>
-
-<p>Or you can work directly in Python:</p>
+### Using the CellModeller python package 
+The installer creates a shortcut to the Python interpreter inside the bundled Miniconda.
+This is where the CellModeller python package is installed. So to run python code that imports
+CellModeller modules you should use:
 
 <pre><code>$ cmpython
 </code></pre>
 
-<p>Take a look at the batch script (<a
+If you installed the python package manually ([[Custom installation]]) then you should obviously use the python that you installed into.
+ 
+You can then write scripts that create and step simulations, check and analyse the state of simulations, load simulations from saved data files, or incorporate them into other python software.
+Take a look at the batch script (<a
 href="https://github.com/HaseloffLab/CellModeller/blob/master/Scripts/batch.py">cellmodeller/Scripts/batch.py</a>)
-to see a simple example.<p>
+to see a simple example of creating and stepping a simulation.
 
 Currently in progress, check back soon!
 
