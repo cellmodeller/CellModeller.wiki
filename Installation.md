@@ -1,3 +1,19 @@
-### [[Installer]]
+### Installer
+
+Download the installer 
+(<a href="https://github.com/HaseloffLab/CellModeller/releases/download/4.1.0/InstallCellModeller-4.1.0-OSX.tgz">OSX</a>, 
+<a href="https://github.com/HaseloffLab/CellModeller/releases/download/4.1.0/InstallCellModeller-4.1.0-Linux64.tgz">Linux</a>),
+double click to extract, and then double click InstallCellModeller (on Linux, run the
+InstallCellModeller.sh script). Then open Terminal and:  
+
+<pre><code>$ cmgui
+</code></pre>
+
+<p>You can now load and run models, take a look at the 
+<a href="https://github.com/HaseloffLab/CellModeller/wiki/User-Guide">user guide</a> 
+and 
+<a href="https://github.com/HaseloffLab/CellModeller/wiki/Examples">examples</a> 
+(also in ~/cellmodeller/Examples).
+</p>
 
 ### [[Custom]]
