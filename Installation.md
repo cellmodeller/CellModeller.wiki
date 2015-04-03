@@ -16,4 +16,6 @@ and
 (also in ~/cellmodeller/Examples).
 </p>
 
-### [[Custom]]
+### [[Custom installation]]
+
+To manually install the CellModeller python package, or to see what the installer is doing click the link above.
