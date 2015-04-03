@@ -1,3 +1,20 @@
+### Running the GUI
+
+The installer 
+(<a href="https://github.com/HaseloffLab/CellModeller/releases/download/4.1.0/InstallCellModeller-4.1.0-OSX.tgz">OSX</a>, 
+<a href="https://github.com/HaseloffLab/CellModeller/releases/download/4.1.0/InstallCellModeller-4.1.0-Linux64.tgz">Linux</a>)
+creates script to run the CellModeller user interface via the command:  
+
+<pre><code>$ cmgui
+</code></pre>
+
+<p>You can now load and run models, take a look at the 
+<a href="https://github.com/HaseloffLab/CellModeller/wiki/User-Guide">user guide</a> 
+and 
+<a href="https://github.com/HaseloffLab/CellModeller/wiki/Examples">examples</a> 
+(also in ~/cellmodeller/Examples).
+</p>
+
 ### Using the CellModeller python package 
 The installer creates a shortcut to the Python interpreter inside the bundled Miniconda.
 This is where the CellModeller python package is installed. So to run python code that imports
