@@ -1,3 +1,7 @@
+## Note: 
+These descriptions of the example models are rough drafts, the info on launching CellModeller and the GUI are out-of-date. The example models themselves work fine and the output shown here is what you should expect to see. Update coming soon...
+
+
 ## [Example 1: simple cell growth](https://github.com/HaseloffLab/CellModeller/wiki/Example-1:-Simple-cell-growth)
 [[https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/ExampleImages/cellmodeller_simpleGrowth.png| width 600]]
 
