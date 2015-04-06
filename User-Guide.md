@@ -69,12 +69,12 @@ Outside of the GUI you can also load saved pickle files and analyse or visualise
 ### Creating figures and videos
 The saved pickle files mentioned above can be used to create high quality PDF figures using [Scripts/Draw2DPDF.py](https://github.com/HaseloffLab/CellModeller/tree/master/Scripts/Draw2DPDF.py) as follows:
 
-<pre><code>$cmpython Scripts/Draw2DPDF.py <data file>.pickle
+<pre><code>$ cmpython Scripts/Draw2DPDF.py <data file>.pickle
 </code></pre>
 
 where <data file>.pickle is the path to your saved data. You can also create figures from a set of pickles, in particular all the files saved from a given simulation (~/cellmodeller/data) like this:
 
-<pre><code>$cmpython Scripts/Draw2DPDF.py ~/cellmodeller/data/<dir name>/\*.pickle
+<pre><code>$ cmpython Scripts/Draw2DPDF.py ~/cellmodeller/data/&lt;dir name&gt;/.pickle
 </code></pre>
 
 where <dir name> is the directory name of your simulation run.
