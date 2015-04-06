@@ -49,8 +49,7 @@ There are variants on this script for running sequences of simulations, e.g. sca
 #### Saving data
 By default CellModeller will save simulation data in ~/cellmodeller/data. Each time you run a simulation (either in the GUI or directly via python) a new directory is created with the model name and data/time of the run. Periodically the state of the simulation is saved here in a [pickle](https://docs.python.org/2/library/pickle.html) file. In the model specification you can choose how often (if at all) to save data, e.g.
 
-<pre><code>
-def setup(sim):
+<pre><code>def setup(sim):
     # Set up your model here
     # ...
 
@@ -65,7 +64,17 @@ specifies to save every 10th simulation step. Beware that data can take up a lot
 In the GUI you can load any saved pickle file by clicking the "Load pickle file" button. Each pickle also contains the model that generated it, so you can now continue to simulate by pressing the "Run" button.
 
 ##### Python
-Outside of the GUI you can also load saved pickle files and analyse or visualise the state of the simulation. [Scripts/Draw2DPDF.py]() loads a pickle in this way and uses the data to generate a PDF figure. We hope to create a utility module to contain many of these common script functions, and many more useful scripts will be added soon.
+Outside of the GUI you can also load saved pickle files and analyse or visualise the state of the simulation. [Scripts/Draw2DPDF.py](https://github.com/HaseloffLab/CellModeller/tree/master/Scripts/Draw2DPDF.py) loads a pickle in this way and uses the data to generate a PDF figure. We hope to create a utility module to contain many of these common script functions, and many more useful scripts will be added soon.
 
 ### Creating figures and videos
-The saved pickle files mentioned above can be used to create high quality PDF figures using [Scripts/Draw2DPDF.py]()
+The saved pickle files mentioned above can be used to create high quality PDF figures using [Scripts/Draw2DPDF.py](https://github.com/HaseloffLab/CellModeller/tree/master/Scripts/Draw2DPDF.py) as follows:
+
+<pre><code>$cmpython Scripts/Draw2DPDF.py <data file>.pickle
+</code></pre>
+
+where <data file>.pickle is the path to your saved data. You can also create figures from a set of pickles, in particular all the files saved from a given simulation (~/cellmodeller/data) like this:
+
+<pre><code>$cmpython Scripts/Draw2DPDF.py ~/cellmodeller/data/<dir name>/\*.pickle
+</code></pre>
+
+where <dir name> is the directory name of your simulation run.
