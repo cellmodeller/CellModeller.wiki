@@ -14,7 +14,7 @@ Each time a new cell is created (by division or simply adding a cell) this funct
 
 3. `update(cellstates)`  
 
-The behaviour of cells is defined here - <code>cell states</code> is a dictionary of CellState objects mapped to cell id. Here you can loop over cells and decide their properties (e.g. growth rate) according to their current state.
+The behaviour of cells is defined here - <code>cellstates</code> is a dictionary of CellState objects mapped to cell id. Here you can loop over cells and decide their properties (e.g. growth rate) according to their current state.
 
 4. `divide(p, d1, d2)`  
 
