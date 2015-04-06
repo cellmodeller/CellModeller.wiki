@@ -63,4 +63,4 @@ specifies to save every 10th simulation step. Beware that data can take up a lot
 #### Loading data
 In the GUI you can load any saved pickle file by clicking the "Load pickle file" button. Each pickle also contains the model that generated it, so you can now continue to simulate by pressing the "Run" button.
 
-Outside of the GUI you can also load saved pickle files and analyse the state of the simulation.  
+Outside of the GUI you can also load saved pickle files and analyse or visualise the state of the simulation. [Scripts/Draw2DPDF.py]() loads a pickle in this way and uses the data to generate a PDF figure. We hope to create a utility module to contain many of these common script functions, and many more useful scripts will be added soon.
