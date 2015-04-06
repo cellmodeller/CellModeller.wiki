@@ -9,10 +9,13 @@ creates script to run the CellModeller user interface via the command:
 </code></pre>
 
 <p>You can now load and run models, take a look at the 
-<a href="https://github.com/HaseloffLab/CellModeller/wiki/User-Guide">user guide</a> 
-and 
 <a href="https://github.com/HaseloffLab/CellModeller/wiki/Examples">examples</a> 
 (also in ~/cellmodeller/Examples).
+You can run a specific model from the command line e.g. like this:
+
+<pre><code>$ cmgui Examples/ex1_simpleGrowth.py
+</code></pre>
+
 </p>
 
 ### Using the CellModeller python package 
