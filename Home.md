@@ -10,8 +10,8 @@ CellModeller is based largely on the PhD work of Tim Rudge and PJ Steiner. If yo
 
 * Computational modeling of synthetic microbial biofilms,
 TJ Rudge, PJ Steiner, A Phillips, J Haseloff,
-ACS synthetic biology 1 (8), 345-352 [(PDF)](https://github.com/HaseloffLab/CellModeller/raw/gh-pages/pdfs/acs2012.pdf)
+ACS synthetic biology 1 (8), 345-352 [(PDF)](http://haselofflab.github.io/CellModeller/pdfs/acs2012.pdf)
 
 * Cell polarity-driven instability generates self-organized, fractal patterning of cell layers,
 TJ Rudge, F Federici, PJ Steiner, A Kan, J Haseloff,
-ACS synthetic biology 2 (12), 705-714 [(PDF)](https://github.com/HaseloffLab/CellModeller/raw/gh-pages/pdfs/acs2013.pdf)
+ACS synthetic biology 2 (12), 705-714 [(PDF)](http://haselofflab.github.io/CellModeller/pdfs/acs2013.pdf)
