@@ -18,5 +18,4 @@ The behaviour of cells is defined here - <code>cell states</code> is a dictionar
 
 4. `divide(p, d1, d2)`  
 
-This optional function determines how daughter cells inherit their state from their parents. The default behaviour for most properties is that daughter cells inherit the same state as their parents. Notable exceptions are of course position, orientation etc. which reflect the positions of the new cells. The plasmid segregation example ([Examples/ex5_colonySector.py]()) illustrates using this feature to determine inheritance of discrete plasmids.
-
+This optional function determines how daughter cells inherit their state from their parents. The default behaviour for most properties is that daughter cells inherit the same state as their parents. Notable exceptions are of course position, orientation etc. which reflect the positions of the new cells. The plasmid segregation example ([Examples/ex5_colonySector.py](https://github.com/HaseloffLab/CellModeller/blob/master/Examples/ex5_colonySector.py)) illustrates using this feature to determine inheritance of discrete plasmids.
