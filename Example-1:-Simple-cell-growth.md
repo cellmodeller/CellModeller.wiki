@@ -1,11 +1,6 @@
-**1. Open cellmodeller GUI**
+**1. Open CellModeller GUI**
 
-1.1) Start a Unix terminal. In Mac, you can find this at Applications>Utilities>Terminal
-
-1.2) Run cellmodeller python GUI by entering the following in your terminal:
-
-    $ python ~/cellmodeller/Scripts/CellModellerGUI.py
-
+Launch the CellModeller user interface by running <code>cmgui</code>.
 Now you should see cellmodeller GUI like this:
 
 [[https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/ExampleImages/cellmodellerGUI.png | width = 600px]]
