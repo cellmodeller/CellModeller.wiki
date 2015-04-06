@@ -48,6 +48,13 @@ There are variants on this script for running sequences of simulations, e.g. sca
 
 By default CellModeller will save simulation data in ~/cellmodeller/data. Each time you run a simulation (either in the GUI or directly via python) a new directory is created with the model name and data/time of the run. Periodically the state of the simulation is saved here in a [pickle](https://docs.python.org/2/library/pickle.html) file. In the model specification you can choose how often (if at all) to save data, e.g.
 
-<pre><code>sim.pickleSteps = 10</code></pre>
+<pre><code>
+def setup(sim):
+    # Set up your model here
+    # ...
 
-specifies to save every 10th simulation step. Beware that data can take up a lot of disk space - we are working on more efficient methods.
+    # Specify how often to save data
+    sim.pickleSteps = 10
+</code></pre>
+
+specifies to save every 10th simulation step. Beware that data can take up a lot of disk space - we are looking into more efficient ways to store this.
