@@ -1,3 +1,5 @@
+Wiki is not the best way to set up a gallery. I will put something either on CellModeller.org or somewhere with a nicer setup for this. In the meantime we can post images/videos here.
+
 Click images for videos...
 
 ### Random walk in colour space:
