@@ -75,12 +75,12 @@ The saved pickle files mentioned above can be used to create high quality PDF fi
 
 where <data file>.pickle is the path to your saved data. You can also create figures from a set of pickles, in particular all the files saved from a given simulation (~/cellmodeller/data) like this:
 
-<pre><code>$ cmpython Scripts/Draw2DPDF.py ~/cellmodeller/data/&lt;dir name&gt;/.pickle
+<pre><code>$ cmpython Scripts/Draw2DPDF.py ~/cellmodeller/data/&lt;dir name&gt;/*.pickle
 </code></pre>
 
 where &lt;dir name&gt; is the directory name of your simulation run.
 
-To frame you simulations properly you might need to change the <code>world</code> size in Draw2DPDF.py - this specifies the page size in simulation units (usually microns). By default it is setup to frame your cells to fill the page. You can change this by editing:
+To frame your simulations properly you might need to change the <code>world</code> size in Draw2DPDF.py - this specifies the page size in simulation units (usually microns). By default it is setup to frame your cells to fill the page. You can change this by editing:
 
 <pre><code>(w,h) = pdf.computeBox()</code></pre>
 
@@ -96,3 +96,5 @@ We generate video using [ffmpeg](https://www.ffmpeg.org) to process image sequen
 <pre><code>$ cd &lt;image dir&gt;
 $ Scripts/video.sh &lt;output&gt;.mp4
 </code></pre>
+
+This script uses [ImageMagick](http://www.imagemagick.org) to convert PDFs to high resolution images via [Ghostscript](http://www.ghostscript.com) and then [ffmpeg](https://www.ffmpeg.org) to generate a video file. You'll need to install these tools, the easiest way on Mac OSX is via [Homebrew](http://brew.sh), on Linux use your package manager (e.g. synaptic).
