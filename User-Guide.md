@@ -68,7 +68,11 @@ Outside of the GUI you can also load saved pickle files and analyse or visualise
 
 ### Creating figures and videos
 #### PDF
-The saved pickle files mentioned above can be used to create high quality PDF figures using [Scripts/Draw2DPDF.py](https://github.com/HaseloffLab/CellModeller/tree/master/Scripts/Draw2DPDF.py) as follows:
+The saved pickle files mentioned above can be used to create high quality 
+[PDF figures](https://github.com/HaseloffLab/CellModeller/tree/master/Scripts/Draw2DPDF.py) 
+using 
+[Scripts/Draw2DPDF.py](https://github.com/HaseloffLab/CellModeller/tree/master/Scripts/Draw2DPDF.py) 
+as follows:
 
 <pre><code>$ cmpython Scripts/Draw2DPDF.py &lt;data file&gt;.pickle
 </code></pre>
