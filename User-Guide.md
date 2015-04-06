@@ -66,3 +66,6 @@ In the GUI you can load any saved pickle file by clicking the "Load pickle file"
 
 ##### Python
 Outside of the GUI you can also load saved pickle files and analyse or visualise the state of the simulation. [Scripts/Draw2DPDF.py]() loads a pickle in this way and uses the data to generate a PDF figure. We hope to create a utility module to contain many of these common script functions, and many more useful scripts will be added soon.
+
+### Creating figures and videos
+The saved pickle files mentioned above can be used to create high quality PDF figures using [Scripts/Draw2DPDF.py]()
