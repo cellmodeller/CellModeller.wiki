@@ -6,11 +6,17 @@ These modules are contained within a `Simulator` object. Creating a model consis
 
 1. `setup(sim)`  
 
+Initialise the components of the model, connect them to the Simulator, assign parameter values, and other set up such as how often to save data.
+
 2. `init(cell)`  
 
-3. `update()`  
+Each time a new cell is created (by division or simply adding a cell) this function is called to initialise the state of the <code>cell</code>.
 
-Optional functions that can be defined are:  
+3. `update(cellstates)`  
+
+The behaviour of cells is defined here - <code>cell states</code> is a dictionary of CellState objects mapped to cell id. Here you can loop over cells and decide their properties (e.g. growth rate) according to their current state.
 
 4. `divide(p, d1, d2)`  
+
+This optional function determines how daughter cells inherit their state from their parents. The default behaviour for most properties is that daughter cells inherit the same state as their parents. Notable exceptions are of course position, orientation etc. which reflect the positions of the new cells. The plasmid segregation example ([Examples/ex5_colonySector.py]()) illustrates using this feature to determine inheritance of discrete plasmids.
 
