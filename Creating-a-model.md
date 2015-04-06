@@ -2,11 +2,11 @@ CellModeller is organised into 4 main parts (or modules):
 
 [[ https://github.com/HaseloffLab/CellModeller4_private/blob/master/Doc/modules.png | height = 400px ]]  
 
-These modules are contained within a `Simulator` object. Creating a model consists of initialising this Simulator with the required models and appropriate parameters, as well as initial conditions. The model is just python code that defines several functions that determine how the simulation is updated:  
+These modules are contained within a `Simulator` object. Creating a model consists of initialising this Simulator with the required models and appropriate parameters, as well as initial conditions. The model is just python code that defines several functions that determine how the simulation is updated (see [Examples](https://github.com/HaseloffLab/CellModeller/blob/master/Examples/)):  
 
 1. `setup(sim)`  
 
-Initialise the components of the model, connect them to the Simulator, assign parameter values, and other set up such as how often to save data.
+Initialise the components of the model, connect them to the Simulator, assign parameter values, and other set up such as how often to save data. This function is called once to initialise the Simulator object, when loading or restarting a model.
 
 2. `init(cell)`  
 
