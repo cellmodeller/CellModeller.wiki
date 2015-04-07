@@ -1,5 +1,5 @@
 ## Note: 
-These descriptions of the example models are rough drafts, the info on launching CellModeller and the GUI are out-of-date. The example models themselves work fine and the output shown here is what you should expect to see. Update coming soon...
+These descriptions of the example models are rough drafts that are now out-of-date. Most of the example models themselves work fine and the output shown here is what you should expect to see. We need to edit the example code, and describe them properly here...
 
 
 ## [Example 1: simple cell growth](https://github.com/HaseloffLab/CellModeller/wiki/Example-1:-Simple-cell-growth)
@@ -16,7 +16,6 @@ These descriptions of the example models are rough drafts, the info on launching
 
 ## [Example 5: plasmid segregation](https://github.com/HaseloffLab/CellModeller4/wiki/Example-5:-plasmid-segregation)
 [[https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/ExampleImages/cellmodeller_fractal.png| width 600]]
-
 
 
 
