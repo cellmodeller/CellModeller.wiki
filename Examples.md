@@ -1,5 +1,5 @@
 ## Note: 
-These descriptions of the example models are rough drafts that are now out-of-date. Most of the example models themselves work fine and the output shown here is what you should expect to see. We need to edit the example code, and describe them properly here...
+These descriptions of the example models are rough drafts that are now **out-of-date**. Most of the example models themselves work fine and the output shown here is what you should expect to see. Some of them may not work. We need to edit the example models, and describe them properly here...
 
 
 ## [Example 1: simple cell growth](https://github.com/HaseloffLab/CellModeller/wiki/Example-1:-Simple-cell-growth)
