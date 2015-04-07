@@ -37,7 +37,7 @@ The batch script (<a
 href="https://github.com/HaseloffLab/CellModeller/blob/master/Scripts/batch.py">cellmodeller/Scripts/batch.py</a>)
 is a simple example of creating and stepping a simulation in python, e.g.:
 
-<pre><code>$ cmpython Scripts/batch.py ex1_simpleGrowth
+<pre><code>$ cmpython Scripts/batch.py Examples/ex1_simpleGrowth.py
 </code></pre>
 
 Although your model file might create display renderers, when run without the GUI these are not
