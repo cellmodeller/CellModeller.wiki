@@ -24,3 +24,6 @@ If you find that your selection doesn't work with the option you chose, the easi
 
 There are some known issues with OpenCL and OSX drivers for certain graphics cards included with older Macbook Pro versions. Try updating your version of OSX if you get an OpenCL error. If this doesn't help, you'll have to choose a different device.
 
+**Hardware Issues**
+
+Certain graphics cards do not support OpenCL. Please check the list [here](https://www.khronos.org/conformance/adopters/conformant-products#opencl). If your graphics card is unsupported, please use the CPU option, or try another computer.
