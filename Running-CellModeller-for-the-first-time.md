@@ -6,18 +6,15 @@ The first time you open the GUI, via a `cmgui` command on the terminal, open a m
 
 It should say something like: 
 <pre><code>Select device from list
-press 0 for <pyopencl.Device 'Intel(R) Core(TM) i7-3840QM CPU @ 2.80GHz' on 'Apple' at 0xffffffff>
-press 1 for <pyopencl.Device 'GeForce GT 650M' on 'Apple' at 0x1022600>`
+press 0 for \<pyopencl.Device 'Intel(R) Core(TM) i7-3840QM CPU @ 2.80GHz' on 'Apple' at 0xffffffff\>
+press 1 for \<pyopencl.Device 'GeForce GT 650M' on 'Apple' at 0x1022600\>
 </code></pre>
 
-Then, input the appropriate number for the appropriate device into the terminal. Your settings will be saved to the configuration file: 
+Then, input the appropriate number for the appropriate device into the terminal. Your settings will be saved to the configuration file in the your cellmodeller: 
 <pre><code>CMconfig.cfg
 </code></pre>
 
-If you find that your selection doesn't work with the option you chose, the easiest way to change it is by deleting the file:
-<pre><code>CMconfig.cfg
-</code></pre>
-in the cellmodeller directory.
+If you find that your selection doesn't work with the option you chose, the easiest way to change it is by deleting the file and running a model again to setup the settings.
 
 **Driver problems**
 
