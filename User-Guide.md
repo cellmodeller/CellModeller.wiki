@@ -8,7 +8,7 @@ creates script to run the CellModeller user interface via the command:
 <pre><code>$ cmgui
 </code></pre>
 
-<p>You can now load and run models, take a look at the 
+You can now load and run models, take a look at the 
 <a href="https://github.com/HaseloffLab/CellModeller/wiki/Examples">examples</a> 
 (also in ~/cellmodeller/Examples).
 You can run a specific model from the command line e.g. like this:
@@ -19,8 +19,6 @@ You can run a specific model from the command line e.g. like this:
 ### Setting up CellModeller
 
 When you run a model for the first time, you will have to set the hardware settings in the terminal. Click [here](https://github.com/HaseloffLab/CellModeller/wiki/Running-CellModeller-for-the-first-time) for details.
-
-</p>
 
 ### Using the CellModeller python package 
 The installer creates a shortcut to the Python interpreter inside the bundled Miniconda.
