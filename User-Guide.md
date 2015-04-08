@@ -10,8 +10,7 @@ creates script to run the CellModeller user interface via the command:
 
 You should see a window like this: 
 ![GUI](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/cmgui.png)
-There are 4 buttons here:
-
+There are 4 buttons here:<\p>
 Load Model - this will load a file dialog where you can select models to run.
 
 Load Pickle - Pickles are how a simulation saves data (more below). If you want to pick up a simulation from a saved point, click this button and select the relevant pickle file from the file dialog.
