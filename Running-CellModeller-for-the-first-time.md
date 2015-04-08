@@ -14,7 +14,7 @@ press 1 for pyopencl.Device 'GeForce GT 650M' on 'Apple' at 0x1022600
 </code></pre>
 
 In this case, device 0 is the CPU option, and device 1 is the GPU option.
-Then, input the appropriate number for the appropriate platform and device into the terminal. Your settings will be saved to the configuration file in the your cellmodeller: 
+Then, input the appropriate number for the appropriate platform and device into the terminal. Your settings will be saved to the configuration file in the your cellmodeller directory:  
 <pre><code>CMconfig.cfg
 </code></pre>
 
