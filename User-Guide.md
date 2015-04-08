@@ -10,6 +10,11 @@ creates script to run the CellModeller user interface via the command:
 
 You should see a window like this: 
 ![GUI](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/cmgui.png)
+There are 4 buttons here:
+Load Model - this will load a file dialog where you can select models to run.
+Load Pickle - Pickles are how a simulation saves data (more below). If you want to pick up a simulation from a saved point, click this button and select the relevant pickle file from the file dialog.
+Reset Simulation - This will reset the simulation to the starting point. Note that if the model file was changed, these changes will be picked up by CellModeller.
+Run - Click this with a loaded model or pickle to get the simulation started.
 
 You can now load and run models from the GUI, take a look at the 
 <a href="https://github.com/HaseloffLab/CellModeller/wiki/Examples">examples</a> 
