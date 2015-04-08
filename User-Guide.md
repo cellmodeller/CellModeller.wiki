@@ -11,10 +11,10 @@ creates script to run the CellModeller user interface via the command:
 You should see a window like this: 
 ![GUI](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/cmgui.png)
 
-You can now load and run models, take a look at the 
+You can now load and run models from the GUI, take a look at the 
 <a href="https://github.com/HaseloffLab/CellModeller/wiki/Examples">examples</a> 
 (also in ~/cellmodeller/Examples).
-You can run a specific model from the command line e.g. like this:
+You can also run a specific model from the command line e.g. like this:
 
 <pre><code>$ cmgui Examples/ex1_simpleGrowth.py
 </code></pre>
