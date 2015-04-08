@@ -1,6 +1,6 @@
 **Configuring OpenCL**
 
-The first time you run CellModeller model, OpenCL will ask you to select a device for running CellModeller.
+CellModeller uses on GPU acceleration to improve simulation efficiency, and your OpenCL settings need to be set the first time you run a simulation.
 
 The first time you open the GUI, via a `cmgui` command on the terminal, open a model by clicking the 'Load Model' button and select 'Examples/ex1_simpleGrowth.py' from your cellmodeller folder. Then, look at the terminal window again, which will list the platform and device options.
 
