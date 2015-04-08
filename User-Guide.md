@@ -18,6 +18,7 @@ Load Pickle - Pickles are how a simulation saves data (more below). If you want 
 Reset Simulation - This will reset the simulation to the starting point. Note that if the model file was changed, these changes will be picked up by CellModeller.
 
 Run - Click this with a loaded model or pickle to get the simulation started.
+</p>
 
 You can now load and run models from the GUI, take a look at the 
 <a href="https://github.com/HaseloffLab/CellModeller/wiki/Examples">examples</a> 
