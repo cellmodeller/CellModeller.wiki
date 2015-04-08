@@ -8,6 +8,9 @@ creates script to run the CellModeller user interface via the command:
 <pre><code>$ cmgui
 </code></pre>
 
+You should see a window like this: 
+![GUI](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/cmgui.png)
+
 You can now load and run models, take a look at the 
 <a href="https://github.com/HaseloffLab/CellModeller/wiki/Examples">examples</a> 
 (also in ~/cellmodeller/Examples).
