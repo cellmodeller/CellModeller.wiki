@@ -20,7 +20,7 @@ Run - Click this with a loaded model or pickle to get the simulation started.
 You can now load and run models from the GUI, take a look at the 
 <a href="https://github.com/HaseloffLab/CellModeller/wiki/Examples">examples</a> 
 (also in ~/cellmodeller/Examples).
-You can also run a specific model from the command line e.g. like this:
+You can also run a specific model from the command line like this:
 
 <pre><code>$ cmgui Examples/ex1_simpleGrowth.py
 </code></pre>
