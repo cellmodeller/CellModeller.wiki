@@ -16,7 +16,9 @@ You can run a specific model from the command line e.g. like this:
 <pre><code>$ cmgui Examples/ex1_simpleGrowth.py
 </code></pre>
 
-When you run a model for the first time, you will have to set the hardware settings in the terminal. Click here for details.
+### Setting up CellModeller
+
+When you run a model for the first time, you will have to set the hardware settings in the terminal. Click [here](https://github.com/HaseloffLab/CellModeller/wiki/Running-CellModeller-for-the-first-time) for details.
 
 </p>
 
