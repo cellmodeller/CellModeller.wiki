@@ -26,4 +26,4 @@ There are some known issues with OpenCL and OSX drivers for certain graphics car
 
 **Hardware Issues**
 
-Certain graphics cards do not support OpenCL. Please check the list [here](https://www.khronos.org/conformance/adopters/conformant-products#opencl). If your graphics card is unsupported, please use the CPU option, or try another computer.
+Certain graphics cards do not support OpenCL. Please check the list [here](https://www.khronos.org/conformance/adopters/conformant-products#opencl). If your graphics card does not conform, please use the CPU option, or try CellModeller on another computer.
