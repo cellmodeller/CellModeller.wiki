@@ -16,6 +16,7 @@ You can also run a specific model from the command line like this:
 <pre><code>$ cmgui Examples/ex1_simpleGrowth.py
 </code></pre>
 
+When you load a model, CellModeller will ask you which OpenCL platform and device you want to use. Most users will have one platform (e.g. "Apple"), but you might have multiple devices (e.g. CPU and GPU).
 
 ### Using the CellModeller python package 
 The installer creates a shortcut to the Python interpreter inside the bundled Miniconda.
