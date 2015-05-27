@@ -6,7 +6,7 @@
 
 ## [[Creating a model]]
 
-## [[Examples]]
+## [[Tutorials]]
 
 ## [[Technical documentation]]
 
