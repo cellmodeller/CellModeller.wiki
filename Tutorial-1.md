@@ -9,6 +9,7 @@ Here we see the most basic layout of a model – there are 4 functions:
 Here the component modules of the model are initialised and setup with the appropriate parameters. In this case, only the biophysics and the regulation modules are initialised: 
 `biophys = CLBacterium(sim, jitter_z=False)`
 This sets up the biophysics module ‘CLBacterium’ (link), which controls the physical properties and interactions of the bacterial cells. This module is connected to the simulator object, and is initialized with the default parameters – with the exception of `jitter_z` – which is set to False – this keeps the simulation constrained to 2 dimensions by preventing movement in the z-axis. We will discuss other parameters that can be set later, for now let’s just keep the default settings. 
+
 `regul = ModuleRegulator(sim, sim.moduleName)`
 This initalizes the Regulator module and connects it with the simulator. This module connects this model file to the simulator object.
 
@@ -17,7 +18,8 @@ Here we initialise the simulation with the biophysics and regulation models that
 
 Now that we have initialized the simulator, we can add cells to our simulation:
 `sim.addCell(cellType=0, pos=(0,0,0), dir=(1,0,0))`
-Here, we see that a cell is added to position (0,0,0) and oriented along the x-axis. The `cellType` is an inheritable cell parameter that can be used to distinguish cells, and create rules or behaviours for different cell types.
+Here, we see that a cell is added to position (0,0,0) and oriented along the x-axis. The `cellType` is an inheritable cell parameter that can be used to distinguish cells, allowing for rules or behaviours specific to particular cell types.
+
 The renderer for the cells is then initilized, allowing the simulation to draw the cells. 
 Finally, `pickleSteps` – this sets how often the simulation saves its state. In this case it is set to 20, meaning that the simulation with output a pickle data (link) file every 20 simulation steps.  Keep in mind that data can be quite large, so having this low can fill up your hard-drive quickly.
 
