@@ -1,8 +1,8 @@
-In this tutorial we will go through the basic structure of a CellModeller model.  We will go through what each part of the model does, and how to set up your simulation. 
+In this tutorial we will go through the basic structure of a CellModeller model, how set cell properties, create rules for division, and work with the biophysics module.
 
-Introducing a CellModeller model: let’s look at Tutorial_1a.py - 
+Firstly, we will go through what each part of the model does, and how to set up your simulation. Let’s look at Tutorial_1a.py, so please open it in your favourite text editor. 
 
-Here we see the most basic layout of a model – there are 4 functions:
+Here we see the most basic layout of a model that contain the minimal information required to run a simulation – there are 4 functions:
 
 1. Setup  `def setup(sim)`
 
@@ -45,11 +45,12 @@ You can set any of the properties of daughter cells here based on the parent sta
 We can run this simulation by opening a CellModeller GUI by running the `cmgui` command in the terminal and loading the Tutorial_1a.py model. After pressing run, you should soon see something like this:
 [pic]
 
-Now that we have looked over the structure of a model file, let's look at how to set the parameters and rules in a simulation. Let's look at Tutorial_1b.py, where we have added a few things to demonstrate some concepts:
+Now that we have looked over the structure of a model file, let's look at how to set the parameters and rules in a simulation. Let's look at Tutorial_1b.py, where we have added a few more things to demonstrate some concepts:
 
-Setting module parameters eg. gamma
-Setting colors and lengths 
+Setting cell properties - colors and lengths 
 Growth rule example
 
+
 1c
+Biophysics properties (gamma)
 Constraints
