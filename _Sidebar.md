@@ -4,7 +4,7 @@
 
 ## [[User guide]]
 
-## [[Creating a model]]
+## [[CellModeller structure]]
 
 ## [[Tutorials]]
 
