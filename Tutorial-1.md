@@ -6,33 +6,33 @@ Here we see the most basic layout of a model that contain the minimal informatio
 
 1. Setup  `def setup(sim)`
 
-Here the component modules of the model are initialised and setup with the appropriate parameters. In this case, only the biophysics and the regulation modules are initialised: 
+Here the component modules of the model are initialised and set up with the appropriate parameters. In this case, only the biophysics and the regulation modules are initialised: 
 `biophys = CLBacterium(sim, jitter_z=False)`
-This sets up the biophysics module ‘CLBacterium’ (link), which controls the physical properties and interactions of the bacterial cells. This module is connected to the simulator object, and is initialized with the default parameters – with the exception of `jitter_z` – which is set to False – this keeps the simulation constrained to 2 dimensions by preventing movement in the z-axis. We will discuss other parameters that can be set later, for now let’s just keep the default settings. 
+This sets up the biophysics module ‘CLBacterium’ (link), which controls the physical properties and interactions of the bacterial cells. This module is connected to the simulator object, and is initialized with the default parameters – with the exception of `jitter_z`, which is set to `False`, this keeps the simulation constrained to 2 dimensions by preventing movement in the z-axis. We will discuss other parameters that can be set later, for now let’s just keep the default settings. 
 
 `regul = ModuleRegulator(sim, sim.moduleName)`
 This initalizes the Regulator module and connects it with the simulator. This module connects this model file to the simulator object.
 
 `sim.init(biophys, regul, None, None)`
-Here we initialise the simulation with the biophysics and regulation models that we have set up. This launches the simulator object, with the biophysics and regulation modules. Note that these are the minimal module requirements for a simulation. 
+Here we initialise the `Simulator` object with the biophysics and regulation modules. Note that these are the minimal module requirements for a simulation.
 
 Now that we have initialized the simulator, we can add cells to our simulation:
 `sim.addCell(cellType=0, pos=(0,0,0), dir=(1,0,0))`
 Here, we see that a cell is added to position (0,0,0) and oriented along the x-axis. The `cellType` is an inheritable cell parameter that can be used to distinguish cells, allowing for rules or behaviours specific to particular cell types.
 
-The renderer for the cells is then initilized, allowing the simulation to draw the cells. 
-Finally, `pickleSteps` – this sets how often the simulation saves its state. In this case it is set to 20, meaning that the simulation with output a pickle data (link) file every 20 simulation steps.  Keep in mind that data can be quite large, so having this low can fill up your hard-drive quickly.
+The renderer for the cells is then initilized, allowing the simulation to draw the cells to create visual outputs. 
+Finally, `pickleSteps` – this sets how often the simulation saves its state to a '.pickle' file in the relevant folder within the data directory. In this case it is set to 20, meaning that the simulation with output a pickle file every 20 simulation steps.  Keep in mind that data can be quite large, so regular output can fill up your hard-drive quickly.
 
 2. Init `init(cell)`
 
 The init(cell) function sets the state of the cell when it is created – either at the beginning of the simulation as an initial condition or when a cell is born through division.
-Here we define the maximum bacterial cell size – `cell.targetVol` is a cell parameter that determines at what length the cell will divide.
-Cell growth rate and color are also set here.
+Here we define the size at which the bacterial cells will divide – `cell.targetVol`. We will see how this plays out in the update function.
+Cell growth rates and color, in (red, green, blue) values, are also set here.
 
 3. Update `update(cells)`
 
 The update function determines how the properties of cells evolve in time. Here the simulation loops over cells once per simulation step, and updates the cell states to the next time step. 
-In this simple case, the division rules are implemented here – when any cell reaches its target volume, it is flagged for division, which is handled by the simulator and any relevant modules.
+In this simple case, the division rules are implemented here – when any cell reaches its target volume, it is flagged for division, which is then handled by the simulator and any relevant modules.
 
 4. Divide `divide(parent, d1, d2)`
 
@@ -45,7 +45,7 @@ You can set any of the properties of daughter cells here based on the parent sta
 We can run this simulation by opening a CellModeller GUI by running the `cmgui` command in the terminal and loading the Tutorial_1a.py model. After pressing run, you should soon see something like this:
 [pic]
 
-Now that we have looked over the structure of a model file, let's look at how to set the parameters and rules in a simulation. Let's look at Tutorial_1b.py, where we have added a few more things to demonstrate some concepts:
+Now that we know and understand the structure of a model file, let's look at how to create the parameters and rules in a simulation to generate interesting behaviours. Let's look at Tutorial_1b.py, where we have added a few more things to demonstrate some functionality:
 
 Setting cell properties - colors and lengths 
 Growth rule example
