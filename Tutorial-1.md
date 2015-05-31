@@ -29,8 +29,7 @@ Cell growth rate and color are also set here.
 
 3. Update `update(cells)`
 
-The update function determines how the properties of cells evolve in time. Here the simulation loops over cells once per simulation step, and updates the properties to the next time step. 
-"CellStates" are passed into this function - this is a dictionary containing all the properties of the cells, which is the physical information (position, size), growth rates, and further optional items depending on your simulation (eg. cell type, color, intracellular chemical concentrations...).
+The update function determines how the properties of cells evolve in time. Here the simulation loops over cells once per simulation step, and updates the cell states to the next time step. 
 In this simple case, the division rules are implemented here – when any cell reaches its target volume, it is flagged for division, which is handled by the simulator and any relevant modules.
 
 4. Divide `divide(parent, d1, d2)`
