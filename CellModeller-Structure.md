@@ -6,4 +6,6 @@ CellModeller is organised into 4 main parts (or modules):
 
 These modules are contained within a `Simulator` object, which runs your simulation.
 
-A CellModeller 'model' is just python code that contains set of parameters and rules that define your simulation. A model consists of functions that initialise a `Simulator` object with the required modules, appropriate parameters, initial conditions, and the rules the govern your system. For a step-by-step guide on what exactly each part in the model file does and how to write your own for your specific simulation needs, please see our [[Tutorials]].
+A CellModeller 'model' is just python code that contains set of parameters and rules that define your simulation. A model consists of functions that initialise a `Simulator` object with the required modules, appropriate parameters, initial conditions, and the rules the govern your system. 
+
+For a step-by-step guide on what exactly each part in the model file does and how to write your own for your specific simulation needs, please see our [[Tutorials]].
