@@ -8,4 +8,6 @@ These modules are contained within a `Simulator` object, which runs your simulat
 
 A CellModeller 'model' is just python code that contains set of parameters and rules that define your simulation. A model consists of functions that initialise a `Simulator` object with the required modules, appropriate parameters, initial conditions, and the rules the govern your system. 
 
+Bacterial cells in contained in the `CellStates` object - this is a dictionary linking the id of each cell to its properties, which is the physical information (position, size), growth rates, and further optional items depending on your simulation (eg. cell type, color, intracellular chemical concentrations...).
+
 For a step-by-step guide on what exactly each part in the model file does and how to write your own for your specific simulation needs, please see our [[Tutorials]].
