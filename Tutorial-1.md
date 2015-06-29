@@ -61,8 +61,11 @@ we can grow colonies to much larger sizes in order to study the arrangements of 
 Now let's look at [Examples/Tutorial_1/Tutorial_1b.py](https://github.com/HaseloffLab/CellModeller/blob/master/Examples/Tutorial_1/Tutorial_1b.py). In this tutorial, 
 we set cellTypes with different properties as well as a custom growth rule.
 
-First of all, notice that we have 3 [python dictionaries](https://docs.python.org/2/tutorial/datastructures.html#dictionaries) at the top of the model 
+First of all, notice that we have 3 [python dictionaries](https://docs.python.org/2/tutorial/datastructures.html#dictionaries) at the top of the model:
 
+<pre><code>cell_cols = {0:[0,1.0,0], 1:[1.0,0,0], 2:[0,0,1.0]}
+cell_lens = {0:1.0, 1:2.0, 2:3.5}
+cell_growr = {0:2.0, 1:1.1, 2:0.8}</pre></code>
 
 Setting cell properties - colors and lengths 
 Growth rule example
