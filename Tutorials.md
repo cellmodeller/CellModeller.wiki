@@ -12,7 +12,7 @@ We have also made a further tutorial to demonstrate how to analyze the data and 
 
 4) Analyzing data (Dealing with outputs and scripts)
 
-So, before starting these tutorials, make sure that CellModeller is properly installed and working ([[Installation]])
+So, before starting these tutorials, make sure that CellModeller is properly installed and working ([[Installation]]). 
 
 
 There are further old examples here: [[Old Examples]]
