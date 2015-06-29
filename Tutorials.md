@@ -12,7 +12,7 @@ We have also made a further tutorial to demonstrate how to analyze the data gene
 
 4) Analyzing data (Dealing with outputs and scripts)
 
-So, before starting these tutorials, make sure that CellModeller is properly installed and working ([[Installation]]).
+Before starting these tutorials, make sure that CellModeller is properly installed and working ([[Installation]]). Also, please familiarize yourself with how to start a GUI and load models ([[User Guide]]).
 
 
 There are further old examples here: [[Old Examples]]
