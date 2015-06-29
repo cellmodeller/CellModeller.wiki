@@ -23,7 +23,7 @@ You can now load and run models from the GUI, for a guide please see
 
 You can also run a specific model from the command line like this:
 
-<pre><code>$ cmgui Examples/ex1_simpleGrowth.py
+<pre><code>$ cmgui Examples/Tutorial_1/Tutorial_1a.py
 </code></pre>
 
 When you load a model, CellModeller will ask you which OpenCL platform and device you want to use. Most users will have one platform (e.g. "Apple"), but you might have multiple devices (e.g. CPU and GPU).
