@@ -98,11 +98,11 @@ Leaving this model to run for a bit yields:
 
 This model explores how cells with different shapes and growth rates compete for space when they are closely packed. In the screenshot above, the green cells are winning, although due to stochastic effects this does not happen every time. Competition is not strictly driven by growth rates, and physical effects can also play a role. You can explore what happens different cell parameters and a different growth zone, and how it affects competition between cells.
 
-### Tutorial 1c: biophysical properties
+### Tutorial 1c: biophysical properties and constraints
 
-In this Tutorial, we will look at altering the biophysical properties of the simulation, which affects the physical interactions of all the cells in the simulation. Also, we introduce constraints - these allow us to create containers for our bacteria. 
+In this Tutorial, we will look at altering the biophysical properties of the simulation, which affects the physical interactions of all the cells in the simulation. Also, we introduce constraints - these allow us to create containers and obstacles for our bacteria. 
 
-There
+There is one biophysical parameter in CellModeller - which we call `gamma`. Cells in CellModeller grow by an impulse adding length at each timestep, which is the only way energy is added to the system. The gamma parameter is the frictional drag on this growth. 
+A further consequence of this parameter is how quickly cells stop growing due to physical forces. In CellModeller, cells can be seen as expending a particular amount of energy on growth each timestep, but, this may also need to go into pushing other cells out of the way. If there are enough cells blocking it, the cell will not be able to push them out of the way to grow. At low `gamma` values, cells are stop from growing at very low physical forces, and as `gamma` goes to infinity, cells get increasingly insensitive to physical forces and grow at the same rate in all situations. [Note - the simulation becomes unphysical at very large gamma values unless the timestep is altered to compensate]
 
-Biophysics properties (gamma)
 Plane Constraints
