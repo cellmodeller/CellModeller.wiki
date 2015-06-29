@@ -2,7 +2,8 @@ In this tutorial we will go through the basic structure of a CellModeller model,
 
 Firstly, we will go through what each part of the model does, and how to set up your simulation. Let’s look at [Examples/Tutorial_1/Tutorial_1a.py](https://github.com/HaseloffLab/CellModeller/blob/master/Examples/Tutorial_1/Tutorial_1a.py), so please open it in your favourite text editor. 
 
-Alongside, let's run this model by running `$ cmgui Examples/Tutorial_1/Tutorial_1a.py` (whilst in the CellModeller directory).
+Alongside, let's run this model by running `$ cmgui Examples/Tutorial_1/Tutorial_1a.py` (whilst in the CellModeller directory). After pressing _Run_ for a few seconds, you should see something like this:
+
 
 Here we see the most basic layout of a model that contain the minimal information required to run a simulation – there are 4 functions:
 
