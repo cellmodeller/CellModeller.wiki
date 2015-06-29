@@ -17,7 +17,7 @@ _Reset Simulation_ - This will reset the simulation to the starting point. Note 
 _Run_ - Click this to get the simulation started.
 _Save Pickle_ - This toggles whether the simulation is saving data or not.
 
-You can now load and run models from the [[GUI]], take a look at the 
+You can now load and run models from the GUI, for a guide please see 
 <a href="https://github.com/HaseloffLab/CellModeller/wiki/Tutorials">tutorials</a> 
 (also in ~/cellmodeller/Examples).
 
