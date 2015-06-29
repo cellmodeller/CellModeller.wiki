@@ -1,1 +1,1 @@
-Hello
+In this section are tutorial that are designed to teach users about the basic functionality of CellModeller. At the end of these tutorials, hopefully you will be able to write your own models to simulate bacterial dynamics.
