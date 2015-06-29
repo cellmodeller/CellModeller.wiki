@@ -62,23 +62,36 @@ Now let's look at [Examples/Tutorial_1/Tutorial_1b.py](https://github.com/Haselo
 we set cellTypes with different properties as well as a custom growth rule.
 
 First of all, notice that we have 3 [python dictionaries](https://docs.python.org/2/tutorial/datastructures.html#dictionaries) at the top of the model:
-
 <pre><code>cell_cols = {0:[0,1.0,0], 1:[1.0,0,0], 2:[0,0,1.0]}
 cell_lens = {0:1.0, 1:2.0, 2:3.5}
 cell_growr = {0:2.0, 1:1.1, 2:0.8}</pre></code>
 
-These are here to simply and efficiently connect cell types to their properties. We see that in `setup` we have added 3 cells, with types 0,1 and 2. In the `init` function, these dictionaries are used to set the growth rate, color and lengths of each cell of a given type via the dictionary:
+These are here to simply and efficiently connect cell types to their properties. We see that in `setup` we have added 3 cells, with cellTypes 0,1 and 2. In the `init` function, these dictionaries are used to set the growth rate, color and lengths of each cell of a given type via the appropriate dictionary:
 <pre><code>cell.targetVol = cell_lens[cell.cellType] + random.uniform(0.0,0.5)
 cell.growthRate = cell_growr[cell.cellType]
 cell.color = cell_cols[cell.cellType]</pre></code>
 
 This gives us 3 types of cells:<br>
-**cellType=0**: short, green, fast growing cells<br>
-**cellType=1**: medium length, red, medium growth rate cells<br>
-**cellType=2**: long, blue, slow growing cells<br>
+**cellType = 0**: short, green, fast growing cells<br>
+**cellType = 1**: medium length, red, medium growth rate cells<br>
+**cellType = 2**: long, blue, slow growing cells<br>
 ![Tutorial_1b](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial%20screenshots/Tutorial_1b_scshot.png)
+
+Since bacterial cells grow exponentially (the change in length is proportional to the length itself), this leads to quite a balanced gain in biomass for each cell type. 
+
+We can also set growth rules in the `update` function, making the growth rates depend on variables. In this case, the growth rate depends on the y-coordinate, with a growth zone 5 units wide on the top most edge of the colony growing:
+
+<pre><code>maxy = max_y_coord(cells)
+    for (id, cell) in cells.iteritems():
+        dist = maxy - cell.pos[1]
+        growthZone = 5.0 #width of the growth zone
+        if dist < growthZone:
+            cell.growthRate = cell_growr[cell.cellType]
+        else:
+            cell.color = numpy.divide(cell_cols[cell.cellType],2)
+            cell.growthRate = 0.0</pre></code>
 
 
 ### Tutorial 1c: biophysical properties
 Biophysics properties (gamma)
-Constraints
+Plane Constraints
