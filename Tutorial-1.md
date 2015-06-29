@@ -72,10 +72,10 @@ These are here to simply and efficiently connect cell types to their properties.
 cell.growthRate = cell_growr[cell.cellType]
 cell.color = cell_cols[cell.cellType]</pre></code>
 
-
-
 This gives us 3 types of cells: 
-
+0: short, green, fast growing cells
+1: medium length, red, medium growth rate cells
+2: long, blue, slow growing cells
 
 
 ### Tutorial 1c: biophysical properties
