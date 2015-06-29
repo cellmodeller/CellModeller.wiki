@@ -109,5 +109,11 @@ In most cases, gamma does not have to be altered unless precise biophysical prop
 
 In [Examples/Tutorial_1/Tutorial_1c.py](https://github.com/HaseloffLab/CellModeller/blob/master/Examples/Tutorial_1/Tutorial_1c.py) the biophysical module is initiated like so:
 <pre><code>biophys = CLBacterium(sim, jitter_z=True, gamma = 20, max_planes=5)</pre></code>
+These initialization conditions have set `jitter_z` true, meaning we no longer constrain the simulation to 2 dimensions, `gamma` to 20, and a parameter `max_planes` to 5 which allows us to set up to 5 plane constraints.
 
-Plane Constraints
+Plane constraints are planes which prevent cell movement past them, and are initiated in the following code in `setup`:
+ <pre><code>biophys.addPlane((0,0,0),(0,0,1),1.0)
+biophys.addPlane((10,0,0),(-1,0,0),1.0)
+biophys.addPlane((-10,0,0),(1,0,0),1.0)
+biophys.addPlane((0,10,0),(0,-1,0),1.0)
+biophys.addPlane((0,-10,0),(0,1,0),1.0)</pre></code>
