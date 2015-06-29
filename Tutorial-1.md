@@ -36,10 +36,10 @@ Cell growth rates and color, in (red, green, blue) values, are also set here.
 
 The update function determines how the properties of cells evolve in time. Here the simulation loops over cells once per simulation step, and updates the cell states to the next time step. 
 In this simple case, the division rules are implemented here –
-`if cell.volume > cell.targetVol:
-            cell.divideFlag = True`
-
- when any cell reaches its target volume, it is flagged for division, which is then handled by the simulator and any relevant modules.
+<pre><code>
+if cell.volume > cell.targetVol:
+cell.divideFlag = True</code></pre>
+So when any cell reaches its target volume, it is flagged for division, which is then handled by the simulator and any relevant modules.
 
 4. Divide `divide(parent, d1, d2)`
 
