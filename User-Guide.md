@@ -3,23 +3,24 @@
 The installer 
 (<a href="https://github.com/HaseloffLab/CellModeller/releases/download/4.1.0/InstallCellModeller-4.1.0-OSX.tgz">OSX</a>, 
 <a href="https://github.com/HaseloffLab/CellModeller/releases/download/4.1.0/InstallCellModeller-4.1.0-Linux64.tgz">Linux</a>)
-creates script to run the CellModeller user interface via the command:  
+creates script to run the CellModeller user interface in Terminal via the command:  
 
 <pre><code>$ cmgui
 </code></pre>
 
-You should see a window like this: 
+This should open a window like this: 
 ![GUI](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/cmgui.png)
 There are 4 buttons here:<br>
 _Load Model_ - this will load a file dialog where you can select models to run.<br>
-_Load Pickle_ - Pickles are how a simulation saves data (more details in the user guide). If you want to pick up a simulation from a saved point, click this button and select the relevant pickle file from the file dialog.<br>
+_Load Pickle_ - Pickles are how a simulation saves data (more details below). This will load a simulation from a saved state.<br>
 _Reset Simulation_ - This will reset the simulation to the starting point. Note that if the model file was changed, these changes will be picked up by CellModeller, making it easier to tweak models on the fly.<br>
 _Run_ - Click this to get the simulation started.
-
+_Save Pickle_ - This toggles whether the simulation is saving data or not.
 
 You can now load and run models from the [[GUI]], take a look at the 
 <a href="https://github.com/HaseloffLab/CellModeller/wiki/Tutorials">tutorials</a> 
 (also in ~/cellmodeller/Examples).
+
 You can also run a specific model from the command line like this:
 
 <pre><code>$ cmgui Examples/ex1_simpleGrowth.py
