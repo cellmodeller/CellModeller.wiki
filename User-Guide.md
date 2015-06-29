@@ -10,7 +10,7 @@ creates script to run the CellModeller user interface in Terminal via the comman
 
 This should open a window like this: 
 ![GUI](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/cmgui.png)
-There are 4 buttons here:<br>
+There are 5 buttons here:<br>
 _Load Model_ - this will load a file dialog where you can select models to run.<br>
 _Load Pickle_ - Pickles are how a simulation saves data (more details below). This will load a simulation from a saved state.<br>
 _Reset Simulation_ - This will reset the simulation to the starting point. Note that if the model file was changed, these changes will be picked up by CellModeller, making it easier to tweak models on the fly.<br>
