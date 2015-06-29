@@ -48,11 +48,10 @@ This optional function determines how daughter cells inherit their state from th
 •	d2, daughter2 CellState<br>
 You can set any of the properties of daughter cells here based on the parent state. The parent will no longer exist after this function is called. The default behaviour for most properties is that daughter cells inherit the same state as their parents. Notable exceptions are of course position, orientation etc. which reflect the positions of the new cells.
 
-We can run this simulation by opening a CellModeller GUI by running the `cmgui` command in the terminal and loading the Tutorial_1a.py model. After pressing run, you should soon see something like this:
-[pic]
+Now that we know and understand the structure of a model file, let's look at how to change the parameters and rules in a simulation to generate interesting behaviours. Let's look at Tutorial_1b.py, where we have added a few more things to demonstrate some functionality:
 
-Now that we know and understand the structure of a model file, let's look at how to create the parameters and rules in a simulation to generate interesting behaviours. Let's look at Tutorial_1b.py, where we have added a few more things to demonstrate some functionality:
 
+### Tutorial 1b - parameters and rules
 Setting cell properties - colors and lengths 
 Growth rule example
 
