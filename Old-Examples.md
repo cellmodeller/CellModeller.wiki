@@ -1,12 +1,4 @@
-In this section are some tutorials, designed to demonstrate CellModeller's functionality, and explain how to write a model file so that you can design your own simulations.
-
-
-
-We are currently working on this site - In the meantime, here are some old examples:
-
-## Old examples: 
-These current descriptions of the example models are rough drafts that are now **out-of-date**. Most of the example models themselves work fine and the output shown here is what you should expect to see. Some of them may not work. We need to edit the example models, and describe them properly here...
-
+Contained here are simple example models, made for a slightly older version of CellModeller. Consequently many of these are out of date. Most of the example models themselves work fine and the output shown here is what you should expect to see. Some of them may not work.
 
 ## [Example 1: simple cell growth](https://github.com/HaseloffLab/CellModeller/wiki/Example-1:-Simple-cell-growth)
 [[https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/ExampleImages/cellmodeller_simpleGrowth.png| width 600]]
