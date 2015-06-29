@@ -73,9 +73,9 @@ cell.growthRate = cell_growr[cell.cellType]
 cell.color = cell_cols[cell.cellType]</pre></code>
 
 This gives us 3 types of cells: 
-0: short, green, fast growing cells
-1: medium length, red, medium growth rate cells
-2: long, blue, slow growing cells
+0: short, green, fast growing cells<br>
+1: medium length, red, medium growth rate cells<br>
+2: long, blue, slow growing cells<br>
 
 
 ### Tutorial 1c: biophysical properties
