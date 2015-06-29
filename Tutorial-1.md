@@ -82,14 +82,14 @@ Since bacterial cells grow exponentially (the change in length is proportional t
 We can also set growth rules in the `update` function, making the growth rates depend on variables. In this case, the growth rate depends on the y-coordinate, with a growth zone 5 units wide on the top most edge of the colony growing:
 
 <pre><code>maxy = max_y_coord(cells)
-    for (id, cell) in cells.iteritems():
-        dist = maxy - cell.pos[1]
-        growthZone = 5.0 #width of the growth zone
-        if dist < growthZone:
-            cell.growthRate = cell_growr[cell.cellType]
-        else:
-            cell.color = numpy.divide(cell_cols[cell.cellType],2)
-            cell.growthRate = 0.0</pre></code>
+for (id, cell) in cells.iteritems():
+    dist = maxy - cell.pos[1]
+    growthZone = 5.0 #width of the growth zone
+    if dist < growthZone:
+        cell.growthRate = cell_growr[cell.cellType]
+    else:
+        cell.color = numpy.divide(cell_cols[cell.cellType],2)
+        cell.growthRate = 0.0</pre></code>
 
 
 ### Tutorial 1c: biophysical properties
