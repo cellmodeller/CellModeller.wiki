@@ -2,7 +2,7 @@ In this section are tutorial that are designed to teach users about the basic fu
 
 There are 4 Tutorials, each designed to demonstrate a module in CellModeller:
 
-1) [asdasd]([[Tutorial 1]]) (The `CLBacterium` module)
+1) [Biophysics](https://github.com/HaseloffLab/CellModeller/wiki/Tutorial-1) (The `CLBacterium` module)
 
 2) Intracellular chemical dynamics (The `CLEulerIntegrator` module)
 
