@@ -7,6 +7,7 @@ Any time you load a model, CellModeller will check your hardware and ask how you
 These selections should look something like: 
 ![DS](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Device_selection.png)
 
+
 In this case, 'Intel(R) Core(TM) i7-3840QM CPU @ 2.80GHz' is the CPU option, and 'GeForce GT 650M' is the GPU option.
 Then, input the appropriate number for the appropriate platform and device into the terminal. Your settings will be saved to the configuration file in the your cellmodeller directory:  
 <pre><code>CMconfig.cfg
