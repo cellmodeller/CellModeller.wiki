@@ -9,7 +9,7 @@ creates script to run the CellModeller user interface via the command:
 </code></pre>
 
 You can now load and run models from the [[GUI]], take a look at the 
-<a href="https://github.com/HaseloffLab/CellModeller/wiki/Examples">examples</a> 
+<a href="https://github.com/HaseloffLab/CellModeller/wiki/Tutorials">tutorials</a> 
 (also in ~/cellmodeller/Examples).
 You can also run a specific model from the command line like this:
 
