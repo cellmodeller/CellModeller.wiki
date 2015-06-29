@@ -1,4 +1,4 @@
-Contained here are simple example models, made for a slightly older version of CellModeller. Consequently many of these are out of date. Most of the example models themselves work fine and the output shown here is what you should expect to see. Some of them may not work.
+Contained here are simple example models, made for a slightly older version of CellModeller. Consequently many of these are out of date, but most should work fine and the output shown here is what you should expect to see. Some of them may not work.
 
 ## [Example 1: simple cell growth](https://github.com/HaseloffLab/CellModeller/wiki/Example-1:-Simple-cell-growth)
 [[https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/ExampleImages/cellmodeller_simpleGrowth.png| width 600]]
