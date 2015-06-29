@@ -11,7 +11,7 @@ Here we see the most basic layout of a model that contain the minimal informatio
 
 Here the component modules of the model are initialised and set up with the appropriate parameters. In this case, only the biophysics and the regulation modules are initialised: 
 `biophys = CLBacterium(sim, jitter_z=False)`
-This sets up the biophysics module ‘CLBacterium’ (link), which controls the physical properties and interactions of the bacterial cells. This module is connected to the simulator object, and is initialized with the default parameters – with the exception of `jitter_z`, which is set to `False`, this keeps the simulation constrained to 2 dimensions by preventing movement in the z-axis. We will discuss other parameters that can be set later, for now let’s just keep the default settings. 
+This sets up the biophysics module [`CLBacterium`](https://github.com/HaseloffLab/CellModeller/blob/master/CellModeller/Biophysics/BacterialModels/CLBacterium.py), which controls the physical properties and interactions of the bacterial cells. This module is connected to the simulator object, and is initialized with the default parameters – with the exception of `jitter_z`, which is set to `False`, this keeps the simulation constrained to 2 dimensions by preventing movement in the z-axis. We will discuss other parameters that can be set later, for now let’s just keep the default settings. 
 
 `regul = ModuleRegulator(sim, sim.moduleName)`
 This initalizes the Regulator module and connects it with the simulator. This module connects this model file to the simulator object.
