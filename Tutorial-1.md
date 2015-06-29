@@ -90,10 +90,16 @@ for (id, cell) in cells.iteritems():
     else:
         cell.color = numpy.divide(cell_cols[cell.cellType],2)
         cell.growthRate = 0.0</pre></code>
+So, this first code finds the maximal y-coordinate of all cells in the colony with the `max_y_coord` function. Any cells with y-coordinates in the `growthZone` keep their original growth rates, whereas cells that slip out of the zone have their growth rate drop to 0 and their colour dimmed. (Note that the x,y and z coordinate of cells can be set by `pos[0]`, `pos[1]` and `pos[2]` respectively.)
 
-So, this first code finds the maximal y-coordinate of all cells in the colony with the `max_y_coord` function. Any cells with y-coordinates in the `growthZone` keep their original growth rates, whereas cells that slip out of the zone have their growth rate drop to 0 and their color dimmed. (Note that the x,y and z coordinate of cells can be set by `pos[0]`, `pos[1]` and `pos[2]` respectively.)
+Leaving this model to run for a bit yields this:
+![Tutorial_1b](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial%20screenshots/tutorial_1b_comp.png)
 
+This model explores how cells with different shapes and growth rates compete when they are closely packed, albeit with a somewhat contrived growth rule. In the screenshot above, the green cells are winning, although due to stochastic effects this does not happen every time. 
+Competition is not strictly driven by growth rates, and physical effects can also play a role. You can explore what happens with different cell parameters and a different growth zone, and how it affects competition between cells. 
 
 ### Tutorial 1c: biophysical properties
+
+In this Tutorial, 
 Biophysics properties (gamma)
 Plane Constraints
