@@ -1,4 +1,4 @@
-In this section are tutorial that are designed to teach users about the basic functionality of CellModeller. At the end of these tutorials, hopefully you will be able to write your own models to simulate bacterial dynamics.
+In this section are tutorial that are designed to teach users about the basic functionality of CellModeller. At the end of these tutorials, hopefully you will be able to write your own models to simulate your bacterial dynamics of interest.
 
 There are 3 core tutorials, each designed to demonstrate the core modules in CellModeller:
 
