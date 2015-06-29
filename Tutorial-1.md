@@ -60,6 +60,6 @@ Setting cell properties - colors and lengths
 Growth rule example
 
 
-### Tutorial 1b: biophysical properties
+### Tutorial 1c: biophysical properties
 Biophysics properties (gamma)
 Constraints
