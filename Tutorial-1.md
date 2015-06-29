@@ -90,16 +90,19 @@ for (id, cell) in cells.iteritems():
     else:
         cell.color = numpy.divide(cell_cols[cell.cellType],2)
         cell.growthRate = 0.0</pre></code>
-So, this first code finds the maximal y-coordinate of all cells in the colony with the `max_y_coord` function. Any cells with y-coordinates in the `growthZone` keep their original growth rates, whereas cells that slip out of the zone have their growth rate drop to 0 and their colour dimmed. (Note that the x,y and z coordinate of cells can be set by `pos[0]`, `pos[1]` and `pos[2]` respectively.)
+So, this first code finds the maximal y-coordinate of all cells in the colony with the `max_y_coord` function. Any cells with y-coordinates in the `growthZone` keep their original growth rates, whereas cells that slip out of the zone have their growth rate drop to 0 and their colour dimmed. 
+Note- physical variables can be found with `cellState.pos[n]` for position, `cellState.dir[n]` for a unit direction vector and `cellState.len` for the cells length, for n=0,1 or 2 representing the x,y and z coordinates respectively. 
 
-Leaving this model to run for a bit yields this:
+Leaving this model to run for a bit yields:
 ![Tutorial_1b](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial%20screenshots/tutorial_1b_comp.png)
 
-This model explores how cells with different shapes and growth rates compete when they are closely packed, albeit with a somewhat contrived growth rule. In the screenshot above, the green cells are winning, although due to stochastic effects this does not happen every time. 
-Competition is not strictly driven by growth rates, and physical effects can also play a role. You can explore what happens with different cell parameters and a different growth zone, and how it affects competition between cells. 
+This model explores how cells with different shapes and growth rates compete for space when they are closely packed. In the screenshot above, the green cells are winning, although due to stochastic effects this does not happen every time. Competition is not strictly driven by growth rates, and physical effects can also play a role. You can explore what happens different cell parameters and a different growth zone, and how it affects competition between cells.
 
 ### Tutorial 1c: biophysical properties
 
-In this Tutorial, 
+In this Tutorial, we will look at altering the biophysical properties of the simulation, which affects the physical interactions of all the cells in the simulation. Also, we introduce constraints - these allow us to create containers for our bacteria. 
+
+There
+
 Biophysics properties (gamma)
 Plane Constraints
