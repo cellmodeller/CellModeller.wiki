@@ -42,10 +42,10 @@ So when any cell reaches its target volume, it is flagged for division, which is
 
 4. Divide `divide(parent, d1, d2)`
 
-This optional function determines how daughter cells inherit their state from their parents, and gets called once per cell division. The arguments are:
-•	p, the parent CellState
-•	d1, daughter1 CellState
-•	d2, daughter2 CellState
+This optional function determines how daughter cells inherit their state from their parents, and gets called once per cell division. The arguments are:<br>
+•	p, the parent CellState<br>
+•	d1, daughter1 CellState<br>
+•	d2, daughter2 CellState<br>
 You can set any of the properties of daughter cells here based on the parent state. The parent will no longer exist after this function is called. The default behaviour for most properties is that daughter cells inherit the same state as their parents. Notable exceptions are of course position, orientation etc. which reflect the positions of the new cells.
 
 We can run this simulation by opening a CellModeller GUI by running the `cmgui` command in the terminal and loading the Tutorial_1a.py model. After pressing run, you should soon see something like this:
