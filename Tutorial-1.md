@@ -76,6 +76,7 @@ This gives us 3 types of cells:<br>
 **cellType=0**: short, green, fast growing cells<br>
 **cellType=1**: medium length, red, medium growth rate cells<br>
 **cellType=2**: long, blue, slow growing cells<br>
+![Tutorial_1b](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial%20screenshots/Tutorial_1b_scshot.png)
 
 
 ### Tutorial 1c: biophysical properties
