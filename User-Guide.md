@@ -14,7 +14,7 @@ There are 4 buttons here:<br>
 _Load Model_ - this will load a file dialog where you can select models to run.<br>
 _Load Pickle_ - Pickles are how a simulation saves data (more details below). This will load a simulation from a saved state.<br>
 _Reset Simulation_ - This will reset the simulation to the starting point. Note that if the model file was changed, these changes will be picked up by CellModeller, making it easier to tweak models on the fly.<br>
-_Run_ - Click this to get the simulation started.
+_Run_ - Click this to get the simulation started. <br>
 _Save Pickle_ - This toggles whether the simulation is saving data or not.
 
 You can now load and run models from the GUI, for a guide please see 
