@@ -54,7 +54,7 @@ Now that we know and understand the structure of a model file, let's look at how
 
 Running this tutorial for a while yields a large circular 2D colony, with 10,000 cells. By initializing the biophysics module with more cells:
 <pre><code>biophys = CLBacterium(sim, jitter_z=False, max_cells=100000)</pre></code>
-We can grow colonies to much larger sizes.
+we can grow colonies to much larger sizes in order to study the arrangements of cells.
 
 ### Tutorial 1b: parameters and rules
 
