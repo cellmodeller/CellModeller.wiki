@@ -67,8 +67,15 @@ First of all, notice that we have 3 [python dictionaries](https://docs.python.or
 cell_lens = {0:1.0, 1:2.0, 2:3.5}
 cell_growr = {0:2.0, 1:1.1, 2:0.8}</pre></code>
 
-Setting cell properties - colors and lengths 
-Growth rule example
+These are here to simply and efficiently connect cell types to their properties. We see that in `setup` we have added 3 cells, with types 0,1 and 2. In the `init` function, these dictionaries are used to set the growth rate, color and lengths of each cell of a given type via the dictionary:
+<pre><code>cell.targetVol = cell_lens[cell.cellType] + random.uniform(0.0,0.5)
+cell.growthRate = cell_growr[cell.cellType]
+cell.color = cell_cols[cell.cellType]</pre></code>
+
+
+
+This gives us 3 types of cells: 
+
 
 
 ### Tutorial 1c: biophysical properties
