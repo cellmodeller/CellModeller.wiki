@@ -84,7 +84,7 @@ We can also set growth rules in the `update` function, making the growth rates d
 <pre><code>maxy = max_y_coord(cells)
 for (id, cell) in cells.iteritems():
     dist = maxy - cell.pos[1]
-    growthZone = 5.0 #width of the growth zone
+    growthZone = 5.0
     if dist < growthZone:
         cell.growthRate = cell_growr[cell.cellType]
     else:
