@@ -6,7 +6,7 @@ There are 4 Tutorials, each designed to demonstrate a module in CellModeller:
 
 2) Intracellular chemical dynamics (The `CLEulerIntegrator` module)
 
-3) Intercellular signalling and diffusion (the `CLCrankNicIntegrator` and `GridDiffusion` Modules)
+3) Intercellular signalling and diffusion (the `CLCrankNicIntegrator` and `GridDiffusion` modules)
 
 4) Analyzing data (Dealing with outputs and scripts)
 
