@@ -1,6 +1,6 @@
 In this tutorial we will go through the basic structure of a CellModeller model, how set cell properties, create rules for division, and work with the biophysics module.
 
-Firstly, we will go through what each part of the model does, and how to set up your simulation. Let’s look at Tutorial_1a.py, so please open it in your favourite text editor. 
+Firstly, we will go through what each part of the model does, and how to set up your simulation. Let’s look at Examples/Tutorial_1/Tutorial_1a.py, so please open it in your favourite text editor. 
 
 Here we see the most basic layout of a model that contain the minimal information required to run a simulation – there are 4 functions:
 
