@@ -91,6 +91,8 @@ for (id, cell) in cells.iteritems():
         cell.color = numpy.divide(cell_cols[cell.cellType],2)
         cell.growthRate = 0.0</pre></code>
 
+So, this first code finds the maximal y-coordinate of all cells in the colony with the `max_y_coord` function. Any cells with y-coordinates in the `growthZone` keep their original growth rates, whereas cells that slip out of the zone have their growth rate drop to 0 and their color dimmed. (Note that the x,y and z coordinate of cells can be set by `pos[0]`, `pos[1]` and `pos[2]` respectively.)
+
 
 ### Tutorial 1c: biophysical properties
 Biophysics properties (gamma)
