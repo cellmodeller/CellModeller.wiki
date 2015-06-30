@@ -93,6 +93,7 @@ for (id, cell) in cells.iteritems():
 So, this first code finds the maximal y-coordinate of all cells in the colony with the `max_y_coord` function. Any cells with y-coordinates in the `growthZone` keep their original growth rates, whereas cells that slip out of the zone have their growth rate drop to 0 and their colour dimmed. 
 Note- physical variables can be found with `cellState.pos[n]` for position, `cellState.dir[n]` for a unit direction vector and `cellState.len` for the cells length, for n=0,1 or 2 representing the x,y and z coordinates respectively. 
 
+
 Leaving this model to run for a bit yields:
 ![Tutorial_1b](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial%20screenshots/tutorial_1b_comp.png)
 
