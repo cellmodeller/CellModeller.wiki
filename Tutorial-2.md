@@ -39,4 +39,13 @@ Using this we can change the emergent spatial patterns, for example, if the mult
 
 ### Tutorial 2b: simple oscillations
 
-[Guantes and Poyatos PLoS Comput Biol. 2006 Mar; 2(3)]
+In this tutorial, we will make a simple oscillator inside cells to demonstrate one possible increase in complexity in the intracellular network. Let's open [Examples/Tutorial_2/Tutorial_2b.py](https://github.com/HaseloffLab/CellModeller/blob/master/Examples/Tutorial_2/Tutorial_2b.py) and run it in the GUI. 
+
+This model is set up in a similar way to the previous tutorial, except now we have 2 species initialized in the integrator. 
+
+In this case, the cells contain a simple 2 component oscillator, taken from Guantes and Poyatos _PLoS Comput Biol._ 2006 Mar; 2(3). This network is made up of an activator, which upregulates both components, and an inhibitor, which downregulates the activator. This simple motif is enough to generate oscillations. The derivation and explanation of the equations can be found in their paper.
+
+If you run the model, you will see the cells oscillate. As the simulations progress, the oscillations become increasingly out of sync. 
+![Tutorial 2b](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial%20screenshots/tutorial_2b_scshot.png)
+
+Can 
