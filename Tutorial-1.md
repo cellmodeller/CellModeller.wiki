@@ -94,7 +94,7 @@ So, this first code finds the maximal y-coordinate of all cells in the colony wi
 Note- physical variables can be found with `cellState.pos[n]` for position, `cellState.dir[n]` for a unit direction vector and `cellState.len` for the cells length, for n=0,1 or 2 representing the x,y and z coordinates respectively. 
 
 Leaving this model to run for a bit yields:
-![Tutorial_1b](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial%20screenshots/tutorial_1b_comp.png)
+![Tutorial_1c](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial%20screenshots/tutorial_1c_scshot.png)
 
 This model explores how cells with different shapes and growth rates compete for space when they are closely packed. In the screenshot above, the green cells are winning, although due to stochastic effects this does not happen every time. Competition is not strictly driven by growth rates, and physical effects can also play a role. You can explore what happens different cell parameters and a different growth zone, and how it affects competition between cells.
 
@@ -119,7 +119,7 @@ biophys.addPlane((0,10,0),(0,-1,0),1.0)
 biophys.addPlane((0,-10,0),(0,1,0),1.0)</pre></code>
 
 The `addPlane` command takes 3 arguments: ((a tuple specifying the position of the plane), (a tuple specifying the plane normal) and a float specifying the stiffness - at values lower than 1.0, the plane can be penetrated a little. In this case we have made 5 planes constraining the cells to a open topped 20x20 box.
-Note that because we have a plane at (0,0,0), the initial cell has to be placed above it at (0,0,0.5) in `sim.addCell(cellType=0, pos=(0,0,0.5))` so that the cell is not violating the constraint in the beginning of the simulation.
+Note that because we have a plane at (0,0,0), the initial cell has to be placed above it at (0,0,0.5) in `sim.addCell(cellType=0, pos=(0,0,0.5))` so that the cell is not violating the constraint in the beginning of the simulation. Note that the GUI will show a little red square near the centre of the plane.
 
-Running the 
+Running this model for a while yields a clump of cells trapped in a box:
 
