@@ -28,14 +28,14 @@ This equilibrium between growth rate and production leads to emergent spatial pa
 
 As the cells in the center of the colony are prevented from growing quickly by physical forces, they do dilute the protein and build up the concentration.
 
-As well as species concentrations, various variables can be passed into the species rate calculation and can be used with the following names- 
+As well as species concentrations, various variables can be passed into the species rate calculation and can be used with the following names: <br>
 Cell position `pos[n]` (where n=0,1,2 for x,y,z)<br>
 Cell area `area`<br>
 Cell volume `volume`<br>
 Cell type `cellType`<br>
 Effective cell growth `effGrowth` (this is the actual amount grown averaged over the cells lifetime)<br>
 
-Using this we can change the emergent spatial patterns, for example, if the multiply the production rate by the effective growth, the protein concentration becomes much more homogenous across a colony.
+Using this we can change these emergent spatial patterns. For example, if the multiply the production rate by the effective growth, the protein concentration becomes much more homogenous across a colony.
 
 ### Tutorial 2b: simple oscillations
 
