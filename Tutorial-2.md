@@ -19,6 +19,8 @@ The actual ODEs are specified in the `specRateCL()` function. Note that this cod
 float x0 = species[0];
 rates[0] = k1;</pre></code>
 
+So, we have a very simple system here. We have one species, x0, produced inside every cell at a rate of 2. Without degradation, dilution balances this production rate to establish an equilibrium based on the effective growth rate. 
+
 
 ### Tutorial 2b: simple oscillations
 
