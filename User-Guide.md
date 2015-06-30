@@ -26,6 +26,8 @@ You can also run a specific model from the command line like this:
 <pre><code>$ cmgui Examples/Tutorial_1/Tutorial_1a.py
 </code></pre>
 
+Once in a model, pressing _Shift_ and clicking on a cell will select it and display its properties.
+
 ### OpenCL settings
 
 When you load a model, CellModeller will ask you which OpenCL platform and device you want to use. Most users will have one platform (e.g. "Apple"), but you might have multiple devices (e.g. CPU and GPU). More details can be found in [[OpenCL configuration]].
