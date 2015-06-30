@@ -43,9 +43,11 @@ In this tutorial, we will make a simple oscillator inside cells to demonstrate o
 
 This model is set up in a similar way to the previous tutorial, except now we have 2 species initialized in the integrator. 
 
-In this case, the cells contain a simple 2 component oscillator, taken from Guantes and Poyatos _PLoS Comput Biol._ 2006 Mar; 2(3). This network is made up of an activator, which upregulates both components, and an inhibitor, which downregulates the activator. This simple motif is enough to generate oscillations. The derivation and explanation of the equations can be found in their paper. Note that the dilution from growth adds an extra issues in analyzing how these equations behave in bacteria, which we can explicitly simulate here.
+In this case, the cells contain a simple 2 component oscillator, taken from [Guantes and Poyatos _PLoS Comput Biol._ 2006 Mar; 2(3)](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0020030). This network is made up of an activator, which upregulates both components, and an inhibitor, which downregulates the activator. This simple motif is enough to generate oscillations. The derivation and explanation of the equations can be found in their paper. Note that the dilution from growth adds an extra issues in analyzing how these equations behave in bacteria, which we can explicitly simulate here.
 
 If you run the model, you will see the cells oscillate. As the simulation progresses, the oscillations become increasingly out of sync.
 ![Tutorial 2b](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial%20screenshots/tutorial_2b_scshot.png)
 
-Can you
+By linking oscillating proteins to growth rates (eg. by setting `cell.growthRate = cell.species[0]` in the `update` function) we can generate interesting feedbacks between dilution and the gene network that can lead to interesting effects. 
+
+Now, hopefully you are comfortable with simulating intracellular chemical dynamics in CellModeller. Let's move on to [[Tutorial 3]], where we look at intercellular chemical dynamics. 
