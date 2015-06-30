@@ -9,7 +9,7 @@ We have now imported a simple integrator into this model: `from CellModeller.Int
 Inside `setup`, we now have to initialize this module, and link it to the simulator:
 <pre><code>integ = CLEulerIntegrator(sim, 1, max_cells)
 ...
-sim.init(biophys, regul, None, integ)<\pre><\code>
+sim.init(biophys, regul, None, integ)</pre></code>
 
 
 ### Tutorial 2b: simple oscillations
