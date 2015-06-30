@@ -93,8 +93,8 @@ for (id, cell) in cells.iteritems():
 So, this first code finds the maximal y-coordinate of all cells in the colony with the `max_y_coord` function. Any cells with y-coordinates in the `growthZone` keep their original growth rates, whereas cells that slip out of the zone have their growth rate drop to 0 and their colour dimmed. 
 Note- physical variables can be found with `cellState.pos[n]` for position, `cellState.dir[n]` for a unit direction vector and `cellState.len` for the cells length, for n=0,1 or 2 representing the x,y and z coordinates respectively. 
 
-
 Leaving this model to run for a bit yields:
+
 ![Tutorial_1b](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial%20screenshots/tutorial_1b_comp.png)
 
 This model explores how cells with different shapes and growth rates compete for space when they are closely packed. In the screenshot above, the green cells are winning, although due to stochastic effects this does not happen every time. Competition is not strictly driven by growth rates, and physical effects can also play a role. You can explore what happens different cell parameters and a different growth zone, and how it affects competition between cells.
@@ -124,3 +124,7 @@ Note that because we have a plane at (0,0,0), the initial cell has to be placed 
 
 Running this model for a while yields a clump of cells trapped in a box:
 ![Tutorial_1c](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial%20screenshots/Tutorial_1c_scshot.png)
+
+
+
+Now we have covered the features of the biophysical model, let's move on to [[Tutorial 2]].
