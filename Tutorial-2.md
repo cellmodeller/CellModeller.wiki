@@ -15,7 +15,7 @@ The integrator must be initialized with the 3 arguments: firstly the simulator o
 
 Let's say that this is a protein, and that each cell produces the protein at the same, constant rate. We specify the initial concentration of our 1 protein in the `init` function. For visualization, the red colour of the cells is linked to the species in the `update` function with `cell.color = [numpy.clip(cell.species[0]/6.0,0.0,1.0), 1.0, 0.1]`, so that green cells have little protein, and yellow have lots.
 
-The actual ODEs are specified in the `specRateCL()` function. Note that this code is passed into an OpenCL file which is compiled at runtime, and thus is actually written in C and not in python (hence you must use semicolons ; on each line). Let's look at the equations:
+The actual ODEs are specified in the `specRateCL()` function. Note that this code is passed into an OpenCL file which is compiled at runtime, and thus is actually written in C and not in python (hence you must use semicolons ; on each line). This means that the code can be solved on the GPU. Let's look at the equations:
 
 <pre><code>const float k1 = 2.f;
 float x0 = species[0];
@@ -43,9 +43,9 @@ In this tutorial, we will make a simple oscillator inside cells to demonstrate o
 
 This model is set up in a similar way to the previous tutorial, except now we have 2 species initialized in the integrator. 
 
-In this case, the cells contain a simple 2 component oscillator, taken from Guantes and Poyatos _PLoS Comput Biol._ 2006 Mar; 2(3). This network is made up of an activator, which upregulates both components, and an inhibitor, which downregulates the activator. This simple motif is enough to generate oscillations. The derivation and explanation of the equations can be found in their paper.
+In this case, the cells contain a simple 2 component oscillator, taken from Guantes and Poyatos _PLoS Comput Biol._ 2006 Mar; 2(3). This network is made up of an activator, which upregulates both components, and an inhibitor, which downregulates the activator. This simple motif is enough to generate oscillations. The derivation and explanation of the equations can be found in their paper. Note that the dilution from growth adds an extra issues in analyzing how these equations behave in bacteria, which we can explicitly simulate here.
 
-If you run the model, you will see the cells oscillate. As the simulations progress, the oscillations become increasingly out of sync. 
+If you run the model, you will see the cells oscillate. As the simulation progresses, the oscillations become increasingly out of sync.
 ![Tutorial 2b](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial%20screenshots/tutorial_2b_scshot.png)
 
-Can 
+Can you
