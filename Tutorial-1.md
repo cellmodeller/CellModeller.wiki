@@ -117,3 +117,9 @@ biophys.addPlane((10,0,0),(-1,0,0),1.0)
 biophys.addPlane((-10,0,0),(1,0,0),1.0)
 biophys.addPlane((0,10,0),(0,-1,0),1.0)
 biophys.addPlane((0,-10,0),(0,1,0),1.0)</pre></code>
+
+The `addPlane` command takes 3 arguments: ((a tuple specifying the position of the plane), (a tuple specifying the plane normal) and a float specifying the stiffness - at values lower than 1.0, the plane can be penetrated a little. In this case we have made 5 planes constraining the cells to a open topped 20x20 box.
+Note that because we have a plane at (0,0,0), the initial cell has to be placed above it at (0,0,0.5) in `sim.addCell(cellType=0, pos=(0,0,0.5))` so that the cell is not violating the constraint in the beginning of the simulation.
+
+Running the 
+
