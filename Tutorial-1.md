@@ -90,8 +90,8 @@ for (id, cell) in cells.iteritems():
     else:
         cell.color = numpy.divide(cell_cols[cell.cellType],2)
         cell.growthRate = 0.0</pre></code>
-So, this first code finds the maximal y-coordinate of all cells in the colony with the `max_y_coord` function. Any cells with y-coordinates in the `growthZone` keep their original growth rates, whereas cells that slip out of the zone have their growth rate drop to 0 and their colour dimmed. 
-Note- physical variables can be found with `cellState.pos[n]` for position, `cellState.dir[n]` for a unit direction vector and `cellState.len` for the cells length, for n=0,1 or 2 representing the x,y and z coordinates respectively. 
+So, this first code finds the maximal y-coordinate of all cells in the colony with the `max_y_coord` function. Any cells with y-coordinates in the `growthZone` keep their original growth rates, whereas cells that slip out of the zone have their growth rate drop to 0 and their colour dimmed.<br>
+Note: physical variables can be found with `cellState.pos[n]` for position, `cellState.dir[n]` for a unit direction vector and `cellState.len` for the cells length, for n=0,1 or 2 representing the x,y and z coordinates respectively. 
 
 Leaving this model to run for a bit yields:
 
@@ -103,8 +103,7 @@ This model explores how cells with different shapes and growth rates compete for
 
 In this Tutorial, we will look at altering the biophysical properties of the simulation, which affects the physical interactions of all the cells in the simulation. Also, we introduce constraints - these allow us to create containers and obstacles for our bacteria. 
 
-There is one biophysical parameter in CellModeller - which we call `gamma`. Cells in CellModeller grow by an impulse adding length at each timestep, which is the only way energy is added to the system. The gamma parameter is the frictional drag on this growth. The `CLBacterium` default is `gamma = 10`.
-
+There is one biophysical parameter in CellModeller - which we call `gamma`. Cells in CellModeller grow by an impulse adding length at each timestep, which is the only way energy is added to the system. The gamma parameter is the frictional drag on this growth. The `CLBacterium` default is `gamma = 10`.<br>
 A further consequence of this parameter is how quickly cells stop growing due to physical forces. In CellModeller, cells can be seen as expending a particular amount of energy on growth each timestep, but, this may need to go into pushing other cells out of the way. If there are enough cells blocking it, the cell will not be able to push them out of the way to grow. At low `gamma` values, cells are stopped from growing at very low physical forces, and as `gamma` goes to infinity, cells get increasingly insensitive to physical forces and grow at the same rate in all situations. [Note - the simulation becomes unphysical at very large gamma values unless the timestep is altered to compensate].
 
 In most cases, gamma does not have to be altered unless precise biophysical properties of bacterial colonies are being studied, in which case it has to be matched to the situation of interest as it may depend on species, media and various other experimental conditions. 
