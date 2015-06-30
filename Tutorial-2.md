@@ -11,6 +11,9 @@ Inside `setup`, we now have to initialize this module, and link it to the simula
 ...
 sim.init(biophys, regul, None, integ)</pre></code>
 
+The integrator must be initialized with the 3 arguments: firstly the simulator object, `sim` in order to connect the module to the simulator, then the number of chemical species being simulated, in this case 1, and the maximum number of cells. Note that the `max_cells` is also passed into the biophysics module too.
+
+
 
 ### Tutorial 2b: simple oscillations
 
