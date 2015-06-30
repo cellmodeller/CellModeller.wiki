@@ -28,7 +28,7 @@ This equilibrium between growth rate and production leads to emergent spatial pa
 
 As the cells in the center of the colony are prevented from growing by physical forces, and this cannot dilute the protein enough to prevent build up.
 
-As well as the values of species concentration, Various parameters that can be passed into the species rate calculation and can be used with the following parameter names- 
+As well as species concentrations, various variables can be passed into the species rate calculation and can be used with the following names- 
 Cell position `pos[n]` (where n=0,1,2 for x,y,z)<br>
 Cell area `area`<br>
 Cell volume `volume`<br>
