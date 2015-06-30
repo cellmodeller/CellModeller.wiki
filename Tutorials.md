@@ -4,7 +4,7 @@ There are 3 core tutorials, each designed to demonstrate the core modules in Cel
 
 1) [Biophysics](https://github.com/HaseloffLab/CellModeller/wiki/Tutorial-1) (The `CLBacterium` module)
 
-2) Intracellular chemical dynamics (The `CLEulerIntegrator` module)
+2) [Intracellular chemical dynamics](https://github.com/HaseloffLab/CellModeller/wiki/Tutorial-2) (The `CLEulerIntegrator` module)
 
 3) Intercellular signalling and diffusion (the `CLCrankNicIntegrator` and `GridDiffusion` modules)
 
