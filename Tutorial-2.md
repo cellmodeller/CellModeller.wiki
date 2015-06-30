@@ -13,6 +13,11 @@ sim.init(biophys, regul, None, integ)</pre></code>
 
 The integrator must be initialized with the 3 arguments: firstly the simulator object, `sim` in order to connect the module to the simulator, then the number of chemical species being simulated, in this case 1, and the maximum number of cells. Note that the `max_cells` is also passed into the biophysics module too.
 
+The actual ODEs are specified in the `specRateCL()` function. Note that this code is passed into an OpenCL file which is compiled at runtime, and thus is actually written in C and not in python (hence you must use semicolons ; on each line). Let's look at the equations:
+
+<pre><code>const float k1 = 2.f;
+float x0 = species[0];
+rates[0] = k1;</pre></code>
 
 
 ### Tutorial 2b: simple oscillations
