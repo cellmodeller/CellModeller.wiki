@@ -21,12 +21,12 @@ The actual ODEs are specified in the `specRateCL()` function. Note that this cod
 float x0 = species[0];
 rates[0] = k1;</pre></code>
 
-So, we have a very simple system here. We have one species, x0, produced inside every cell at a rate of 2. The integrator also automatically dilutes the species based on the actual volume growth of each cell. Without degradation, dilution balances this production rate to establish an equilibrium based on the effective growth rate for each cell. 
+So, we have a very simple system here. We have one species, x0, produced inside every cell at an arbitrary rate of 2. The integrator also automatically dilutes the species based on the actual volume growth of each cell. Without degradation, dilution balances this production rate to establish an equilibrium based on the effective growth rate for each cell. 
 
 This equilibrium between growth rate and production leads to emergent spatial patterns within the colony:
 ![Tutorial 2a](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial%20screenshots/tutorial_2a_scshot.png)
 
-As the cells in the center of the colony are prevented from growing by physical forces, and this cannot dilute the protein enough to prevent build up.
+As the cells in the center of the colony are prevented from growing quickly by physical forces, they do dilute the protein and build up the concentration.
 
 As well as species concentrations, various variables can be passed into the species rate calculation and can be used with the following names- 
 Cell position `pos[n]` (where n=0,1,2 for x,y,z)<br>
