@@ -1,1 +1,1 @@
-Intracellular ODE solving
+In this tutorial, we will cover intracellular ODE solving - allowing for the simulation of chemical and gene dynamics inside cells. 
