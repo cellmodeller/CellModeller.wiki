@@ -1,5 +1,7 @@
 In this section are tutorial that are designed to teach users about the basic functionality of CellModeller. At the end of these tutorials, hopefully you will be able to write your own models to simulate your bacterial dynamics of interest.
 
+Please note that we are still in the process of making these, please bear with us.
+
 There are 3 core tutorials, each designed to demonstrate the core modules in CellModeller:
 
 1) [Biophysics](https://github.com/HaseloffLab/CellModeller/wiki/Tutorial-1) (The `CLBacterium` module)
