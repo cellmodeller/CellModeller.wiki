@@ -49,7 +49,7 @@ This model is set up in a similar way to the previous tutorial, except now we ha
 
 In this case, the cells contain a simple 2 component oscillator, taken from [Guantes and Poyatos _PLoS Comput Biol._ 2006 Mar; 2(3)](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0020030). (A full derivation and explanation of the equations can be found in the reference). 
 
-![Tutorial 2b](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial%20screenshots/Oscillator.pdf)
+![Tutorial 2b topology](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/CellModeller_tutorial2b_circuit.png)
 
 The circuit topology is shown in the figure above. This network is made up of two genes, one producing an activator, A, and an inhibitor, B. Protein A upregulates both components, and B which downregulates the activator. The equations solved in the model are also shown in the figure above. Note that the protein dilution from growth adds extra issues in analyzing how these equations behave in bacteria, which we can explicitly simulate here. The ‘specRate()’ function specifies the equation in the model, and is in the model file like this:
 
