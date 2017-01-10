@@ -65,7 +65,8 @@ The circuit topology is shown in the figure above. This network is made up of tw
     float y = species[1];
     rates[0] = delta*(k1*(1+rho*x*x)/(1+x*x+sigma*y*y)-x);
     rates[1] = delta*k2*(1+rho*x*x)/(1+x*x)-y;
-    '''  </pre></code>
+    '''  
+</pre></code>
 
 If you run the model, you will see the cells oscillate. As the simulation progresses, the oscillations become increasingly out of sync due to stochastic effects changing effective growth rates and decoupling the oscillations.
 ![Tutorial 2b](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial%20screenshots/tutorial_2b_scshot.png)
