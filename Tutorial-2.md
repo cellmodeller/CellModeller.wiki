@@ -43,7 +43,25 @@ In this tutorial, we will make a simple oscillator inside cells to demonstrate o
 
 This model is set up in a similar way to the previous tutorial, except now we have 2 species initialized in the integrator. 
 
-In this case, the cells contain a simple 2 component oscillator, taken from [Guantes and Poyatos _PLoS Comput Biol._ 2006 Mar; 2(3)](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0020030). This network is made up of an activator, which upregulates both components, and an inhibitor, which downregulates the activator. This simple motif is enough to generate oscillations. The derivation and explanation of the equations can be found in their paper. Note that the dilution from growth adds an extra issues in analyzing how these equations behave in bacteria, which we can explicitly simulate here.
+<pre><code>integ = CLEulerIntegrator(sim, 2, max_cells)</pre></code>
+
+In this case, the cells contain a simple 2 component oscillator, taken from [Guantes and Poyatos _PLoS Comput Biol._ 2006 Mar; 2(3)](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0020030). (A full derivation and explanation of the equations can be found in the reference). The circuit topology is shown in the figure above. This network is made up of two genes, one producing an activator, A, and an inhibitor, B. Protein A upregulates both components, and B which downregulates the activator. The equations solved in the model are also shown in the figure above. Note that the protein dilution from growth adds extra issues in analyzing how these equations behave in bacteria, which we can explicitly simulate here. The ‘specRate()’ function specifies the equation in the model, and is in the model file like this:
+
+<pre><code>def specRateCL():
+    return '''
+    const float k1 = 2.f;
+    const float k2 = 2.f;
+    const float delta = 1.f;
+    const float rho = 1.f;
+    const float sigma = 1.f;
+    
+    float x = species[0];
+    float y = species[1];
+    rates[0] = delta*(k1*(1+rho*x*x)/(1+x*x+sigma*y*y)-x);
+    rates[1] = delta*k2*(1+rho*x*x)/(1+x*x)-y;
+    '''
+</pre></code>
+
 
 If you run the model, you will see the cells oscillate. As the simulation progresses, the oscillations become increasingly out of sync due to stochastic effects changing effective growth rates and decoupling the oscillations.
 ![Tutorial 2b](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial%20screenshots/tutorial_2b_scshot.png)
