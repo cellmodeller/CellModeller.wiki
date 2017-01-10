@@ -68,6 +68,8 @@ The circuit topology is shown in the figure above. This network is made up of tw
     '''  
 </pre></code>
 
+Here we see the equations in the figure above written out explicitly, with signal x and y as species[0] and [1], and their rates, with constants set to arbitrary values.
+
 If you run the model, you will see the cells oscillate. As the simulation progresses, the oscillations become increasingly out of sync due to stochastic effects changing effective growth rates and decoupling the oscillations.
 ![Tutorial 2b](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial%20screenshots/tutorial_2b_scshot.png)
 
