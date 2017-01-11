@@ -41,4 +41,19 @@ To set the production and diffusion rates within the simulations. These are inti
         float beta = signals[1];
         '''  </pre></code>
 
+Here we have intialized the diffusion constants for signals A and B, Da and Db, and production rates, ka and kb, as well as the chemical concentrations both outside and inside the cells.
 
+The SpecRate function specifies intracellular chemical reactions, as shown in previous Tutorials:
+
+<pre><code>def specRateCL(): # Add if/else, new species
+    global cl_prefix
+    return cl_prefix + '''
+        if (cellType==0){
+        rates[0] = ka + Da*(alpha-alpha_in)*area/gridVolume;
+        rates[1] = Db*(beta-beta_in)*area/gridVolume;
+        
+        } else {
+        rates[0] = Da*(alpha-alpha_in)*area/gridVolume;
+        rates[1] = kb + Db*(beta-beta_in)*area/gridVolume;
+        }
+        '''  </pre></code>
