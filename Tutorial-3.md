@@ -79,3 +79,6 @@ And in the update function, we see that the cell growth rate is dynamically regu
         else:
             cell.growthRate = 0.1 + v_max * cell.species[0] / (Km + cell.species[0])</pre></code>
 
+This model produces colonies of that cooperate and intermingle, shown here:
+
+![Tutorial 3 cooperation](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Cooperation.gif)
