@@ -2,7 +2,7 @@ In this tutorial we will cover how to make cells produce diffusible signals. To 
 
 Let's open [Examples/Tutorial_3/Tutorial_3.py](https://github.com/HaseloffLab/CellModeller/blob/master/Examples/Tutorial_3/Tutorial_3.py) and run it in the GUI, as well as in a text editor. 
 
-This model is set up in a similar way to the previous tutorial, with 2 species initialized in the integrator. However, a new addition to the model setup is the initialization of the signalling model GridDiffusion, imported from CellModeller.Signalling. This signalling module diffuses signals on a spatial grid.
+This model is set up in a similar way to the previous tutorial, with 2 species initialized in the integrator. However, a new addition to the model setup is the initialization of the signalling model GridDiffusion, imported from CellModeller.Signalling. This signalling module diffuses extracellular signals on a 3D spatial grid.
 
 Note that we have to specify the dimensions, size and origin of the grid on which the signals diffuse. In this case, our grid is 80x80x8 units, with each grid cube 2x2x2 units. In order to have the cells growing in the middle of the grid, we initialize the grid origin at (-160,-160,-16). These parameters are used when the signalling grid is initialized:
 
@@ -15,9 +15,9 @@ sim.init(biophys, regul, sig, integ)</pre></code>
 
 The mathematical model underlying the mutualistic behaviour is simple:
 
-Each bacterium produces an intercellular chemical species with a constant rate, specific to its cell type. These then diffuse out of the cell, resulting in two diffusing signals.
+Each bacterium produces an intercellular chemical species with a constant rate, specific to its cell type. These then diffuse out of the cell, resulting in two diffusing signals that diffuse through the extracellular space. These then diffuse into cells, turning back into chemical species within the cells.
 
-In order to model mutualistic behaviour, such that the growth of cell of type A depends on the presence of cell type B. The growth rate of each bacteria type is therefore linked to the concentration of the signal produced by the other cell type. This is summarised the following figure:
+In order to model mutualistic behaviour, we want the growth of cell of type A dependent on the presence of cell type B. The growth rate of each bacteria type is therefore linked to the concentration of the signal produced by the other cell type. This is summarised the following figure:
 
 ![Tutorial 3](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial3.png)
 
