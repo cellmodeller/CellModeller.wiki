@@ -73,3 +73,9 @@ The sigRateCL function specifies the behaviour of the extracellular signals. Dif
         '''
 </pre></code>
 
+And in the update function, we see that the cell growth rate is dynamically regulated by the signals:
+<pre><code>if cell.cellType==0:
+            cell.growthRate = 0.1 + v_max * cell.species[1] / (Km + cell.species[1])
+        else:
+            cell.growthRate = 0.1 + v_max * cell.species[0] / (Km + cell.species[0])</pre></code>
+
