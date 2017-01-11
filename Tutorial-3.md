@@ -15,6 +15,8 @@ n_species = 2
 sig = GridDiffusion(sim, n_signals, grid_dim, grid_size, grid_orig, [10.0, 10.0])
 sim.init(biophys, regul, sig, integ)</pre></code>
 
+Note that here, the diffusion rates on the grid are set in the last argument of GridDiffusion initialization, in this case they are set to 10 for each signal.
+
 The mathematical model underlying the mutualistic behaviour is simple:
 
 Each bacterium produces an intercellular chemical species with a constant rate, specific to its cell type. These then diffuse out of the cell, resulting in two diffusing signals that diffuse through the extracellular space. These then diffuse into cells, turning back into chemical species within the cells.
@@ -42,9 +44,9 @@ To set the production and diffusion rates within the simulations. These are inti
         '''
 </pre></code>
 
-Here we have intialized the diffusion constants for signals A and B, Da and Db, and production rates, ka and kb, as well as the chemical concentrations both outside and inside the cells.
+Here we have intialized the diffusion rates through the membrane for signals A and B, Da and Db, and production rates, ka and kb, as well as the chemical concentrations both outside and inside the cells.
 
-The SpecRate function specifies intracellular chemical reactions, as shown in previous Tutorials:
+The specRateCL function specifies intracellular chemical reactions, as shown in previous Tutorials. This function specifies a constant intracellular production rate, dependent on cell type, as well as diffusion of the chemical in and out of the cell:
 
 <pre><code>def specRateCL(): 
     global cl_prefix
@@ -59,3 +61,15 @@ The SpecRate function specifies intracellular chemical reactions, as shown in pr
         }
         '''
 </pre></code>
+
+The sigRateCL function specifies the behaviour of the extracellular signals. Diffusion on the grid is handled explicitly by the GridDiffusion module, so this just deals with diffusion in and out of the cells:
+
+<pre><code>def sigRateCL():
+    global cl_prefix
+    return cl_prefix + '''
+        rates[0] = -Da*(alpha-alpha_in)*area/gridVolume;
+        rates[1] = -Db*(beta-beta_in)*area/gridVolume;
+        
+        '''
+</pre></code>
+
