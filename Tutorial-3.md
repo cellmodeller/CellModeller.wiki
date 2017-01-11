@@ -9,6 +9,8 @@ Note that we have to specify the dimensions, size and origin of the grid on whic
 <pre><code>grid_dim = (80, 80, 8) 
 grid_size = (4, 4, 4) 
 grid_orig = (-160, -160, -16)
+n_signals = 2
+n_species = 2
 …
 sig = GridDiffusion(sim, n_signals, grid_dim, grid_size, grid_orig, [10.0, 10.0])
 sim.init(biophys, regul, sig, integ)</pre></code>
@@ -21,6 +23,22 @@ In order to model mutualistic behaviour, we want the growth of cell of type A de
 
 ![Tutorial 3](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial3.png)
 
+In this model we have 2 species, representing each chemical intracellularly, and 2 signals, representing them extracellularly. 
 
+To set the production and diffusion rates within the simulations. These are intialized within the preamble to set up all our variables (This is required as this is OpenCL code, and not python code):
+
+<pre><code>cl_prefix = \
+    '''
+        const float Da = 1.0f;
+        const float Db = 1.0f;
+        const float ka = 1.f;
+        const float kb = 1.f;
+        
+        float  alpha_in = species[0];
+        float  alpha = signals[0];
+        
+        float beta_in = species[1];
+        float beta = signals[1];
+        '''  </pre></code>
 
 
