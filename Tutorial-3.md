@@ -79,6 +79,10 @@ And in the update function, we see that the cell growth rate is dynamically regu
         else:
             cell.growthRate = 0.1 + v_max * cell.species[0] / (Km + cell.species[0])</pre></code>
 
-This model produces colonies of that cooperate and intermingle, shown here:
+This model produces colonies with 2 cell types that cooperate. Since the growth rate of each cell type is dependent on proximity to the other type, it results in intermixed colonies:
 
 ![Tutorial 3 cooperation](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Cooperation.gif)
+
+When the growth rates are set to be independent of any species (set to 1 for both cell type), we see a drastic change in colony structure:
+
+![Tutorial 3 non-cooperation](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Non-Cooperation.gif)
