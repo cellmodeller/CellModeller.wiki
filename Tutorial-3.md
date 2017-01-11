@@ -13,6 +13,7 @@ n_signals = 2
 n_species = 2
 …
 sig = GridDiffusion(sim, n_signals, grid_dim, grid_size, grid_orig, [10.0, 10.0])
+integ = CLCrankNicIntegrator(sim, n_signals, n_species, max_cells, sig)
 sim.init(biophys, regul, sig, integ)</pre></code>
 
 Note that here, the diffusion rates on the grid are set in the last argument of GridDiffusion initialization, in this case they are set to 10 for each signal.
