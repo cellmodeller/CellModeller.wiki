@@ -19,7 +19,7 @@ Each bacterium produces an intercellular chemical species with a constant rate, 
 
 In order to model mutualistic behaviour, such that the growth of cell of type A depends on the presence of cell type B. The growth rate of each bacteria type is therefore linked to the concentration of the signal produced by the other cell type. This is summarised the following figure:
 
-![Tutorial 3](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/tutorial3.png)
+![Tutorial 3](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Tutorial3.png)
 
 
 
