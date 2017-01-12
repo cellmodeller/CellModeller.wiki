@@ -6,8 +6,28 @@ In order to run the script on the data, enter the Terminal and run:
 `$ cmpython Scripts/LengthHistogram.py data/MODEL_PATH/step-01000.pickle` 
 This will run the script on a particular pickle (for step number 1000 in this case). Please replace MODEL_PATH with whatever model you are analyzing, and ensure that the pickle path is correct.
 
+If we take a look at the script in detail, we see several functions.
 
+The let's first look at the main function that deals with the analysis, lengthHist:
 
+<pre><code>def lengthHist(pickle, bins, file=False):
+    print('opening '+ pickle)
+    data = cPickle.load(open(pickle,'r'))
+    cs = data['cellStates']
+    it = iter(cs)
+    n = len(cs)
+    print 'Number of cells = '+str(n)
+    lens = []
+    r = []
+    for it in cs:
+        radialPosition = rad_pos(cs[it])
+        cellLength = cs[it].length+2*cs[it].radius
+        r.append(radialPosition)
+        lens.append(cellLength)
+        if file:
+            file.write(str(radialPosition)+', '+ str(cellLength)+'\n')
+...
+lengthHist(file,bin,output_file)
+</pre></code>
 
-
-
+This function takes the pickle file as a argument, and outputs a csv file containing the data about cellular radial positions and cell lengths for each cell in the colony. This is done by first getting the data from the pickle file by reading the pickle in `data = cPickle.load(open(pickle,'r'))`.
