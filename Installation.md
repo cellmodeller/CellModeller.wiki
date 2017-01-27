@@ -1,4 +1,5 @@
 ### Installer
+CellModeller uses OpenCL via Andreas Kloekner's PyOpenCL package. You will need to install an OpenCL drivers and runtime. 
 
 Download the installer 
 (<a href="https://github.com/HaseloffLab/CellModeller/releases/download/4.1.0/InstallCellModeller-4.1.0-OSX.tgz">OSX</a>, 
