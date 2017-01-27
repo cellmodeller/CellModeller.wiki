@@ -29,13 +29,18 @@ The CellModeller installer sets an environment variable CMPATH (=~/cellmodeller 
         - Doc  
         ...
 
-These folders are simply copied from the source distribution. The install script also creates empty folders for user models and output data:  
+These folders are simply copied from the source distribution (CellModeller/). You will need to do this manually.
+
+The install script also creates empty folders for user models and output data:  
 
     $CMPATH:  
         - Models  
         - data
         ...
 
-As a convenience, installation also creates a $CMPATH/bin and places bash scripts that launch scripts using the correct python. These can be found in the source code, Installers/cmgui and Installers/cmpython.  
+You should also create these empty folders.
+
+
+As a convenience, installation also creates a $CMPATH/bin and places bash scripts that launch scripts using the correct python. These can be found in the source code, Installers/cmgui and Installers/cmpython. Copy these files into the bin/ directory that you made.
 
 It will be simple to write a script to do this setup once it is established as a good way to organise things.
