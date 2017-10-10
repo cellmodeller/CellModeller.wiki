@@ -1,11 +1,12 @@
 ## Python package  
 CellModeller is basically a python package (CellModeller), and some scripts that run simulations - e.g. the GUI application. 
  
-#### Conda
+#### Anaconda/Miniconda
 
-The installer (above) installs a minimal [Conda](http://conda.pydata.org/miniconda.html) Python environment, and then installs the CellModeller python package into it. If you already have Conda (Anaconda, Miniconda, or some other flavour) then you can do:
+The installer installs assumes that you have installed the Anaconda Python environment. It then creates an _environment_ and  installs the CellModeller python package into it. If you already have Conda (Anaconda, Miniconda, or some other flavour) then you can do:
 
-    conda install -c https://conda.binstar.org/timrudge cellmodeller  
+    `conda create -n cellmodeller`
+    `conda install -c trudge cellmodeller` 
 
 #### Source
 
