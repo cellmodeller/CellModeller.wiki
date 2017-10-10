@@ -5,8 +5,10 @@ CellModeller is basically a python package (CellModeller), and some scripts that
 
 The installer installs assumes that you have installed the Anaconda Python environment. It then creates an _environment_ and  installs the CellModeller python package into it. If you already have Conda (Anaconda, Miniconda, or some other flavour) then you can do:
 
-    `conda create -n cellmodeller`
-    `conda install -c trudge cellmodeller` 
+    # Create a conda environment
+    conda create -n cellmodeller
+    # Install CellModeller and dependencies
+    conda install -c trudge cellmodeller
 
 #### Source
 
