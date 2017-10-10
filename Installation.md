@@ -10,9 +10,14 @@ Download the installer
 double click to extract, and then double click InstallCellModeller (on Linux, run the
 InstallCellModeller.sh script). 
 
-To run CellModeller via the GUI, open Terminal and enter:  
+You now have a python environment (called `cellmodeller`) for running CellModeller. To run CellModeller via the GUI, open Terminal and enter:  
 
 <pre><code>$ cmgui
+</code></pre>
+
+You can also run other python scripts, for example to analyse data or generate figures using the shortcut:
+
+<pre><code>$ cmpython
 </code></pre>
 
 <p>You can now load and run models, take a look at the 
