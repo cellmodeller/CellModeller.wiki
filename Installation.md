@@ -1,7 +1,7 @@
 CellModeller uses OpenCL via Andreas Kloekner's PyOpenCL package. You will need to install an OpenCL drivers and runtime. 
 
 ### Anaconda/Miniconda
-We provide an installation script that works via Anaconda (or Miniconda). You first need to download and install the Anaconda distribution of python (<a href=www.anaconda.org>www.anaconda.org</a>), and then you can run the installer as follows.
+We provide an installation script that works via Anaconda (or Miniconda). You first need to download and install the Anaconda distribution of python (<a href="http://www.anaconda.org">www.anaconda.org</a>), and then you can run the installer as follows.
 
 ### Installer (Anaconda/Miniconda)
 Download the installer 
