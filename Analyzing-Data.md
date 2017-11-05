@@ -30,4 +30,7 @@ The let's first look at the main function that deals with the analysis, lengthHi
 lengthHist(file,bin,output_file)
 </pre></code>
 
-This function takes the pickle file as a argument, and outputs a csv file containing the data about cellular radial positions and cell lengths for each cell in the colony. This is done by first getting the data from the pickle file by reading the pickle in `data = cPickle.load(open(pickle,'r'))`.
+This function takes the pickle file as a argument, and outputs a csv file containing the data about cellular radial positions and cell lengths for each cell in the colony. This is done by first getting the data from the pickle file by reading the pickle in `data = cPickle.load(open(pickle,'r'))`. Then this data is unpacked to read the cellStates of all the cells in the simulation in `cs = data['cellStates']`. The variable `cs` is now python dictionary object containing the information of all the cells in the simulation.
+
+We then iterate over all the cells in `cs`, and extract the cell length, measured from end to end (this includes the 2*radius as this value includes the radius of the capsule. These cell lengths are then combined into a list, and written to a file that can be analyzed with your favourite plotting/data analysis software.
+
