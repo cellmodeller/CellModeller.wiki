@@ -10,7 +10,7 @@ There are 3 core tutorials, each designed to demonstrate the core modules in Cel
 
 3) [Intercellular signalling and diffusion](https://github.com/HaseloffLab/CellModeller/wiki/Tutorial-3) (the `CLCrankNicIntegrator` and `GridDiffusion` modules)
 
-Here is a tutorial on how to study intercellular contacts:
+Here is a tutorial on how to study intercellular contacts (a new feature in release 4.2.1):
 
 4) [Intercellular contact analysis and graphs](https://github.com/HaseloffLab/CellModeller/wiki/Contact-graph)
 
