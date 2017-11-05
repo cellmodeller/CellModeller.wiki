@@ -38,3 +38,4 @@ We then iterate over all the cells in `cs`, and extract the cell length in each 
 
 As a simple example, here is the length distribution for all the bacteria in a simulated colony:
 
+![Cell Lengths](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/lenDist.pdf)
