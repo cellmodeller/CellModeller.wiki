@@ -46,3 +46,5 @@ During this step, if the cell is an acceptor, it will loop through all of its co
 
 Here is a video of this simulation in both the normal and network representations:
 
+![Conjugation video](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/normvid.gif)
+![Conjugation graph video](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/graphvid.gif)
