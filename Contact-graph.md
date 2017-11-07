@@ -3,7 +3,7 @@ One of the new features developed in the 4.2.1 CellModeller release is the abili
 This feature was motivated to model contact dependent behaviour, in particular plasmid conjugation, where mobile DNA plasmids can be transferred from one bacterium to another. This feature can also have useful applications in several other fields, such as studying dense bacterial populations as granular materials, where the contact network could be important.
 There are several ways of doing this, depending on the application:
 
-1) The `contactGraph.py` Script
+### 1) The `contactGraph.py` Script
 
 NB. This script requires the use of the python package <a href="https://networkx.github.io/">networkx</a> (version 1). To install this please use conda to do this (ie. run `conda install networkx=1`. You may have to do this when inside your miniconda/bin folder).
 
@@ -20,8 +20,7 @@ print "mean degree = " + str(np.mean(degrees))</pre></code>
 
 In order to draw videos in this network representation, the script `contactVideo.sh` is provided, and can be used in exactly the same manner as the `video.sh` script (instructions <a href="https://github.com/HaseloffLab/CellModeller/wiki/User-Guide#creating-figures-and-videos">here</a>).
 
-
-2) Live contact monitoring
+### 2) Live contact monitoring
 
 In order to model contact dependent behaviours and allow cells to store their neighbours in the cellstate, the model needs to be altered very slightly. The contact monitoring slows the simulation a little, so we decided to make it an optional feature that can be turned on when necessary. 
 
