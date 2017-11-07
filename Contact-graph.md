@@ -24,7 +24,7 @@ In order to draw videos in this network representation, the script `contactVideo
 
 In order to model contact dependent behaviours and allow cells to store their neighbours in the cellstate, the model needs to be altered very slightly. The contact monitoring slows the simulation a little, so we decided to make it an optional feature that can be turned on when necessary. 
 
-Let’s look at the example model `Conjugation.py`. To turn on the feature, the biophysics module needs to be initialized with the argument `compNeighbours=True`. This now means that the ids of all the neighbouring cells is saved in the cellstate in a list called `neighbours`.
+Let’s look at the example model `Conjugation.py` found <a href="https://github.com/HaseloffLab/CellModeller/blob/master/Examples/Conjugation.py">here</a>. To turn on the feature, the biophysics module needs to be initialized with the argument `compNeighbours=True`. This now means that the ids of all the neighbouring cells is saved in the cellstate in a list called `neighbours`.
 
 To demonstrate modelling cell dependent behaviour, this model provides a simple model of conjugation, whereby a mobile plasmid can transfer from one cell to another. In this case, there are two initial cell types, an acceptor (cellType=0), and a donor (cellType=1):
 
