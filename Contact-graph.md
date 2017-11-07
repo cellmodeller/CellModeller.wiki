@@ -9,7 +9,7 @@ NB. This script requires the use of the python package <a href="https://networkx
 
 The simplest way to extract the contact information from a saved instance of the simulation is by running a script that generates a graph object from a ‘.pickle’ file, and subsequently draws the graph network. This script requires no changes to the model, and can be used on any pickle. In ‘vanilla’ CellModeller, each cells contacts are NOT stored in the cell state, and this script calculates the contacts in a saved instance of a simulation when run, thus not requiring any modifications to a model.
 
-To do this, use the script `contactGraph.py` on a pickle file, eg. `$ cmpython /Scripts/contactGraph.py $DATA/step-#####.pickle` on a file within your data folder (please amend the path as required). This script works very much like the `Draw2PDF.py` script (detailed here), and generates a .pdf file from the pickle, revealing the network of contacts:
+To do this, use the script `contactGraph.py` on a pickle file, eg. `$ cmpython /Scripts/contactGraph.py $DATA/step-#####.pickle` on a file within your data folder (please amend the path as required). This script works very much like the `Draw2PDF.py` script (detailed <a href="https://github.com/HaseloffLab/CellModeller/wiki/User-Guide#creating-figures-and-videos">here</a>), and generates a .pdf file from the pickle, revealing the network of contacts:
 
 ![contactGraph example](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Colony_and_Graph.jpg)
 
@@ -18,7 +18,7 @@ The script draws each cell as a node of a network (coloured by the cellstate col
 <pre><code>degrees = G.degree().values()
 print "mean degree = " + str(np.mean(degrees))</pre></code>
 
-In order to draw videos in this network representation, the script `contactVideo.sh` is provided, and can be used in exactly the same manner as the `video.sh` script (instructions here)
+In order to draw videos in this network representation, the script `contactVideo.sh` is provided, and can be used in exactly the same manner as the `video.sh` script (instructions <a href="https://github.com/HaseloffLab/CellModeller/wiki/User-Guide#creating-figures-and-videos">here</a>).
 
 
 2) Live contact monitoring
