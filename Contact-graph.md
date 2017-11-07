@@ -11,7 +11,7 @@ The simplest way to extract the contact information from a saved instance of the
 
 To do this, use the script `contactGraph.py` on a pickle file, eg. `$ cmpython /Scripts/contactGraph.py $DATA/step-#####.pickle` on a file within your data folder (please amend the path as required). This script works very much like the `Draw2PDF.py` script (detailed here), and generates a .pdf file from the pickle, revealing the network of contacts:
 
-FIGURE
+![contactGraph example](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/Colony_and_Graph.jpg)
 
 The script draws each cell as a node of a network (coloured by the cellstate color variable), and draws an edge between each cell in contact. The script does this by turning the colony into a `networkx` network object, and the `networkx` package has a range of resources to analyze the network. In order to do this, you could alter the script after line 123: `get_current_contacts(G, data)`. At this point, variable G is a network object, and can be analyzed with the tools within the `networkx` package. For example, lines 126 and 127 show how to to obtain the mean degree of the network:
 
@@ -43,3 +43,6 @@ if cell.cellType == 0: #if a cell is an acceptor,
                     cell.cellType = 2 #become transconjugant</pre></code>
 
 During this step, if the cell is an acceptor, it will loop through all of its contacts. If there is a donor or transconjugant present in the list of neighbours, there is some probability of infection. In this case, the probability of infection is proportional to the growth rate of the donor cell. If the infection happens, the acceptor becomes a transconjugant and can subsequently infect others. The precise model of infection on a single cell level is an open question, and we believe models such as this will go a long way to understanding the process.
+
+Here is a video of this simulation in both the normal and network representations:
+
