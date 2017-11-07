@@ -35,11 +35,11 @@ sim.addCell(cellType=1, pos=(5,0,0), dir=(1,0,0), length=delta,rad=0.4) #donor</
 When a donor cell comes into contact with an acceptor, it creates a transconjugant, meaning that the plasmid from the donor has infected the acceptor. Since the infectious plasmid DNA codes for the machinery to infect others, the transconjugant can pass infect other acceptors. 
 
 This is modeled in the `update` step (lines 47 – 53):
-<pre><code>        infect_chances = 0
-        if cell.cellType == 0: #if a cell is an acceptor,
-            for index in cell.neighbours:#loop through all contacts
-                if cells[index].cellType != 0: #if donor or transconjugant is in contact
-                    if random.random() < cells[index].effGrowth/10.0: # probability of infection is proportional to donor growth rate
-                        cell.cellType = 2 #become transconjugant</pre></code>
+<pre><code>infect_chances = 0
+if cell.cellType == 0: #if a cell is an acceptor,
+        for index in cell.neighbours:#loop through all contacts
+            if cells[index].cellType != 0: #if donor or transconjugant is in contact
+                if random.random() < cells[index].effGrowth/10.0: # probability of infection is proportional to donor growth rate
+                    cell.cellType = 2 #become transconjugant</pre></code>
 
-During this step, if the cell is an acceptor, it will loop through all of its contacts. If there is a donor or transconjugant present in the list of neighbours, there is some probability of infection. In this case, the probability of infection is proportional to the growth rate of the donor cell. If the infection happens, the acceptor becomes a transconjugant and can subsequently infect others. 
+During this step, if the cell is an acceptor, it will loop through all of its contacts. If there is a donor or transconjugant present in the list of neighbours, there is some probability of infection. In this case, the probability of infection is proportional to the growth rate of the donor cell. If the infection happens, the acceptor becomes a transconjugant and can subsequently infect others. The precise model of infection on a single cell level is an open question, and we believe models such as this will go a long way to understanding the process.
