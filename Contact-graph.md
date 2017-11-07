@@ -43,7 +43,8 @@ if cell.cellType == 0: #if a cell is an acceptor,
 
 During this step, if the cell is an acceptor, it will loop through all of its contacts. If there is a donor or transconjugant present in the list of neighbours, there is some probability of infection. In this case, the probability of infection is proportional to the growth rate of the donor cell. If the infection happens, the acceptor becomes a transconjugant and can subsequently infect others. The precise model of infection on a single cell level is an open question, and we believe models such as this will go a long way to understanding the process.
 
-Here is a video of this simulation in both the normal and network representations:
+Here is a video of this simulation in both the normal and network representations: 
+Donors are in green, acceptors in red, and transconjugants in blue.
 
 ![Conjugation video](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/normvid.gif)
 ![Conjugation graph video](https://github.com/HaseloffLab/CellModeller/blob/gh-pages/OtherImages/graphvid.gif)
