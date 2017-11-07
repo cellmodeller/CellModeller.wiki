@@ -5,7 +5,7 @@ There are several ways of doing this, depending on the application:
 
 ### 1) The `contactGraph.py` Script
 
-NB. This script requires the use of the python package <a href="https://networkx.github.io/">networkx</a> (version 1). To install this please use conda to do this (ie. run `conda install networkx=1`. You may have to do this when inside your miniconda/bin folder).
+NB. This script requires the use of the great python package <a href="https://networkx.github.io/">networkx</a> (version 1). To install this please use conda to do this (ie. run `conda install networkx=1`. You may have to do this when inside your miniconda/bin folder).
 
 The simplest way to extract the contact information from a saved instance of the simulation is by running a script that generates a graph object from a ‘.pickle’ file, and subsequently draws the graph network. This script requires no changes to the model, and can be used on any pickle. In ‘vanilla’ CellModeller, each cells contacts are NOT stored in the cell state, and this script calculates the contacts in a saved instance of a simulation when run, thus not requiring any modifications to a model.
 
