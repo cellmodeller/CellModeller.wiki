@@ -5,8 +5,8 @@ We provide an installation script that works via Anaconda (or Miniconda). You fi
 
 ### Installer (Anaconda/Miniconda)
 Download the installer 
-(<a href="https://github.com/HaseloffLab/CellModeller/releases/download/4.1.0/InstallCellModeller-4.1.0-OSX.tgz">OSX</a>, 
-<a href="https://github.com/HaseloffLab/CellModeller/releases/download/4.1.0/InstallCellModeller-4.1.0-Linux64.tgz">Linux</a>),
+(<a href="https://github.com/HaseloffLab/CellModeller/releases/download/4.3/InstallCellModeller-4.3-OSX.tgz">OSX</a>, 
+<a href="https://github.com/HaseloffLab/CellModeller/releases/download/4.3/InstallCellModeller-4.3-Linux64.tgz">Linux</a>),
 double click to extract, and then double click InstallCellModeller (on Linux, run the
 InstallCellModeller.sh script). 
 
