@@ -127,7 +127,7 @@ Here is an example 1080p video generated from each step of a simulation:
 [![alt text][2]][1]
 Click image to view [video](https://www.youtube.com/embed/6fgO-Qz_vZw).
   [1]: https://www.youtube.com/embed/6fgO-Qz_vZw
-  [2]: https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/OtherImages/colors_sm.jpg
+  [2]: https://github.com/HaseloffLab/CellModeller4/blob/gh-pages/OtherImages/colors_sm.jpg]
 
 You will probably want to set the frame size to some fixed values as mentioned above. You can then run [Scripts/video.sh](https://github.com/HaseloffLab/CellModeller/tree/master/Scripts/video.sh) like this:
 
