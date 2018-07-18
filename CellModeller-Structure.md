@@ -2,7 +2,7 @@ CellModeller is a GPU-accelerated multicellular modelling framework that can be 
 
 CellModeller is organised into 4 main parts (or modules):
 
-[[ https://github.com/HaseloffLab/CellModeller4_private/blob/master/Doc/modules.png | height = 400px ]]  
+[[ https://github.com/HaseloffLab/CellModeller/blob/master/Doc/modules.png | height = 400px ]]  
 
 These modules are contained within a `Simulator` object, which runs your simulation.
 
