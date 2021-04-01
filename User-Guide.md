@@ -1,11 +1,8 @@
 ### Running the GUI
 
-The installer 
-(<a href="https://github.com/HaseloffLab/CellModeller/releases/download/4.1.0/InstallCellModeller-4.1.0-OSX.tgz">OSX</a>, 
-<a href="https://github.com/HaseloffLab/CellModeller/releases/download/4.1.0/InstallCellModeller-4.1.0-Linux64.tgz">Linux</a>)
-creates script to run the CellModeller user interface in Terminal via the command:  
+You can launch the GUI by running a scripts via the command:  
 
-<pre><code>$ cmgui
+<pre><code>$ python CellModeller/Scripts/CellModellerGUI.py
 </code></pre>
 
 This should open a window like this: 
@@ -23,7 +20,7 @@ You can now load and run models from the GUI, for a guide please see
 
 You can also run a specific model from the command line like this:
 
-<pre><code>$ cmgui Examples/Tutorial_1/Tutorial_1a.py
+<pre><code>$ python CellModeller/Scripts/CellModellerGUI.py Examples/Tutorial_1/Tutorial_1a.py
 </code></pre>
 
 Once in a model, pressing _Shift_ and clicking on a cell will select it and display its properties.
@@ -32,26 +29,13 @@ Once in a model, pressing _Shift_ and clicking on a cell will select it and disp
 
 When you load a model, CellModeller will ask you which OpenCL platform and device you want to use. Most users will have one platform (e.g. "Apple"), but you might have multiple devices (e.g. CPU and GPU). More details can be found in [[OpenCL configuration]].
 
-### Using the CellModeller python package 
-The installer creates a shortcut to the Python interpreter inside the bundled Miniconda.
-This is where the CellModeller python package is installed. So to run python code that imports
-CellModeller modules you should use:
-
-<pre><code>$ cmpython
-</code></pre>
-
-If you installed the python package manually ([[Custom installation]]) then you should obviously use the python that you installed into.
- 
-You can then write scripts that create and step simulations, check and analyse the state of simulations, load simulations from saved data files, or incorporate them into other python software.
-
-
 ### Running simulations in batch mode
 
 The batch script (<a
 href="https://github.com/HaseloffLab/CellModeller/blob/master/Scripts/batch.py">cellmodeller/Scripts/batch.py</a>)
 is a simple example of creating and stepping a simulation in python, e.g.:
 
-<pre><code>$ cmpython Scripts/batch.py Examples/ex1_simpleGrowth.py
+<pre><code>$ python CellModeller/Scripts/batch.py CellModeller/Examples/ex1_simpleGrowth.py
 </code></pre>
 
 Although your model file might create display renderers, when run without the GUI these are not
@@ -96,12 +80,12 @@ using
 [Scripts/Draw2DPDF.py](https://github.com/HaseloffLab/CellModeller/tree/master/Scripts/Draw2DPDF.py) 
 as follows:
 
-<pre><code>$ cmpython Scripts/Draw2DPDF.py &lt;data file&gt;.pickle
+<pre><code>$ python CellModeller/Scripts/Draw2DPDF.py &lt;data file&gt;.pickle
 </code></pre>
 
 where <data file>.pickle is the path to your saved data. You can also create figures from a set of pickles, in particular all the files saved from a given simulation (~/cellmodeller/data) like this:
 
-<pre><code>$ cmpython Scripts/Draw2DPDF.py ~/cellmodeller/data/&lt;dir name&gt;/*.pickle
+<pre><code>$ python CellModeller/Scripts/Draw2DPDF.py ~/cellmodeller/data/&lt;dir name&gt;/*.pickle
 </code></pre>
 
 where &lt;dir name&gt; is the directory name of your simulation run.
