@@ -32,12 +32,22 @@ After activating your environment, you can run the GUI as:
     python CellModeller/Scripts/CellModellerGUI.py
 
 
-## Alternate method: Docker container
-This docker hub image is an attempt to simplify the process of deploying the graphical user interface of CellModeller within a very few steps. The image has been built by extensively modifying the nvidia/opengl ubuntu 18.04 docker hub image with several other essential packages. Currently this works only with NVIDIA GPUs but AMD GPU support is also a work in progress.
+## Alternate method: Docker containers
+These Docker Hub images are an attempt to simplify the process of deploying the graphical user interface of CellModeller within a very few steps. The images have been built by extensively modifying Ubuntu 18.04 based Docker Hub images with several other essential packages. This approach works with both NVIDIA and AMD GPUs.
 
-### Prerequisites
+## 1. Prerequisites
+
+### Operating System
+
+The images have been tested on Ubuntu 18.04 as well as Ubuntu 20.04 but you are free to test them on other platforms.
+
+### NVIDIA GPUs
 
 Make sure you have installed the Nvidia Drivers(>=v390) on your Linux system. [Here](https://linuxhint.com/install-nvidia-drivers-linux/) is a distribution wise coverage. You would also require Nvidia Container Runtime. The installation steps are described [here](https://github.com/NVIDIA/nvidia-container-runtime) based on different distros.
+
+### AMD GPUs
+
+Download the Radeon™ Software for Linux® Driver for Ubuntu from [this page](https://www.amd.com/en/support/graphics/amd-radeon-2nd-generation-vega/amd-radeon-2nd-generation-vega/amd-radeon-vii). The installation steps are described [here](https://amdgpu-install.readthedocs.io/en/latest/) for different Linux distributions. On your host operating system, use the `amdgpu-install` [script](https://amdgpu-install.readthedocs.io/en/latest/install-script.html)  to install the AMDGPU Open Source drivers both for hardware older or newer than Vega 10. The AMDGPU Docker image has been built for both.
 
 Install Docker. On Ubuntu, you can run the following steps:
 
@@ -63,7 +73,7 @@ Run Docker on every boot so you wouldn't need to do that whenever you run CellMo
 
 `sudo systemctl enable docker`
 
-### Create a directory for the results of your simulations
+## 2. Create a directory for the results of your simulations
 
 The following command has to be run on the host system's terminal:
 
@@ -71,7 +81,7 @@ The following command has to be run on the host system's terminal:
 
 You will be able to access this inside your CellModeller container as `/data`.
 
-### Using the Container
+## 3. Using the Container
 
 Permit your Linux username on the local machine to connect to the X windows display with the following command:
 
@@ -79,15 +89,23 @@ Permit your Linux username on the local machine to connect to the X windows disp
 
 With the following command you can now directly run the GUI in one go:
 
-`docker run --rm -it --gpus all -v /tmp/.X11-unix:/tmp/.X11-unix -e DISPLAY=$DISPLAY -v ~/cellmodeller/data:/data --name cmgui avimanyu786/cellmodeller:4.3.1`
+### NVIDIA GPUs
+
+`docker run --rm -it --gpus all -v /tmp/.X11-unix:/tmp/.X11-unix -e DISPLAY=$DISPLAY -v ~/cellmodeller/data:/data --name cmgui avimanyu786/cellmodeller:nvidia-gpu`
+
+In case you have more than one GPU on your system and want to run CellModeller on a specific GPU device, you would have to change the `--gpus all` flag to `--gpus 0`, 0, 1 and so on being the specific Nvidia GPUs.
+
+### AMD GPUs
+
+`docker run --rm -it --device=/dev/kfd --device=/dev/dri --group-add video -v /tmp/.X11-unix:/tmp/.X11-unix -e DISPLAY=$DISPLAY -v ~/cellmodeller/data:/data --name cmgui avimanyu786/cellmodeller:amd-gpu`
+
+In case you have more than one GPU on your system and want to run CellModeller on a specific GPU device, you would have to change the `device=/dev/dri` flag to `device=/dev/dri/card0`, card0, card1 and so on being the specific AMD GPUs. You would also need to add another `--device=/dev/dri/renderDXXX` flag. To know the value of XXX and the card information, run `ls /dev/dri`.
 
 The first run will take some time as it would download the new image. If you close the GUI window after it finally launches, running the `cmgui` command in the container's terminal can bring it up again.
 
 For batch mode, use `python CellModeller/Scripts/batch.py <model file name>`. You can launch them from `/data` through the container which is nothing but `/home/username/cellmodeller/data` on your host system.
 
-In case you have more than one GPU on your system and want to run CellModeller on a specific GPU device, you would have to change the `--gpus all` flag to `--gpus 0`, 0,1 and so on being the specific Nvidia GPUs.
-
-### Exiting the CellModeller Container and resetting permissions
+## 4. Exiting the CellModeller Container and resetting permissions
 
 When you want to quit the session, simple type `exit` in the container's terminal and you will come back to your host terminal session.
 
